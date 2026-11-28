@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="google" content="notranslate">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>AtelierCV v639</title>
+  <title>AtelierCV v640</title>
   <style>
     :root {
       --bg: #f4f3ef;
@@ -1217,7 +1217,7 @@
   <script id="engine">
     'use strict';
     /* ================= MOTEUR (sans DOM) ================= */
-    const VERSION = 'v639';
+    const VERSION = 'v640';
     const V = {
       add: (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]],
       sub: (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]],
@@ -7167,11 +7167,19 @@ void main_setup() { // AtelierCV; required extensions in defines.hpp: FP16S, EQU
 	lbm.graphics.visualization_modes = VIS_FLAG_SURFACE|VIS_Q_CRITERION; // touches 1 à 7 pour changer d'affichage, P pour lancer / arrêter, H pour l'aide
 	lbm.run(0u);
 	const float q = 0.5f*si_rho*sq(si_u); // pression dynamique (Pa) ; A : surface de voile (m²)
+	// v640 : centre de poussée (CP), en % de la longueur de la voile dans le sens du vent (0 = avant), comme le rapport de diagnostic d'AtelierCV :
+	// la ligne d'action de l'effort coupe le plan horizontal du centre du cerf-volant en y = Mx / Fz (moment autour du centre) ; moyennes glissantes (l'écoulement fluctue)
+	float yAv = -1E9f, yAr = 1E9f; for(ulong i=1ull; i<tv.size(); i+=3ull) { yAv = fmax(yAv, tv[i]); yAr = fmin(yAr, tv[i]); }
+	float mFy = 0.0f, mFz = 0.0f, mTx = 0.0f, mLz = 0.0f; uint k = 0u;
 	while(true) { // tourne jusqu'à fermeture de la fenêtre
 		lbm.run(100u);
 		const float3 F = lbm.object_force(TYPE_S|TYPE_X)+lbm.object_force(TYPE_S|TYPE_Y); // effort de l'air sur le cerf-volant (voile + armature)
+		const float3 T = lbm.object_torque(pos, TYPE_S|TYPE_X)+lbm.object_torque(pos, TYPE_S|TYPE_Y); // moment autour du centre (unités du réseau)
 		const float Fx = units.si_F(F.x), Fy = units.si_F(F.y), Fz = units.si_F(F.z);
-		print_info("t = "+to_string(units.si_t(lbm.get_t()), 2u)+" s   traînée "+to_string(-Fy, 2u)+" N   portance "+to_string(Fz, 2u)+" N   latéral "+to_string(Fx, 2u)+" N   CL "+to_string(Fz/(q*A), 2u)+"   CD "+to_string(-Fy/(q*A), 2u));
+		const float w = k<20u ? 1.0f/(float)(++k) : 0.05f; mFy += w*(Fy-mFy); mFz += w*(Fz-mFz); mTx += w*(T.x-mTx); mLz += w*(F.z-mLz); // moyennes ; mTx, mLz : unités du réseau
+		const float cp = 100.0f*(yAv-mTx/(mLz!=0.0f ? mLz : 1E-12f)/s)/fmax(yAv-yAr, 1E-6f); // y du CP = Mx / Fz mailles, / s en mètres
+		print_info("t = "+to_string(units.si_t(lbm.get_t()), 2u)+" s   traînée "+to_string(-Fy, 2u)+" N   portance "+to_string(Fz, 2u)+" N   latéral "+to_string(Fx, 2u)+" N   CL "+to_string(Fz/(q*A), 2u)+"   CD "+to_string(-Fy/(q*A), 2u)
+			+"   | moyennes : portance "+to_string(mFz, 2u)+" N   traînée "+to_string(-mFy, 2u)+" N   CP "+to_string(cp, 1u)+" %");
 	}
 }
 `;}
