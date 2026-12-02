@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="google" content="notranslate">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>AtelierCV v650</title>
+  <title>AtelierCV v651</title>
   <style>
     :root {
       --bg: #f4f3ef;
@@ -1225,7 +1225,7 @@
   <script id="engine">
     'use strict';
     /* ================= MOTEUR (sans DOM) ================= */
-    const VERSION = 'v650';
+    const VERSION = 'v651';
     const V = {
       add: (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]],
       sub: (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]],
@@ -5554,7 +5554,7 @@ const SF_HTML = "<!doctype html>\n<html lang=\"fr\">\n<head>\n<meta charset=\"ut
       if (!f) continue; if (f.col) S.props.couleur = f.col; else delete S.props.couleur; if (f.asym) S.props.colAsym = true; else delete S.props.colAsym;} }
     function runSymz() {
       const sel = ui.multi && ui.multi.length ? ui.multi.map(shapeById).filter(Boolean) : ui.sel && ui.sel.shape && shapeById(ui.sel.shape) ? [shapeById(ui.sel.shape)] : null, only = sel ? new Set(sel) : null;
-      pushUndo(); const keepC = colSnap(); const log = symApply(only); colRestore(keepC); buildSym(); buildSel(); changed();
+      pushUndo(); const keepC = colSnap(), keepI = imgSnap(); const log = symApply(only); colRestore(keepC); imgRestore(keepI);/* v651 : images rattachées, jamais modifiées */ buildSym(); buildSel(); changed();
       const old = $('checkDlg'); if (old) old.remove(); const box = el('div'); box.id = 'checkDlg'; box.style.cssText = 'position:fixed;right:14px;bottom:14px;z-index:9999;width:min(470px,94vw);max-height:68vh;display:flex;flex-direction:column;background:var(--pan);color:var(--fg);border:1px solid var(--bd);border-radius:8px;box-shadow:0 6px 24px rgba(0,0,0,.28);font-size:13px';
       const head = el('div'); head.style.cssText = 'display:flex;align-items:center;gap:8px;padding:8px 10px;border-bottom:1px solid var(--bd);font-weight:600'; const ttl = el('span', null, only ? 'Symétriser — sélection (' + only.size + ' forme(s))' : 'Symétriser — tout le dessin'); ttl.style.flex = '1'; const bx = el('button', null, '✕'); bx.onclick = () => box.remove(); head.append(ttl, bx);
       const body = el('div'); body.style.cssText = 'overflow:auto;padding:6px 10px;flex:1'; box.append(head, body); document.body.append(box);
@@ -12314,6 +12314,13 @@ void main() {
           for (const t of M.tris) {if (t.owner !== ki) continue; const P = i => [M.x[3 * i], M.x[3 * i + 1], M.x[3 * i + 2]], n = V.cross(V.sub(P(t.b), P(t.a)), V.sub(P(t.c), P(t.a))), a = V.len(n) / 2; if (!(a > 0)) continue; A += a; if (Math.abs(V.dot(n, FI.n)) / (2 * a) < IMG_SLANT) As += a;} }
         if (A > 0 && As / A > 0.02) out.push({lvl: 'warn', cat: 'Image', msg: tr('Image sur {0} : {1} % de la toile penche de plus de 30° sur le plan de dessin — l\'image y sera étirée (projection perpendiculaire au plan ; hachures rouges dans la vue 3D).').replace('{0}', I.voile || (shapeById(I.on) || {}).name || '?').replace('{1}', Math.round(100 * As / A))});}
       return out;
+    }
+    /* v651 : « Symétriser » ignore les images (elles ont leur propre miroir) : il ne fait que les rattacher à leur forme, recréée ou renommée — repérée par son centre, au millimètre près */
+    function imgCentre(S) {return [0, 1, 2].map(k => S.pts.reduce((a, q) => a + (doc.points[q] || [0, 0, 0])[k], 0) / S.pts.length);}
+    function imgSnap() {return (doc.images || []).map(I => {const L = imgShapes(I); return {I, c: L.length ? imgCentre(L[0]) : null, n: L.length ? L[0].pts.length : 0};});}
+    function imgRestore(L) {
+      for (const {I, c, n} of L) {if (imgShapes(I).length || !c) continue; const S = doc.shapes.find(q => q.kind === 'sail' && !q.hole && !q.reinf && q.pts.length === n && Math.hypot(...V.sub(imgCentre(q), c)) < 1);
+        if (!S) continue; if (I.voile) {if (S.voile) I.voile = S.voile; else {delete I.voile; I.on = S.id;} } else I.on = S.id;}
     }
 
   </script>
