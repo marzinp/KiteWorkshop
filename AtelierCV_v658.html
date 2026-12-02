@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="google" content="notranslate">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>AtelierCV v657</title>
+  <title>AtelierCV v658</title>
   <style>
     :root {
       --bg: #f4f3ef;
@@ -1225,7 +1225,7 @@
   <script id="engine">
     'use strict';
     /* ================= MOTEUR (sans DOM) ================= */
-    const VERSION = 'v657';
+    const VERSION = 'v658';
     const V = {
       add: (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]],
       sub: (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]],
@@ -8897,7 +8897,6 @@ function drawEditor() {
   const seamSet = new Set(); { const sl = doc.shapes.filter(q => q.kind === 'sail' && vis(q)); for (let a = 0; a < sl.length; a++)for (let b = a + 1; b < sl.length; b++)for (let i = 0; i < sl[a].segs.length; i++)for (let j = 0; j < sl[b].segs.length; j++)if (segMatch(doc, sl[a], i, sl[b], j)) { seamSet.add(sl[a].id + ':' + i); seamSet.add(sl[b].id + ':' + j); } }
   const zi = sh => (sh.plane === ui.plane ? 1e6 : 0) + (sh.hole || sh.reinf ? 5e5 : 0) + doc.shapes.indexOf(sh); const order = [...doc.shapes].filter(vis).sort((A, B) => zi(A) - zi(B));
   const selS = ui.sel && ui.sel.shape; let selDraw = null; const selDraws = [], pselIds = new Set(((pselValid() || {}).L || []).map(E => E.S.id));
-  try { imgDraw2D(g, F); } catch (e) { console.error(e); }/* v648 : images projetées, sous la couleur des voiles */
   for (const sh of order) {
     /* on : dans le plan de travail ; ghost : côté symétrique verrouillé (gris pointillé) ; off : dessinée dans un autre plan — vraie couleur, estompée */
     const ghost = slaveShape(sh), on = (PERSP() || sh.plane === ui.plane) && !ghost, off = !on && !ghost, SS = scrSegs(sh, F), isSel = sh.id === selS, inMulti = ui.multi.includes(sh.id); g.globalAlpha = (editable(sh) || ui.mode === 'assy' ? 1 : 0.35) * (off ? 0.5 : 1);
@@ -8906,7 +8905,7 @@ function drawEditor() {
       g.beginPath(); SS.forEach((C, i) => { if (!i) g.moveTo(C[0][0], C[0][1]); g.bezierCurveTo(C[1][0], C[1][1], C[2][0], C[2][1], C[3][0], C[3][1]); }); g.closePath();
       if (sh.hole) { g.fillStyle = css('--view'); g.fill(); g.save(); g.clip(); g.strokeStyle = css('--ghost'); g.lineWidth = 0.8; g.setLineDash([]); let bx = 1e9, by = 1e9, BX = -1e9, BY = -1e9; SS.forEach(C => C.forEach(q => { bx = Math.min(bx, q[0]); by = Math.min(by, q[1]); BX = Math.max(BX, q[0]); BY = Math.max(BY, q[1]); })); g.beginPath(); for (let d = bx - (BY - by); d < BX; d += 7) { g.moveTo(d, BY); g.lineTo(d + (BY - by), by); } g.stroke(); g.restore(); g.setLineDash(ghost ? [5, 4] : []); }
       else {
-        g.fillStyle = !ghost ? (sh.props.couleur && !sh.hole ? tissuRGBA(sh.props.couleur, 0.35) : css('--sail')) : 'rgba(150,150,150,.08)'; g.fill(); if (sh.reinf && on) { g.fill(); g.fill(); }
+        g.fillStyle = !ghost ? (sh.props.couleur && !sh.hole ? tissuRGBA(sh.props.couleur, 0.35) : css('--sail')) : 'rgba(150,150,150,.08)'; g.fill(); if (sh.reinf && on) { g.fill(); g.fill(); } if (doc.images && doc.images.length && !ghost) { try { imgDraw2D(g, F, sh); } catch (e) { console.error(e); } g.beginPath(); SS.forEach((C, i) => { if (!i) g.moveTo(C[0][0], C[0][1]); g.bezierCurveTo(C[1][0], C[1][1], C[2][0], C[2][1], C[3][0], C[3][1]); }); g.closePath(); }/* v658 : l'image recouvre la couleur de sa voile */
     /* pièces de coin */if (!sh.reinf && on && (sh.props.cornR || 0) > 0) { g.save(); g.clip(); const r = sh.props.cornR, F0 = AF(); for (const k of sailCorners(doc, sh)) { const P = doc.points[sh.pts[k]], c = w2s(P, F0), e = w2s(V.add(P, V.mul(F0.u, r)), F0); if (!c || !e) continue; g.beginPath(); g.arc(c[0], c[1], Math.hypot(e[0] - c[0], e[1] - c[1]), 0, 7); g.fillStyle = css('--sail'); g.fill(); g.fill(); } g.restore(); }
       }
       SS.forEach((C, i) => {
@@ -12180,7 +12179,8 @@ void main() {
        Sans miroir, l'image est entière ; en mode symétrie, elle continue sur le côté symétrique (sans être retournée). */
     function imgMirror(I) {return I.sym === true;}
     function imgTargets(I) {
-      const L = imgShapes(I).slice(); if (doc.sym) for (const S of L.slice()) {const w = twinShape(S); if (w && w !== S && !L.includes(w)) L.push(w);}
+      /* v658 : un panneau qui a sa propre image ne reçoit pas celle de la voile entière (elle la remplace, pas de superposition) */
+      const L = imgShapes(I).filter(S => !I.voile || !(doc.images || []).some(J => J !== I && J.on === S.id)); if (doc.sym) for (const S of L.slice()) {const w = twinShape(S); if (w && w !== S && !L.includes(w)) L.push(w);}
       if (!imgMirror(I)) return L.map(S => ({S, m: 'n'}));
       return L.map(S => {let lo = 1e18, hi = -1e18; S.segs.forEach((g, i) => {const C = segCtrl(doc, S, i); for (let k = 0; k <= 8; k++) {const x = bez(C, k / 8)[0]; lo = Math.min(lo, x); hi = Math.max(hi, x);} }); return {S, m: hi <= 0.5 ? 'n' : lo >= -0.5 ? 'm' : 's'};});
     }
@@ -12226,10 +12226,8 @@ void main() {
       }
     }
     /* vue de dessin : l'image, plaquée sur sa cible, sous la couleur des voiles */
-    function imgDraw2D(g, F) {
-      if (!doc.images || !doc.images.length) return; const seen = new Set();
-      for (const I of doc.images) for (const {S} of imgTargets(I)) {if (seen.has(S) || !vis(S)) continue; seen.add(S); const on = PERSP() || S.plane === ui.plane; imgOnShape(g, S, q => w2s(q, F), on ? 1 : 0.5);}
-    }
+    /* vue de dessin (v658) : appelée pour chaque voile, juste après sa couleur — l'image la recouvre (selon son opacité), et les formes dessinées ensuite (trous, panneaux intérieurs) la recouvrent */
+    function imgDraw2D(g, F, S) {if (!doc.images || !doc.images.length || S.hole) return; imgOnShape(g, S, q => w2s(q, F), g.globalAlpha);}
     /* cadre de la voile : « Image » — une seule façon d'en poser, d'en changer ou d'en retirer une */
     /* v656 : images de la palette du projet — chaque image chargée y entre (doc.imgPal), qu'elle soit posée ou non ; données une seule fois dans le projet */
     function imgPalette() {const out = []; if (!doc) return out; for (const id of [...(doc.imgPal || []), ...(doc.images || []).map(I => I.img)]) if (IMGS[id] && !out.includes(id)) out.push(id); return out;}
