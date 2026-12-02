@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="google" content="notranslate">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>AtelierCV v654</title>
+  <title>AtelierCV v655</title>
   <style>
     :root {
       --bg: #f4f3ef;
@@ -1225,7 +1225,7 @@
   <script id="engine">
     'use strict';
     /* ================= MOTEUR (sans DOM) ================= */
-    const VERSION = 'v654';
+    const VERSION = 'v655';
     const V = {
       add: (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]],
       sub: (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]],
@@ -11330,7 +11330,7 @@ function draw3D(live) {
       if (!(ui.show3 === 'both' || (ui.show3 === 'sail') === (sh.kind === 'sail'))) continue; const pts = []; sh.segs.forEach((s, i) => { const C = segCtrl(doc, sh, i); for (let k = (i ? 1 : 0); k <= 16; k++)pts.push(P3(gp(bez(C, k / 16)), B)); });
       g.beginPath(); pts.forEach((p, k) => k ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1])); if (sh.closed) g.closePath();
       if (showRes) { g.setLineDash([4, 4]); g.strokeStyle = css('--ghost'); g.lineWidth = 1; g.stroke(); g.setLineDash([]); }
-      else { if (sh.kind === 'sail') { let fc = sh.props.couleur ? tissuRGBA(sh.props.couleur, 0.45) : css('--sail'); if (ui.disp.q === 'ombre') {/* v440 : voile dessinée ombrée aussi (normale du contour, méthode de Newell) */ const W = []; sh.segs.forEach((s, i) => { const C = segCtrl(doc, sh, i); for (let k = (i ? 1 : 0); k <= 16; k++)W.push(gp(bez(C, k / 16))); }); let nx = 0, ny = 0, nzz = 0; for (let i = 0; i < W.length; i++) { const a = W[i], b = W[(i + 1) % W.length]; nx += (a[1] - b[1]) * (a[2] + b[2]); ny += (a[2] - b[2]) * (a[0] + b[0]); nzz += (a[0] - b[0]) * (a[1] + b[1]); } const l = Math.hypot(nx, ny, nzz) || 1, c = 0.42 + 0.58 * Math.abs(nx * B.f[0] + ny * B.f[1] + nzz * B.f[2]) / l; fc = sh.props.couleur ? tissuRGBA(sh.props.couleur, 1, c) : `rgb(${Math.round(250 * c)},${Math.round(235 * c)},${Math.round(200 * c)},0.8)`; } g.fillStyle = fc; g.fill(); } g.strokeStyle = bagTube(sh) ? css('--tube') : sh.kind === 'cable' ? css('--cable') : css('--mut'); g.lineWidth = bagTube(sh) ? 2.5 : 1.3; g.stroke(); }
+      else { if (sh.kind === 'sail') { let fc = sh.props.couleur ? tissuRGBA(sh.props.couleur, 0.45) : css('--sail'); if (ui.disp.q === 'ombre') {/* v440 : voile dessinée ombrée aussi (normale du contour, méthode de Newell) */ const W = []; sh.segs.forEach((s, i) => { const C = segCtrl(doc, sh, i); for (let k = (i ? 1 : 0); k <= 16; k++)W.push(gp(bez(C, k / 16))); }); let nx = 0, ny = 0, nzz = 0; for (let i = 0; i < W.length; i++) { const a = W[i], b = W[(i + 1) % W.length]; nx += (a[1] - b[1]) * (a[2] + b[2]); ny += (a[2] - b[2]) * (a[0] + b[0]); nzz += (a[0] - b[0]) * (a[1] + b[1]); } const l = Math.hypot(nx, ny, nzz) || 1, c = 0.42 + 0.58 * Math.abs(nx * B.f[0] + ny * B.f[1] + nzz * B.f[2]) / l; fc = sh.props.couleur ? tissuRGBA(sh.props.couleur, 1, c) : `rgb(${Math.round(250 * c)},${Math.round(235 * c)},${Math.round(200 * c)},0.8)`; } g.fillStyle = fc; g.fill(); if (doc.images && doc.images.length) { try { const nz0 = NEAR(); imgOnShape(g, sh, q => { const s3 = P3(gp(q), B); return s3[3] < nz0 ? null : s3; }); } catch (e) { console.error(e); } g.beginPath(); pts.forEach((p, k) => k ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1])); if (sh.closed) g.closePath(); }/* v655 : images aussi avant calcul */ } g.strokeStyle = bagTube(sh) ? css('--tube') : sh.kind === 'cable' ? css('--cable') : css('--mut'); g.lineWidth = bagTube(sh) ? 2.5 : 1.3; g.stroke(); }
     }
   }
   if (showRes) {
@@ -12196,20 +12196,34 @@ void main() {
     /* vue de dessin : l'image, découpée au contour de sa cible, sous la couleur des voiles */
     /* motif : le carreau à la taille de l'image d'origine (pixels), mis en cache par contexte de dessin */
     function imgPat(g, e, w, h) {if (e._pat && e._patG === g && e._patW === w) return e._pat; let src = e; if ((e.naturalWidth || e.width) !== w) {src = document.createElement('canvas'); src.width = w; src.height = h; src.getContext('2d').drawImage(e, 0, 0, w, h);} e._pat = g.createPattern(src, 'repeat'); e._patG = g; e._patW = w; return e._pat;}
-    function imgDraw2D(g, F) {
+    /* v655 : l'image plaquée sur la forme, comme un matériau — chaque point du contour garde sa position dans l'image (projection perpendiculaire au plan de l'image),
+       et l'image suit la forme telle qu'on la voit (vue de dessin, perspective, vue 3D avant calcul) : application affine image → écran ajustée sur tout le contour. */
+    function imgOnShape(g, S, toScr, aMul = 1) {
       for (const I of doc.images || []) {
         const e = imgEl(I.img), K0 = imgCorners(I); if (!e || !K0) continue;
-        for (const {S, m} of imgTargets(I)) {
-          if (!vis(S)) continue; const on = PERSP() || S.plane === ui.plane;
-          const one = (K, half) => {const s0 = w2s(K.TL, F), sx = w2s(V.add(K.TL, K.X), F), sy = w2s(V.add(K.TL, K.Y), F); if (!s0 || !sx || !sy) return;
-            g.save(); g.beginPath(); scrSegs(S, F).forEach((C, i) => {if (!i) g.moveTo(C[0][0], C[0][1]); g.bezierCurveTo(C[1][0], C[1][1], C[2][0], C[2][1], C[3][0], C[3][1]);}); g.closePath(); g.clip();
-            if (half) {/* demi-plan X < 0 (half = -1) ou X > 0 (half = 1) du plan de la forme */ const Fp = frameOf(doc, S.plane), B = 1e5, R = [[-B, -B], [B, -B], [B, B], [-B, B]], xw = q => Fp.o[0] + q[0] * Fp.u[0] + q[1] * Fp.v[0], P = [];
-              for (let k = 0; k < 4; k++) {const a = R[k], b = R[(k + 1) % 4], fa = half * xw(a), fb = half * xw(b); if (fa >= 0) P.push(a); if ((fa >= 0) !== (fb >= 0)) {const t = fa / (fa - fb); P.push([a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1])]);} }
-              if (P.length < 3) {g.restore(); return;} g.beginPath(); P.forEach((q, k) => {const sc = w2s(V.add(Fp.o, V.add(V.mul(Fp.u, q[0]), V.mul(Fp.v, q[1]))), F); if (sc) k ? g.lineTo(sc[0], sc[1]) : g.moveTo(sc[0], sc[1]);}); g.closePath(); g.clip();}
-            g.globalAlpha = (I.opa ?? 1) * (on ? 1 : 0.5); g.transform((sx[0] - s0[0]) / K.D.w, (sx[1] - s0[1]) / K.D.w, (sy[0] - s0[0]) / K.D.h, (sy[1] - s0[1]) / K.D.h, s0[0], s0[1]); if (K.rep) {g.fillStyle = imgPat(g, e, K.D.w, K.D.h); g.fillRect(-1e6 * K.D.w, -1e6 * K.D.h, 2e6 * K.D.w, 2e6 * K.D.h);} else g.drawImage(e, 0, 0); g.restore();};
+        for (const {S: T, m} of imgTargets(I)) {
+          if (T !== S) continue; const W = []; S.segs.forEach((sg, i) => {const C = segCtrl(doc, S, i); for (let k = 0; k < 16; k++)W.push(bez(C, k / 16));});
+          const Sc = W.map(toScr); if (Sc.some(q => !q)) continue;
+          const one = (K, half) => {
+            const X2 = V.dot(K.X, K.X), Y2 = V.dot(K.Y, K.Y), pix = p => {const d = V.sub(p, K.TL); return [V.dot(d, K.X) / X2 * K.D.w, V.dot(d, K.Y) / Y2 * K.D.h];};
+            /* moindres carrés : écran = A · (px, py, 1) */ let M = [[0, 0, 0], [0, 0, 0], [0, 0, 0]], bx = [0, 0, 0], by = [0, 0, 0];
+            W.forEach((p, k) => {const q = pix(p), v = [q[0], q[1], 1]; for (let r = 0; r < 3; r++) {for (let c = 0; c < 3; c++)M[r][c] += v[r] * v[c]; bx[r] += v[r] * Sc[k][0]; by[r] += v[r] * Sc[k][1];} });
+            const det3 = A => A[0][0] * (A[1][1] * A[2][2] - A[1][2] * A[2][1]) - A[0][1] * (A[1][0] * A[2][2] - A[1][2] * A[2][0]) + A[0][2] * (A[1][0] * A[2][1] - A[1][1] * A[2][0]), dt = det3(M); if (!(Math.abs(dt) > 1e-12)) return;
+            const sol = b => [0, 1, 2].map(j => det3(M.map((row, r) => row.map((x, c) => c === j ? b[r] : x))) / dt), X = sol(bx), Y = sol(by);
+            let Cl = W; if (half) {const P = []; for (let k = 0; k < W.length; k++) {const a = W[k], b = W[(k + 1) % W.length], fa = half * a[0], fb = half * b[0]; if (fa >= 0) P.push(a); if ((fa >= 0) !== (fb >= 0)) {const t = fa / (fa - fb); P.push(V.lerp(a, b, t));} } if (P.length < 3) return; Cl = P;}
+            const Cs = Cl === W ? Sc : Cl.map(toScr); if (Cs.some(q => !q)) return;
+            g.save(); g.beginPath(); Cs.forEach((q, k) => k ? g.lineTo(q[0], q[1]) : g.moveTo(q[0], q[1])); g.closePath(); g.clip();
+            g.globalAlpha = (I.opa ?? 1) * aMul; g.transform(X[0], Y[0], X[1], Y[1], X[2], Y[2]);
+            if (K.rep) {g.fillStyle = imgPat(g, e, K.D.w, K.D.h); g.fillRect(-1e5 * K.D.w, -1e5 * K.D.h, 2e5 * K.D.w, 2e5 * K.D.h);} else g.drawImage(e, 0, 0, K.D.w, K.D.h); g.restore();
+          };
           if (m === 'n') one(K0); else if (m === 'm') one(imgCornersM(K0)); else {one(K0, -1); one(imgCornersM(K0), 1);}
         }
       }
+    }
+    /* vue de dessin : l'image, plaquée sur sa cible, sous la couleur des voiles */
+    function imgDraw2D(g, F) {
+      if (!doc.images || !doc.images.length) return; const seen = new Set();
+      for (const I of doc.images) for (const {S} of imgTargets(I)) {if (seen.has(S) || !vis(S)) continue; seen.add(S); const on = PERSP() || S.plane === ui.plane; imgOnShape(g, S, q => w2s(q, F), on ? 1 : 0.5);}
     }
     /* cadre de la voile : « Image » — une seule façon d'en poser, d'en changer ou d'en retirer une */
     function imgPanel(par, S) {
