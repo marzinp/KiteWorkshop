@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="google" content="notranslate">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>AtelierCV v661</title>
+  <title>AtelierCV v662</title>
   <style>
     :root {
       --bg: #f4f3ef;
@@ -1244,7 +1244,7 @@
   <script id="engine">
     'use strict';
     /* ================= MOTEUR (sans DOM) ================= */
-    const VERSION = 'v661';
+    const VERSION = 'v662';
     const V = {
       add: (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]],
       sub: (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]],
@@ -4346,7 +4346,7 @@ const SF_HTML = "<!doctype html>\n<html lang=\"fr\">\n<head>\n<meta charset=\"ut
       const p = $('tools'); p.innerHTML = '';
       const cat = mkBtns(p, [['sail', 'Voilure', 'Dessiner et régler voiles, panneaux, coutures, fil — l\'armature est verrouillée (mais sert d\'accroche)'], ['frame', 'Armature', 'Dessiner et régler baguettes, câbles, connecteurs — voilure et bridage sont verrouillés (mais servent d\'accroche)'], ['bride', 'Bridage', 'Dessiner et régler brides, ligne de retenue, point fixe et queues — armature et voilure sont verrouillées (mais servent d\'accroche)']], ui.mode, m => setMode(m));
       /* v661 : Ligne de construction au bout des catégories — dans toute couche, sans en changer */
-      {const b = el('button', ui.tool === 'guide' ? 'on' : null, 'Ligne'); b.style.marginLeft = '6px'; b.title = tr('Ligne de construction (L), dans la couche courante : non calculée, elle sert de guide. Elle s\'aimante aux points, milieux, intersections et à la grille sans s\'y lier (ses points sont les siens) ; ce qu\'on trace dessus s\'y aimante sans s\'y lier non plus. Recliquer = sortir.'); b.onclick = () => setTool(ui.tool === 'guide' ? 'sel' : 'guide'); cat.append(b);}
+      {const b = el('button', ui.tool === 'guide' ? 'on' : null, 'Ligne de construction'); b.style.marginLeft = '6px'; b.title = tr('Ligne de construction (L), dans la couche courante : non calculée, elle sert de guide. Elle s\'aimante aux points, milieux, intersections et à la grille sans s\'y lier (ses points sont les siens) ; ce qu\'on trace dessus s\'y aimante sans s\'y lier non plus. Recliquer = sortir.'); b.onclick = () => setTool(ui.tool === 'guide' ? 'sel' : 'guide'); cat.append(b);}
       {const m = $('bMes'); if (m) m.classList.toggle('on', ui.tool === 'mesure');}
       const pan = ui.panelCircle || ui.panelOnce/* dessin d'un panneau (cadre de la voile) : ni « Créer une voile » ni « Couture » en surbrillance */, d = mkBtns(p, TOOLS[ui.mode], pan ? null : ui.tool === 'circle' ? 'poly' : ui.tool, k => setTool(k)); d.style.marginTop = '2px';
       /* v459-s133 : « Créer une voile » — forme libre ou cercle (l'ancien outil Cercle) */ if (ui.mode === 'sail' && !pan && (ui.tool === 'poly' || ui.tool === 'circle')) {const o = mkBtns(p, [['poly', 'Forme libre', 'Un clic par sommet, fermer sur le premier point.'], ['circle', 'Cercle', 'Clic au centre, clic au rayon (touche O).']], ui.tool, k => setTool(k)); o.style.marginTop = '2px';}
