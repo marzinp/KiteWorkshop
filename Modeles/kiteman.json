@@ -1,6 +1,6 @@
 {
  "v": 3,
- "nid": 384,
+ "nid": 419,
  "points": {
   "p1": [
    -400,
@@ -64,8 +64,8 @@
   ],
   "p42": [
    0,
-   146.59432705960836,
-   1958.4045283528003
+   379.66047276334353,
+   1957.0939048512587
   ],
   "p120": [
    -733.3615401739376,
@@ -96,6 +96,16 @@
    852.0704430159357,
    -468.44966219932434,
    -1.4616600448926431
+  ],
+  "p136": [
+   -499.2246024141288,
+   -2000,
+   0
+  ],
+  "p137": [
+   499.2246024141288,
+   -2000,
+   0
   ],
   "p138": [
    -199.07589310258732,
@@ -129,8 +139,8 @@
   ],
   "p198": [
    0,
-   58.37828980961385,
-   869.5524533075709
+   161.8347372683405,
+   867.9445640653662
   ],
   "p203": [
    0,
@@ -172,11 +182,6 @@
    1000,
    0
   ],
-  "p277": [
-   -496.2367016494039,
-   -1998.0597521811178,
-   0
-  ],
   "p279": [
    -632.3809532316399,
    -1998.0597521811178,
@@ -184,11 +189,6 @@
   ],
   "p285": [
    632.3809532316399,
-   -1998.0597521811178,
-   0
-  ],
-  "p287": [
-   496.2367016494039,
    -1998.0597521811178,
    0
   ],
@@ -320,8 +320,8 @@
     "gsm": 40,
     "fabId": "t_rny",
     "fab": "Ripstop nylon 40 g",
-    "colAsym": true,
-    "couleur": "#ff0000"
+    "couleur": "#ff0000",
+    "colAsym": true
    },
    "name": "Voile 1 · P1",
    "voile": "Voile 1"
@@ -492,8 +492,8 @@
     "gsm": 40,
     "fabId": "t_rny",
     "fab": "Ripstop nylon 40 g",
-    "colAsym": true,
-    "couleur": "#ff0000"
+    "couleur": "#ff0000",
+    "colAsym": true
    },
    "name": "Voile 1 · P3",
    "voile": "Voile 1"
@@ -588,8 +588,8 @@
     "fabId": "t_rny",
     "fab": "Ripstop nylon 40 g",
     "D": 0.005,
-    "colAsym": true,
-    "couleur": "#ff0000"
+    "couleur": "#ff0000",
+    "colAsym": true
    },
    "name": "Voile 1 · P4",
    "voile": "Voile 1"
@@ -737,8 +737,8 @@
     "fabId": "t_rny",
     "fab": "Ripstop nylon 40 g",
     "D": 0.005,
-    "colAsym": true,
-    "couleur": "#ff0000"
+    "couleur": "#ff0000",
+    "colAsym": true
    },
    "name": "Voile 1 · P6",
    "voile": "Voile 1"
@@ -881,7 +881,7 @@
    "plane": "face",
    "pts": [
     "p217",
-    "p277",
+    "p136",
     "p279",
     "p242",
     "p331"
@@ -956,81 +956,10 @@
     "fab": "Ripstop nylon 40 g",
     "D": 0.005,
     "couleur": "#ffffff",
-    "colAsym": true
+    "colAsym": true,
+    "por": 0.6
    },
    "name": "Voile 1 · P9",
-   "voile": "Voile 1"
-  },
-  {
-   "id": "s364",
-   "kind": "sail",
-   "closed": true,
-   "plane": "face",
-   "pts": [
-    "p217",
-    "p287",
-    "p24",
-    "p363"
-   ],
-   "segs": [
-    {
-     "straight": true,
-     "c1": null,
-     "c2": null,
-     "edge": {
-      "type": "ourlet",
-      "host": null,
-      "mode": "glissant"
-     }
-    },
-    {
-     "straight": true,
-     "c1": null,
-     "c2": null,
-     "edge": {
-      "type": "ourlet",
-      "host": null,
-      "mode": "glissant",
-      "auto": true
-     }
-    },
-    {
-     "straight": true,
-     "c1": null,
-     "c2": null,
-     "edge": {
-      "type": "ourlet",
-      "host": null,
-      "mode": "glissant"
-     }
-    },
-    {
-     "straight": true,
-     "c1": null,
-     "c2": null,
-     "edge": {
-      "type": "ourlet",
-      "host": null,
-      "mode": "glissant"
-     }
-    }
-   ],
-   "props": {
-    "E1": 60,
-    "E2": 50,
-    "G": 3,
-    "nu": 0.25,
-    "ang": 0,
-    "ret": 0,
-    "hemEA": 3000,
-    "gsm": 40,
-    "fabId": "t_rny",
-    "fab": "Ripstop nylon 40 g",
-    "D": 0.005,
-    "colAsym": true,
-    "couleur": "#ffffff"
-   },
-   "name": "Voile 1 · P10 ′",
    "voile": "Voile 1"
   },
   {
@@ -1041,7 +970,7 @@
    "pts": [
     "p363",
     "p23",
-    "p277",
+    "p136",
     "p217"
    ],
    "segs": [
@@ -1099,8 +1028,8 @@
     "fabId": "t_rny",
     "fab": "Ripstop nylon 40 g",
     "D": 0.005,
-    "colAsym": true,
-    "couleur": "#ff0000"
+    "couleur": "#ff0000",
+    "colAsym": true
    },
    "name": "Voile 1 · P10",
    "voile": "Voile 1"
@@ -1380,9 +1309,9 @@
    "plane": "face",
    "pts": [
     "p279",
-    "p277",
+    "p136",
     "p217",
-    "p287",
+    "p137",
     "p285"
    ],
    "segs": [
@@ -1550,7 +1479,7 @@
    "ends": {}
   },
   {
-   "id": "s380",
+   "id": "s378",
    "kind": "baguette",
    "closed": false,
    "plane": "face",
@@ -1601,79 +1530,6 @@
     "passants": "points"
    },
    "name": "Latte 7a",
-   "kinks": {},
-   "ends": {
-    "p20": {
-     "rac": {
-      "type": "rint",
-      "L": 100,
-      "de": 6,
-      "di": 4,
-      "cone": false,
-      "de2": 2,
-      "di2": 0,
-      "cprof": 1,
-      "E": 135,
-      "sigR": 1500,
-      "matId": "cp",
-      "mat": "Carbone pultrudé",
-      "compId": "c_tc64"
-     }
-    }
-   }
-  },
-  {
-   "id": "s381",
-   "kind": "baguette",
-   "closed": false,
-   "plane": "face",
-   "pts": [
-    "p20",
-    "p300",
-    "p9"
-   ],
-   "segs": [
-    {
-     "straight": true,
-     "c1": null,
-     "c2": null,
-     "edge": {
-      "type": "ourlet",
-      "host": null,
-      "mode": "glissant"
-     }
-    },
-    {
-     "straight": true,
-     "c1": null,
-     "c2": null,
-     "edge": {
-      "type": "ourlet",
-      "host": null,
-      "mode": "glissant"
-     }
-    }
-   ],
-   "props": {
-    "forme": "rond",
-    "de": 8,
-    "di": 6,
-    "b": 10,
-    "e": 1.5,
-    "E": 40,
-    "sigR": 800,
-    "droit": true,
-    "sur": 0,
-    "creux": 1,
-    "matId": "fv",
-    "mat": "Fibre de verre",
-    "compId": "comp_umv98nybw",
-    "tenue": "fourreau-ferme",
-    "renfort": 10,
-    "tenueSet": true,
-    "passants": "points"
-   },
-   "name": "Latte 7b",
    "kinks": {},
    "ends": {
     "p20": {
@@ -1756,7 +1612,7 @@
    "name": "Bride 3"
   },
   {
-   "id": "s382",
+   "id": "s380",
    "kind": "baguette",
    "closed": false,
    "plane": "face",
@@ -1818,7 +1674,7 @@
     "E": 135,
     "sigR": 1500,
     "droit": true,
-    "sur": 6.5,
+    "sur": 3,
     "creux": 1,
     "matId": "cp",
     "mat": "Carbone pultrudé",
@@ -1851,7 +1707,7 @@
    }
   },
   {
-   "id": "s383",
+   "id": "s381",
    "kind": "baguette",
    "closed": false,
    "plane": "face",
@@ -1954,53 +1810,32 @@
    "name": "Bride 4"
   },
   {
-   "id": "s244",
+   "id": "s387",
    "kind": "baguette",
    "closed": false,
    "plane": "face",
    "pts": [
     "p242",
-    "p240",
-    "p243"
+    "p240"
    ],
    "segs": [
     {
      "straight": false,
      "c1": [
-      286.01540143286735,
+      149.64036940796802,
       0,
-      27.622780410244776
+      14.451959733484527
      ],
      "c2": [
-      -330.3451902971732,
-      -10.447804424836352,
-      2.089912418576988e-15
+      -157.51192306552286,
+      -4.981618667697376,
+      9.964913483149214e-16
      ],
      "edge": {
       "type": "ourlet",
       "host": null,
       "mode": "glissant"
-     },
-     "smB": true
-    },
-    {
-     "straight": false,
-     "c1": [
-      330.3451902971732,
-      -10.447804424836352,
-      2.089912418576988e-15
-     ],
-     "c2": [
-      -286.01540143286735,
-      0,
-      27.622780410244776
-     ],
-     "edge": {
-      "type": "ourlet",
-      "host": null,
-      "mode": "glissant"
-     },
-     "smA": true
+     }
     }
    ],
    "props": {
@@ -2012,7 +1847,7 @@
     "E": 135,
     "sigR": 1500,
     "droit": true,
-    "sur": 3,
+    "sur": 1.5,
     "creux": 1,
     "cone": false,
     "de2": 2,
@@ -2027,10 +1862,23 @@
     "passants": "points",
     "side": "ext"
    },
-   "name": "Latte 4",
-   "ends": {},
-   "kinks": {
-    "p240": "geom"
+   "name": "Latte 4a.1a",
+   "kinks": {},
+   "ends": {
+    "p240": {
+     "rac": {
+      "type": "rint",
+      "L": 100,
+      "forme": "rond",
+      "de": 4,
+      "di": 0,
+      "E": 135,
+      "sigR": 1500,
+      "matId": "cp",
+      "mat": "Carbone pultrudé",
+      "compId": "comp_umv9kvxor"
+     }
+    }
    }
   },
   {
@@ -2173,7 +2021,228 @@
    "name": "Câble 5"
   },
   {
-   "id": "s349",
+   "id": "s370",
+   "kind": "baguette",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p12",
+    "p375",
+    "p10",
+    "p300",
+    "p132",
+    "p316"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "forme": "rond",
+    "de": 3,
+    "di": 0,
+    "b": 10,
+    "e": 1.5,
+    "E": 135,
+    "sigR": 1500,
+    "droit": true,
+    "sur": 0,
+    "creux": 1,
+    "cone": false,
+    "de2": 2,
+    "di2": 0,
+    "cprof": 1,
+    "matId": "cp",
+    "mat": "Carbone pultrudé",
+    "compId": "c_jc3",
+    "tenue": "fourreau-ouvert",
+    "renfort": 10,
+    "passants": "points",
+    "tenueSet": true,
+    "ouvertBout": "deux"
+   },
+   "name": "Baguette 1 ′",
+   "kinks": {
+    "p375": "geom",
+    "p10": "geom",
+    "p300": "geom",
+    "p132": "geom"
+   }
+  },
+  {
+   "id": "s371",
+   "kind": "baguette",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p269",
+    "p375",
+    "p5",
+    "p299",
+    "p131",
+    "p315"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "forme": "rond",
+    "de": 3,
+    "di": 0,
+    "b": 10,
+    "e": 1.5,
+    "E": 135,
+    "sigR": 1500,
+    "droit": true,
+    "sur": 0,
+    "creux": 1,
+    "cone": false,
+    "de2": 2,
+    "di2": 0,
+    "cprof": 1,
+    "matId": "cp",
+    "mat": "Carbone pultrudé",
+    "compId": "c_jc3",
+    "tenue": "fourreau-ouvert",
+    "renfort": 10,
+    "passants": "points",
+    "tenueSet": true,
+    "ouvertBout": "deux"
+   },
+   "name": "Baguette 1",
+   "kinks": {
+    "p375": "geom",
+    "p5": "geom",
+    "p299": "geom",
+    "p131": "geom"
+   }
+  },
+  {
+   "id": "s377",
+   "kind": "cable",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p4",
+    "p9"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 8000,
+    "rac": 65
+   },
+   "name": "Câble 2"
+  },
+  {
+   "id": "s404",
    "kind": "sail",
    "closed": true,
    "plane": "face",
@@ -2248,14 +2317,14 @@
     "gsm": 40,
     "fabId": "t_rny",
     "fab": "Ripstop nylon 40 g",
-    "colAsym": true,
-    "couleur": "#ffffff"
+    "couleur": "#ffffff",
+    "colAsym": true
    },
    "name": "Voile 1 · P1 ′",
    "voile": "Voile 1"
   },
   {
-   "id": "s350",
+   "id": "s405",
    "kind": "sail",
    "closed": true,
    "plane": "face",
@@ -2344,7 +2413,7 @@
    "voile": "Voile 1"
   },
   {
-   "id": "s351",
+   "id": "s406",
    "kind": "sail",
    "closed": true,
    "plane": "face",
@@ -2415,14 +2484,14 @@
     "gsm": 40,
     "fabId": "t_rny",
     "fab": "Ripstop nylon 40 g",
-    "colAsym": true,
-    "couleur": "#ffffff"
+    "couleur": "#ffffff",
+    "colAsym": true
    },
    "name": "Voile 1 · P3 ′",
    "voile": "Voile 1"
   },
   {
-   "id": "s352",
+   "id": "s407",
    "kind": "sail",
    "closed": true,
    "plane": "face",
@@ -2505,14 +2574,14 @@
     "fabId": "t_rny",
     "fab": "Ripstop nylon 40 g",
     "D": 0.005,
-    "colAsym": true,
-    "couleur": "#ffffff"
+    "couleur": "#ffffff",
+    "colAsym": true
    },
    "name": "Voile 1 · P4 ′",
    "voile": "Voile 1"
   },
   {
-   "id": "s353",
+   "id": "s408",
    "kind": "sail",
    "closed": true,
    "plane": "face",
@@ -2580,7 +2649,7 @@
    "voile": "Voile 1"
   },
   {
-   "id": "s354",
+   "id": "s409",
    "kind": "sail",
    "closed": true,
    "plane": "face",
@@ -2652,14 +2721,14 @@
     "fabId": "t_rny",
     "fab": "Ripstop nylon 40 g",
     "D": 0.005,
-    "colAsym": true,
-    "couleur": "#ffffff"
+    "couleur": "#ffffff",
+    "colAsym": true
    },
    "name": "Voile 1 · P6 ′",
    "voile": "Voile 1"
   },
   {
-   "id": "s355",
+   "id": "s410",
    "kind": "sail",
    "closed": true,
    "plane": "face",
@@ -2719,7 +2788,7 @@
    "voile": "Voile 1"
   },
   {
-   "id": "s356",
+   "id": "s411",
    "kind": "sail",
    "closed": true,
    "plane": "face",
@@ -2790,13 +2859,13 @@
    "voile": "Voile 1"
   },
   {
-   "id": "s357",
+   "id": "s412",
    "kind": "sail",
    "closed": true,
    "plane": "face",
    "pts": [
     "p217",
-    "p287",
+    "p137",
     "p285",
     "p243",
     "p331"
@@ -2866,21 +2935,54 @@
     "fab": "Ripstop nylon 40 g",
     "D": 0.005,
     "couleur": "#ff0000",
-    "colAsym": true
+    "colAsym": true,
+    "por": 0.6
    },
    "name": "Voile 1 · P9 ′",
    "voile": "Voile 1"
   },
   {
-   "id": "s358",
-   "kind": "cable",
-   "closed": false,
+   "id": "s413",
+   "kind": "sail",
+   "closed": true,
    "plane": "face",
    "pts": [
-    "p8",
-    "p121"
+    "p363",
+    "p24",
+    "p137",
+    "p217"
    ],
    "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
     {
      "straight": true,
      "c1": null,
@@ -2893,47 +2995,25 @@
     }
    ],
    "props": {
-    "EA": 4000,
-    "rac": 16,
-    "d": 2,
-    "ml": 2.6,
-    "compId": "cable_umvb20yb7",
-    "mat": "Polyester 2mm"
+    "E1": 60,
+    "E2": 50,
+    "G": 3,
+    "nu": 0.25,
+    "ang": 0,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 40,
+    "fabId": "t_rny",
+    "fab": "Ripstop nylon 40 g",
+    "D": 0.005,
+    "couleur": "#ffffff",
+    "colAsym": true
    },
-   "name": "Câble 4 ′"
+   "name": "Voile 1 · P10 ′",
+   "voile": "Voile 1"
   },
   {
-   "id": "s359",
-   "kind": "cable",
-   "closed": false,
-   "plane": "dessus",
-   "pts": [
-    "p198",
-    "p300"
-   ],
-   "segs": [
-    {
-     "straight": true,
-     "c1": null,
-     "c2": null,
-     "edge": {
-      "type": "ourlet",
-      "host": null,
-      "mode": "glissant"
-     }
-    }
-   ],
-   "props": {
-    "EA": 4000,
-    "rac": 12.5,
-    "compId": "k_pe1",
-    "mat": "Polyester tressé 1 mm",
-    "bride": true
-   },
-   "name": "Bride 1 ′"
-  },
-  {
-   "id": "s368",
+   "id": "s414",
    "kind": "sail",
    "closed": true,
    "plane": "face",
@@ -3005,19 +3085,20 @@
     "fabId": "t_rny",
     "fab": "Ripstop nylon 40 g",
     "D": 0.005,
+    "couleur": "#ff0000",
     "colAsym": true
    },
    "name": "Voile 1 · P11 ′",
    "voile": "Voile 1"
   },
   {
-   "id": "s377",
+   "id": "s415",
    "kind": "cable",
    "closed": false,
    "plane": "face",
    "pts": [
-    "p4",
-    "p9"
+    "p8",
+    "p121"
    ],
    "segs": [
     {
@@ -3032,147 +3113,26 @@
     }
    ],
    "props": {
-    "EA": 8000,
-    "rac": 65
+    "EA": 4000,
+    "rac": 16,
+    "d": 2,
+    "ml": 2.6,
+    "compId": "cable_umvb20yb7",
+    "mat": "Polyester 2mm"
    },
-   "name": "Câble 2"
+   "name": "Câble 4 ′"
   },
   {
-   "id": "s378",
+   "id": "s416",
    "kind": "baguette",
    "closed": false,
    "plane": "face",
    "pts": [
-    "p315",
-    "p131",
-    "p299",
-    "p5",
-    "p375",
-    "p269"
-   ],
-   "segs": [
-    {
-     "straight": true,
-     "c1": null,
-     "c2": null,
-     "edge": {
-      "type": "ourlet",
-      "host": null,
-      "mode": "glissant"
-     }
-    },
-    {
-     "straight": true,
-     "c1": null,
-     "c2": null,
-     "edge": {
-      "type": "ourlet",
-      "host": null,
-      "mode": "glissant"
-     }
-    },
-    {
-     "straight": true,
-     "c1": null,
-     "c2": null,
-     "edge": {
-      "type": "ourlet",
-      "host": null,
-      "mode": "glissant"
-     }
-    },
-    {
-     "straight": true,
-     "c1": null,
-     "c2": null,
-     "edge": {
-      "type": "ourlet",
-      "host": null,
-      "mode": "glissant"
-     }
-    },
-    {
-     "straight": true,
-     "c1": null,
-     "c2": null,
-     "edge": {
-      "type": "ourlet",
-      "host": null,
-      "mode": "glissant"
-     }
-    }
-   ],
-   "props": {
-    "forme": "rond",
-    "de": 2.1,
-    "di": 0,
-    "b": 10,
-    "e": 1.5,
-    "E": 40,
-    "sigR": 800,
-    "droit": true,
-    "sur": 4.9,
-    "creux": 1,
-    "cone": false,
-    "de2": 2,
-    "di2": 0,
-    "cprof": 1,
-    "matId": "fv",
-    "mat": "Fibre de verre",
-    "compId": "comp_umvilndlp",
-    "tenue": "noeuds",
-    "renfort": 10,
-    "passants": "points",
-    "tenueSet": true,
-    "side": "ext"
-   },
-   "name": "Baguette 1",
-   "kinks": {}
-  },
-  {
-   "id": "s379",
-   "kind": "baguette",
-   "closed": false,
-   "plane": "face",
-   "pts": [
-    "p316",
-    "p132",
+    "p9",
     "p300",
-    "p10",
-    "p375",
-    "p12"
+    "p20"
    ],
    "segs": [
-    {
-     "straight": true,
-     "c1": null,
-     "c2": null,
-     "edge": {
-      "type": "ourlet",
-      "host": null,
-      "mode": "glissant"
-     }
-    },
-    {
-     "straight": true,
-     "c1": null,
-     "c2": null,
-     "edge": {
-      "type": "ourlet",
-      "host": null,
-      "mode": "glissant"
-     }
-    },
-    {
-     "straight": true,
-     "c1": null,
-     "c2": null,
-     "edge": {
-      "type": "ourlet",
-      "host": null,
-      "mode": "glissant"
-     }
-    },
     {
      "straight": true,
      "c1": null,
@@ -3196,30 +3156,146 @@
    ],
    "props": {
     "forme": "rond",
-    "de": 2.1,
-    "di": 0,
+    "de": 8,
+    "di": 6,
     "b": 10,
     "e": 1.5,
     "E": 40,
     "sigR": 800,
     "droit": true,
-    "sur": 4.9,
+    "sur": 0,
+    "creux": 1,
+    "matId": "fv",
+    "mat": "Fibre de verre",
+    "compId": "comp_umv98nybw",
+    "tenue": "fourreau-ferme",
+    "renfort": 10,
+    "tenueSet": true,
+    "passants": "points"
+   },
+   "name": "Latte 7a ′",
+   "kinks": {},
+   "ends": {
+    "p20": {
+     "rac": {
+      "type": "rint",
+      "L": 100,
+      "de": 6,
+      "di": 4,
+      "cone": false,
+      "de2": 2,
+      "di2": 0,
+      "cprof": 1,
+      "E": 135,
+      "sigR": 1500,
+      "matId": "cp",
+      "mat": "Carbone pultrudé",
+      "compId": "c_tc64"
+     }
+    }
+   }
+  },
+  {
+   "id": "s417",
+   "kind": "cable",
+   "closed": false,
+   "plane": "dessus",
+   "pts": [
+    "p198",
+    "p300"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 4000,
+    "rac": 12.5,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm",
+    "bride": true
+   },
+   "name": "Bride 1 ′"
+  },
+  {
+   "id": "s418",
+   "kind": "baguette",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p243",
+    "p240"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      -149.64036940796802,
+      0,
+      14.451959733484527
+     ],
+     "c2": [
+      157.51192306552286,
+      -4.981618667697376,
+      9.964913483149214e-16
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "forme": "rond",
+    "de": 6,
+    "di": 4,
+    "b": 10,
+    "e": 1.5,
+    "E": 135,
+    "sigR": 1500,
+    "droit": true,
+    "sur": 1.5,
     "creux": 1,
     "cone": false,
     "de2": 2,
     "di2": 0,
     "cprof": 1,
-    "matId": "fv",
-    "mat": "Fibre de verre",
-    "compId": "comp_umvilndlp",
+    "matId": "cp",
+    "mat": "Carbone pultrudé",
+    "compId": "c_tc64",
     "tenue": "noeuds",
     "renfort": 10,
-    "passants": "points",
     "tenueSet": true,
+    "passants": "points",
     "side": "ext"
    },
-   "name": "Baguette 1 ′",
-   "kinks": {}
+   "name": "Latte 4a.1a ′",
+   "kinks": {},
+   "ends": {
+    "p240": {
+     "rac": {
+      "type": "rint",
+      "L": 100,
+      "forme": "rond",
+      "de": 4,
+      "di": 0,
+      "E": 135,
+      "sigR": 1500,
+      "matId": "cp",
+      "mat": "Carbone pultrudé",
+      "compId": "comp_umv9kvxor"
+     }
+    }
+   }
   }
  ],
  "offset": {
@@ -3229,7 +3305,7 @@
   "rot": 0
  },
  "h": 50,
- "hk": 15,
+ "hk": 35,
  "hMode": "rel",
  "deduce": 1,
  "nodes": {
@@ -3367,6 +3443,26 @@
    "auto": true,
    "name": "N76"
   },
+  "p315": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N77"
+  },
+  "p316": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N78"
+  },
+  "p5": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N81"
+  },
+  "p10": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N82"
+  },
   "p299": {
    "type": "rigide",
    "auto": true,
@@ -3377,91 +3473,58 @@
    "auto": true,
    "name": "N84"
   },
-  "p5": {
+  "p131": {
    "type": "rigide",
    "auto": true,
    "name": "N85"
   },
-  "p131": {
+  "p132": {
    "type": "rigide",
    "auto": true,
    "name": "N86"
   },
-  "p315": {
+  "p375": {
    "type": "rigide",
    "auto": true,
    "name": "N87"
   },
-  "p375": {
+  "p136": {
    "type": "rigide",
    "auto": true,
    "name": "N88"
   },
-  "p10": {
+  "p137": {
    "type": "rigide",
    "auto": true,
    "name": "N89"
-  },
-  "p132": {
-   "type": "rigide",
-   "auto": true,
-   "name": "N90"
-  },
-  "p316": {
-   "type": "rigide",
-   "auto": true,
-   "name": "N91"
-  },
-  "p277": {
-   "type": "rigide",
-   "auto": true,
-   "name": "N92"
-  },
-  "p287": {
-   "type": "rigide",
-   "auto": true,
-   "name": "N93"
   }
  },
- "name": "kiteman",
+ "name": "Kiteman",
  "sym": true,
  "symMap": {
-  "p8": "p1",
-  "p9": "p4",
   "p10": "p5",
-  "p24": "p23",
-  "p121": "p120",
-  "p123": "p122",
-  "p132": "p131",
-  "p139": "p138",
-  "p184": "p183",
-  "p190": "p189",
-  "p206": "p205",
-  "p243": "p242",
+  "p8": "p1",
   "p269": "p12",
-  "p285": "p279",
-  "p287": "p277",
   "p300": "p299",
+  "p123": "p122",
+  "p9": "p4",
+  "p121": "p120",
+  "p243": "p242",
+  "p132": "p131",
+  "p206": "p205",
+  "p190": "p189",
+  "p322": "p321",
   "p316": "p315",
-  "p322": "p321"
+  "p184": "p183",
+  "p137": "p136",
+  "p285": "p279",
+  "p24": "p23",
+  "p139": "p138"
  },
  "tails": {},
  "lests": {},
  "presets": {
   "comp": [
-   {
-    "id": "c_jc3",
-    "name": "Jonc carbone Ø3mm",
-    "vals": {
-     "forme": "rond",
-     "de": 3,
-     "di": 0,
-     "E": 135,
-     "sigR": 1500,
-     "matId": "cp",
-     "mat": "Carbone pultrudé"
-    }
-   },
    {
     "id": "comp_umv44djpr",
     "name": "Tube carbone 7.5/6.2",
@@ -3600,6 +3663,19 @@
      "mat": "Fibre de verre",
      "forme": "rond"
     }
+   },
+   {
+    "id": "c_jc3",
+    "name": "Jonc carbone Ø3mm",
+    "vals": {
+     "forme": "rond",
+     "de": 3,
+     "di": 0,
+     "E": 135,
+     "sigR": 1500,
+     "matId": "cp",
+     "mat": "Carbone pultrudé"
+    }
    }
   ],
   "cable": [
@@ -3624,17 +3700,6 @@
   ],
   "calc": [
    {
-    "id": "p_fin",
-    "name": "Précis",
-    "vals": {
-     "hk": 35,
-     "tol": 0.0002,
-     "maxIt": 400000,
-     "stages": 0,
-     "imperf": true
-    }
-   },
-   {
     "id": "p_rap",
     "name": "Estimation",
     "vals": {
@@ -3655,9 +3720,33 @@
      "stages": 0,
      "imperf": true
     }
+   },
+   {
+    "id": "p_fin",
+    "name": "Précis",
+    "vals": {
+     "hk": 35,
+     "tol": 0.0002,
+     "maxIt": 400000,
+     "stages": 0,
+     "imperf": true
+    }
    }
   ],
   "tissu": [
+   {
+    "id": "t_mou",
+    "name": "Moustiquaire fibre de verre",
+    "vals": {
+     "E1": 60,
+     "E2": 60,
+     "G": 2,
+     "nu": 0.3,
+     "gsm": 150,
+     "D": 0.08,
+     "por": 0.6
+    }
+   },
    {
     "id": "t_rny",
     "name": "Ripstop nylon 40 g",
@@ -3673,28 +3762,28 @@
   ]
  },
  "rest": {
-  "key": "15cx0x51t06i2vl4h",
-  "n": 415,
-  "dx": "4C65TLiysz88naiQVvf9v/TFuXgCvjBAgH/TU+DCD0ChY/lbUPYTwHQomMcDC9q/ACnal9z4DEB2zCQ8OM0jwF6Sg4zG00jAgLrFPYfhFkDAnoXRz9wwwI4l4s+zX1vAQNv87A/6EUAUfMvY7L0vwFR7VqTVclzAwBAPReFpB0Do5z6syhQtwHCPysWP9FzAdOWUbsHxm7+AaA+OHikNwEqqoNc0clPA9JzcW5NCwz/QFuuuJpQGwLKbWvKfM0XALp17jjpAwT9CqyYSTC8BwIhlLETHjiXAwsxpToOKhz9AQEeoOkoEwGTiXSfDlkZAAMBRByDFhj9gRr5zt8kDwMokWPqVikZAADBqPrOhsT9YjYznpk4EwIm9wTRSCkZAADIul9eQ8D90WEdGjPcEwEqLt+BhPDpAgFsmiogqEUCJBuoHHK4VwGpMsekGbBtAgDlV9lXLEkDC9ggc/FQXwNl3m9+CMxNABjFJ0Bwupz98ZSTiGgkJwIsjo226fz9AACFlab4TEkBxGYvKAcgBwML9cE+hdBbAwMRBOY7CJUAwKe6ufyD3v0WnXfjqW0jAwGWKd+i+M0DAkXg0dy/0vzNzwCmuK1nAQLznsD6XPkCADvBy5d/7vwXAuUxlEmTAQISFNTlWNUAgDsmetVL0v2cOpY1px1vAAP9HLg8LNUBY3uMXACQSwKan0d7bfFbA4Jb9/RiPNEBIUg8VDMMdwK4jsT8oKVHAsZxiHnykx79cA19H0IodwNnLQig+XVRAQB4x4idjA0CMXpUe/c8VwDeC8F15T0pAgBFLiKyODECc94lCpnUOwFsv3tfb/j9AgHNCaekgEkD+b0hzSKIEwLhHbmCdOyxAAGC4NIQpF0AWX0GzClIEwFqXKuyYmh/AABuVXWVAF0DoKc4MwpcCwFj/v0go9DHAAE7YFKaTHEDgajS7erb/v4IeetRLh0DAgMMk/0jnIECAP6LV8hL7vxwf6/LpGknAgPC0aabTGECUYf8vTV8AwMxdOYFseznAAL1rqDKuDEAUJBZ38BUDwGcbYGwZt+c/8fMxHbZunb+YsodpWecBwAemn6dGhU9AMNDJQ1H+sL/42hQBTxoMwGaw5wsVh1JAeJqCQJCyvL8IHJgyXoITwEB9XOOeN1RALAHtgNIvxb8QmM3TB90YwGQ4CzWKy1RAwPjnzGLpKkBg+JnOSdHxvxzMfJwr31PAgHJPwHSoMUBAD4B5fCniv1QylUevcFrAALrV2Znp+r8AERjuhXHPv9rjY0lRVEbAgFeOC+LFJsB40xgaVCX0P45m706p+UHAAK3sfhGiNMCAPFkO3VcEQI3iTd4y/jvAIHFwsj4kOsCG+MTGXwkoQDcEp7Qn1j9AYC6qgQX7OcCw1TsG1QIoQBO3YplMj0BAYERrC+P4OMBxEkA4JUIoQBC8MUA5WkFAAAnkfOL7OMBDmg2wLZkoQFbJ9cQMMkJA4OqxMc58OcDfMuJDE9soQKnoUl0f/kJA4DpSuUwzOsBbwDA0bwwpQAooJ/AHwUNAoCj/PIgDO8DclR9tzDMpQMCX4thnfkRAwMcO/J7hO8DZ3ubxIlUpQADgrOxxOEVAQBSldN3HPMAg47L/snIpQED3ujFl8EVAwFMpf0CzPcCU/EwRy40pQE2w0cf6pkZAQCbxIRCiPsDgfiFCNacpQEJwVoaiXEdAoGX4Y0GTP8BEcMPIcL8pQAF1C9GiEUhAQOoG+RRDQMB8d+nE0NYpQEh3sKUpxkhAwAi6ccRFP8AsQNu3qSAsQLcGZXD8YThAwHXhdcA8PsBZBOlGQxksQNqssZS+TzZAgIFT3pUzPcBcFuUozREsQMmPNHpvPTRAAFlDQQoqPMADl/jpTQosQGwlO3AWKzJAwEKtjasfO8D38egZ1gIsQCDbx+fFGDBAwBaED5MTOsBxHTb1jPsrQBHc6QVTDSxAgHurItUDOcDUDE37z/QrQNR+M0xS6idAgHvYLg3sN8D5E/m/ie8rQP1wFqKSyiNAgLdSIj/BNsC8pyLJQe4rQMBFzrFiZx9AwKrWqV5lNcDtPs0tF/krQDTuHDJjbxdAQF6JbkuKM8CqObFINDEsQKRcEWQCQBBAwO1RTujvMcDtZQzVJg4rQPq8bhr+Uh1AgBEe+zG3MMCVaQidKbwmQIcU5B3aVxxAgMcA7pbuIsCiiQ72KBMVQPtXf64g/zvAALBgIIVmBcCYIRuuKFcFQNLgs0/O8kDAAEhw2eknB0DA8x4JFnDfP28pec9J6ETAAE8/9S5LMcDHDH20FEgtQIQZOhY1CAtAgJqKm6uvL8C9j3ACuH8wQJiDi+i2XxZAAEr3rAFmIMCehydlL6cpQIxOZDG1WD/AALDIYYtx8b/oVOeQJrUbQKUFTjn8dUbAAHnrAbNqHEAAPCVowhalv5AnuQxcbU7AANeG0qOiHUBgBFAwqcQPQE624w4CKlfAACS/g30nMUCAjBYd0WTVP1r4p8GedmDAwDxOnat4NEAAls5K1qzFvyNpXIbeZGHAwKWCfMtaOEAAUu/13PDmv1lgfpJ2WWLAR6JuOnHBtz+AB3nfWmQnwJggF4nPGzjAAML8OF9X8j8EmBaV9nATwIIZkNTAY0bAAN4Rxaw0G0AgbVKWPVUTQEThg08QSFjAQFhTb8wAJ0CcEdflF40nQO+h/LaofGDAwNIFmrg6MUC8kWf8cRsoQPJgCus9+lvAQHNmmYtsIEDwZyrFpdnzP+RbK/IiNkfAAJTys9YOEkDw3kvK5vkAwDyK11XcyR7AAAANNXIoEECx/b+dZlsBwM3ktC+eKwlAXU0YX08Nwr9qlg4+RlEhwKNnAyluhVBA4FVy1h4uvb8fIBWDRd8jwHh6pQb55UdAxw5PUxwDs78sbzwZw5wmwNbu8CvN1zpA1QXnMSzbnj9OjR0yGaYpwOZxAMgJHw5AAFDI+Fqx7b+8sHnuY10TwCT9f+9+PUbAwD35Sp0lGsAgDLk6oNESQNLHEqOnJljA4KtampEXJsC97Ljlvx8qQKxwwA+xIUTAQMHzfOqYIcDPUJGCzikwQM4gvJv5dFPAwA0fD64zFMCU21S1Z4MyQIp98Px+Ql3AgNMB+ljRDMAW+vcOp0I0QCjFU+PpB2PAAP/trT1lBcDswKszuHM2QPiq/cpeU2fAgPIf1lcfAMCgK+gvmgA5QHP6P+M2l2vAAENc43W5+L+021a6Rro7QEHFikXW2G/AAN//LihZ878wIYTRRog+QHtT1hkkDXLAAO4GhLj47r8Sixpa5a9AQDJyAdwjLnTAAHT859hk6b9kYoCUBR5CQLkbz9mBT3bAACBmCt1a5b88sSFOao1DQMF70rQ6cXjAAK7tb8hu4r8chemtiv1EQG5DXpJCk3rAAO7QzitV4L8ApnVuIG5GQICYVlOMtXzAAMh/1nSx3b/MKnZZBd9HQJgQ3hsM2H7AMC0ftO6Rvr+Q5dXH1edHQOSNcmzi2X7AcCQrSHzjt79sr0zYgXdGQFbqXrTet3zAMCL2N1JEsb+YZt8oVAdFQBT4vU8clnrAgDvP9mdzpb+siaXCTZdDQJ09Z52xdHjAQEJ0gJstkb9cVIiebCdCQMV3ZJq/U3bAAMuS/Tqsfz+o75dNqLdAQECTwWN4M3TAoGyrkoQMoD9o7Vo/1o8+QLXcIn0qFHLA4CPCpl1yqz+IxSEwBrA7QKZy2sKo7G/AQEW4qbPisj/Mfo+69s44QFb91IyItWvAcOWVqoI2tz9widyuJ+o1QIdzt9h1hWfAkIXAyLVbuj/MThwiWPcyQJck/xtIX2PAXHHUJG2PvD90Ne+fqlMvQIh85s5PgF7Apb9yaedMwD+w9stOTygfQE7Xzy0DClbAzIVYpt5jxD8y1fK0IW4jwJBL1xI/MkrAAAgZrsTlzD8kvxIO0/FHQAaLNlAL237AAMgAH1zI1D+cBPjTO4JGQNIvvP51uHzAAKQHARlT3D9s7H9ODxNFQAarCd0ClnrAAABG11y+4j/QipUQeqRDQMzUDHO3c3jAALRU0JVt6D8wZEhSyTZCQDK1rTKYUXbAAGTzQPGi7z/mbVoAjMpAQHkVXhGlL3TAABql61t99D+UouamusE+QBCwdUHRDXLAABljsEys+j/I9Go6K/g7QF+RfXrf12/AgFwfu6aBAUDobzCM8UI5QGQI21gNk2vAAJQzCKM2B0Bkpz1YIbo2QCz7fp7QSmfAAGCcUdAjD0CycEUxCo40QNwcgX0M+WLAAIHqSwm7FUB6ncI3T+QyQMoQtBx4DF3AgBtxLbvOIkCUZVo1FA0xQA0ZPl7s6FLAwFTWjP2hJ0BzwnMzipwsQAzxWLTHm0LAwFMtftCM3798RVlNvAVWQFs+mCTFV47A4ACoaBqJ3b8sgoQDnk1VQCRnH4DrRo3AQFkl2dd527/UR8MJhZVUQBZpt/QTNozAAH/E8udc2b/gd2Tscd1TQAIb5co+JYvAgAF6bq8v17/8L95LZSVTQPh9bVhsFIrAAKEWaffu1L/cibngX21SQCfcZQOdA4nAAHTdg8GW0r88PIuAYrVRQOniHkbR8ofAAGkpVg0i0L+YR14kbv1QQNbKMbQJ4obAAKTR6RIVy798iSrxg0VQQL5kEAFH0YXAAH7eh0+Qxb+kIZKGShtPQBFynAiKwITAABgrpCNCv7+EQOB8p6tNQHlQe9rTr4PAAMgSZLNYsr/YTqPJIjxMQDVeHMkln4LAAMAX0tZ0kL98X+NzwcxKQF/AvH2BjoHAAFCeyTCepz/IrjnziV1JQClEFhPpfYDAAKiUoi7svT+weyfmhO5HQEHqgXG+2n7AOIjq9SWkwr8QDnVTg1dJQM/UbA52fYDAiCBV2tADxr8kRPKiUcdKQLO7+SAOjoHAsLmRYwVnyb9wAuy0PTdMQFAfEWO1noLAAFVZAQ/NzL+AWBWnRKdNQCQTwdFor4PAyDAVerIa0L8s/jrOYxdPQMIogyQmwITALEALA8/P0b8Eal5fzENQQE6oH5nr0IXAoAsaDrSF07+A84Om8PtQQNyx3M+34YbAUFGxJ0E81b+0OhPFHbRRQJXcZbKJ8ofAFAC6W1zz1r8cFE3fUmxSQObX5mFgA4nASCyzr/Cq2L/or1YyjyRTQOI5Eyo7FIrAABwqBO1i2r+A4GsR0txTQICKnHcZJYvA0MtGP0Mb3L9gs0DjGpVUQJGrFdH6NYzA4FzJq+fT3b8I/6EfaU1VQOR5lNHeRo3AAPcWs+DS8L/sWHIg0XIZwHERMi5OrEvAV3vNpZIE5L+AuUxzA2MJwNDNt1VcoUTA9/O39Fx4yT+AFzvUmE8KwLW+564+5kTAADRrkTQX4L9oO3C8VqsbwPCtQiF2m03AQCEVlxbPF8DgsijfFeMwwEKfkHTGJFvAANTqB60zCMBodqvXzBItwGNRXYsUA13AQHKH8j1VJUB4+b2bl3ErwLKV4o4w+FfAgAUij7c5L0CUqGikjiklwFtUp4CskFTAAJTHSI+D8D/cVTkz63ATwCD9fUha+UjAAC8YVeFN6r+MHPMOiV0TwAD3jBL/0kjAwKgULyNrJsDAK4k+V+kmQNTOQHPRaWDAAAjQfCS/1r+Iu49/tOFHQNt9YCu12H7AQH9g5ufUM0DAJkLddm7sv0NW9v9OU1rAwACdgHoRJkCAUclzH3Dav4Z7M2GXmEvAgBUAdRqAEkBM6MIj39/wvwUrkiGfNSjAAIDW8OVRij8kRCfvcuwKwAaOYDojQURAAEAWlsjXjz9woQgiEkEEwA0AU/Hrp0ZAAIDG2GVUeT8wmpkPylwEwJrcWBhwsUZAAADQNztchT8wP2zjH9QLwAz+QNKZgURAAIhsLBz+77+sQChW/mkGwN/qchiK2DpAAJIfYRtzEsDQQPicmDPzvzjn0Ei/NSfAgHF6uJMwJsBAYc3xEhDgv3DKgkFkekvAABIpIMAANMBALH/U9C7uv+z1v5y+WVrAAJMqiHzjPsCAwHfghVX8v3u/P4OrIGTArCbjg8UOyD/4iF9HMYEDwGp+t4UToUbAXb6R2Y9FyT/kljcRPg4DwDbXUbHKr0HA54PbHX55wD/c6x1ssW/+vwj8pWPdDCnA3A1iE1Uglz/Qbo5ADNgCwF9eHAkNR0RA7WMrgCu2nb+A7lmN+7ULwD40lUjkSktAqtmGZVgLsb84Qs13Is8SwH7o+O4hm0xAU+/WTLzRvL/4yjPStAIYwLAgnvOaGkxAZjy86Nyrxb/0QgpX8hcdwPT5z0OFxklA3Tnnfxd5yL8YjFCR694gwPEogQXb6EVA2Xi1iZNoyL84QLaS87g6QAeIwIH1i0tAYLNTsXs8wr84Jytj5PciwIPZOn6WN0FALee92Hc1vb8Jjr2+S8AkwCVGhHjOGjdAgirSdKm8sr9ws7mxBy4mwLrDsui/3iNASWYR1o0JnT+9GuJGqE0nwOTrYK7peRLAALxYYwEuCkDmVOtNHCQBQIExO/irACpAAA/Y05AS9j9dj5cAkRssQJLTPCVD10BAAORTBhcx5j876w+SZ1c4QBzx0OOPSkhAMj1f7q2S6z/c7NtVivs6QHi1CVEPnktAAGbKEmC38T9/YPOpQyk3QNXjf1/R90tAAJYAYvU55D8+2UXs80kpQPycNleV2EVAAODSbws5/b9gMtxwCq/1P4nN2kbiYjNAAAC4shbHF8DHwzM7kEEFwHV1FUVRGCLAQH6Ilb9qBkAUJLZBYt4wwEiUoN34UFvASM+Uouqxvb+m8wcZ9N8wwKTXM6M9QlvAgIr2Qd5FCMCy+fxKheEwwL7JUSWCM1vAO+QqgXg5qb/g2deOyxMtwECodDDS+1zAgHZO030AEkAou93EUoMNwPZqyn08XSlAgEMuI9ksCUAePLT/EWQTwIU6xB3j7EBAAKPZc9um+T9U0/myeksYwHIOjOd7VkxAgEUYwKVa/b+U2z+uk4kYwHZMHkhMjExAALiGcIxMCsDgXJ0Qsc0TwFuIQuucKkFAgI62aa16EsAtU5TPr3IOwKIDaPh2NylAQMRUQ57dHkDYwttZxnEnQL331o2DeWDAQJS+X0dzD0BkXo6XdlYnQAzRAvledmDA9iXOZiS1wj80PJ9QKTsnQNPlRus6c2DAAJZax6IcDcDI3/ox3x8nQHKUHVcXcGDAgPJW5EuyHcD0EurtmAQnQEkxbDH0bGDAgG1v6z0kDsDrBXGk4EAUwNBiZcLrHsg/gGRjgybiDMDYSa2vh4UjwIMCKQQrCUjAwFAEnipvFMAILYR7H04wwOqZ3SNrsVzAAMAxujvjhj9wPhSbYTgEwJjjDDjrqkZAAEBj0wVKp79QTuGeqDYFwMGlT1TGSkZAgJeU8Q70EMC5UB3vLo4WwLiPDqxOKx5AgIUgLFE/EsBGG6V6o90XwFrBa4fr2xVAgNFrOlIDEsBuTGbGjPECwI/48BwSdhTAgHAYSNvfJcDgZCgiRoz4vwAY6mfnPUjAAJ9RisvqM8DgNQnYyg/1vxzG+VIgMlnAQKiswPKMNcCggKKVMDP1v/F5gMkC0lvAoIdkfro+NcAQnCWbcY0SwGOmqBDIdFbAAPBlnIi9NMCg9Xmb2E0ewA2g95iSDVHAAAgB9zfdAcAQjnLHykkWwD1Tgt/gMktAAHhr9i10CcD00/CRqOEPwLgkv57Cd0FAALok/Cy3DMCUopXiLPoGwHgzs8GxCzVAAOWsLRP3F8Dosfbry3oDwGd1V1nOzzLAADQ9tbqIHcBoh3Z2D7kAwNVUH1eD20DAwL/HhfBMIcDA0qMY+8T8v42w/5AwbknAgEaZbxVpGcBoynnIKkwBwIbUWVKq0TnAABPUSBBEDcA6XPVbYTgEwNMg+O2etuk/AIFp0t0xK8CgVbsKuOTyv1j6yBNv81PAQIuelRTHMcCAXb+46VTjv3S+JBKjeFrAAGAvPmkr4T/gwHbIqZzgv96NOoJTtUbAgKLd7MDMIkDAdXSGkY7jP8dgoifrG0XAoDpT78srM0BlDKzKuxgeQLpwhdO48hdAQJgH5fexOUAa4lzewugiQDOYgeczaT1AwM1919PgOUBaY477UqsjQNgIC1OTHkBAgD2UvWtIOUCGUcyh0DglQFotP2074UFAoMcB8VSgOUCstyz9ATImQKKf1GM5ZkNAgFeSwv9rOkB13qQdr8YmQBzmC+zav0RAAIXecuJoO0AyINCj4CknQPYQjtzhA0ZAAAd0Ymh9PEDuTbwLeXMnQCbC+UCsPEdAINfTZqeePUA2OFlvtq4nQGJ8T+8kb0hAQOKXJGPHPkD65CjMTOEnQNS3EgrNnUlAoMgfh9f0P0A4da1EWg4oQMLnPuADykpAQFZbTriSQEDimtBAsDcoQKaAgJiW9EtAgHwApxwsQUD4QCM7bV4oQMQMuJgDHk1AoCvKn0rGQUB41z64SYMoQCZNC1ecRk5A4D7J+cYkQUBx8O3ZaVQrQEnFsHgVnkFA4M/pzDl+QEDAamGVmEUrQJwpC6ExHEBAwNvWqzWvP0BcpvNn0jYrQCxbmqCjND1AgMHRc55hPkA+7OALQygrQCx77Y0RMTpAQFy3E0UTPUDmqGZBQxorQBiRD2/5LTdAgCNOeFXDO0Buylyliw0rQHBI9pP6KzRAwLojugtwOkAiIOpvrgMrQCru98FwLDFAwLw6O14VOUDWYMUdVgArQFZQjJgRZSxAAJCYpTSpN0AKkiSq4wwrQM1avFrMjCZAQLfF0/IPNkBfoXT3EEQrQBAVt1+b/iBAQGFVkNsBNEB1hFjEFfYrQJ1pBc9OjxhAwG2Tb+s+MkB6nrPuzlsrQCFYfJiRkyJAQPgeBprSMEANDaWAiawnQJywrd7jICNAADZ+GpPeIkDE2KYTmM4UQBko4wHsGjzAAHeAP0/sAkBAIcFB8JYDQEsLtA6ywEHAACvftZcLCcDAlYO2J0PVP95nKezXhkXAwH63lUSfMUAxzp3jwrwtQO58i2RU9RNAAN9uypb1L0Csf3mQAqswQMSZQtHCZhZAgBq5DppDIEAueSMyVOMpQMlhKUunkD/AADCl0rkn6z/uAeO14WAbQORlP6RL9UbAgHFL5H1wHcCA8HaT9cvAvyvXdpY0507AANLC55yOHMDwMZNkeDASQHO97DXfsVbAgBMgDcZ3McAATxrkqnXTP3TvniHRl2DAALkPc96wNMAAKUecLLXGv/U6ksnxdmHAwLQPyCyNOMAAvV2L53Tnv1qbGAIBZWLA4K94Une5MMA0MyPPpnQnQFm5fMiy5FvAANo+qRkDHsAAoNDkTTrSP9nfDm/QO0bAgA2i8mCSEMA0ITj+9GQCwL1F1QCi7iXAAPUVFppLDMCcxI552EkDwEFmRIxwfvg/QPtqY2PDJcA0D1QrF5ErwM5Uu1C1x1fAgAaNFjqfL8CEHxSUAVwlwPjUo+ijalTAIGdraLQe3r9wBzA9NE1VQO7Elh7SRo3AAPrROay83L+wK0HFsJRUQBEH+5jhNYzAANmJxuto279gBqhRMtxTQDWYBO/zJIvAgFNj3SQm2r/UbdtbuSNTQA1MVo0JFIrAAEyRUan32L/kQedsRmtSQDPTH/YiA4nAAKdA75fh179ggTYg2rJRQMiVesZA8ofAAKLYcBjp1r8Y9ysndfpQQODqYL1j4YbAAH7pS6wU1r/YyO9NGEJQQPWqzcSM0IXAAKn/x5xs1b/MDEEEiRNPQAzXyP28v4TAAJIJvJL71L/0djm59aJNQJKoctD1roPAAGxTQmrP1L+cMjNheTJMQH7aiAE5noLAAHRd1l361L/s62FIF8JKQAGKcs+IjYHAAMjgd7KU1b8k7Ae101FJQHbHmRnofIDAIN7AF693OUCA9suo3uj7v9/0h/qOE2TAgO0hfx9YNEDA+yeh/fH7v45Wziu6FGTAQL2vzR9xLkDA35T2Qfv7v9jzDLPmFWTAgOVZnQAyJEAARx23qwT8vwI6YW4UF2TA4N7Z2cLlE0AABqCTOw78vwwP90pDGGTAWK8N/HAPw7/AKxVH8hf8v6NO2j5zGWTAgCWJ67kWFcBAsuZa0CH8v7YCxkakGmTAQOsiKXzKJMDAfV0q1iv8v/omzmbWG2TAwJWAXpsJL8CAQVgEBDb8vw/I7KsJHWTAgCIvS12kNMBAISZ1WkD8v9wIDS4+HmTAgDG06OzDOcDARg+L2kr8v7xxIBF0H2TAAAC67/bX3b8QIlJFBkAUQNRvizwyEk7AgOEa3I/1GUAA8zM8QQrEP4q78wh8R1HAgEz8jdx3EUBYh6mNiEwEwDR10VkqhCzAAEAAWiJHyz9m2wEY2lsBwHVekC7mPTBAgCqz4/KqB0BQvH272C4PwKbdYByvei9AwHO+mzZ1BkDu7QHG2LEQwJpOaF8L0yfAwBA/0PMV9T8k6V8ly68IwHownr0k5DbAwI95MtAg+z9ANWRfuqIRwO7dIrpSXEvAACAG3glv0D/0P3ShC/wTQISY0ZsGYk7AALG0xroLG8AAgARlO/OZP7vUEkFRglHAgIFnzoa8EcAGUaqXeWEFwGVG4jltyizAAECu9fy+yb+YyH7N4dECwFdUKC+RnjBAgPAu6XwQB8CyvMxHYCQQwHPclZmalTBAQH3hNvNRBMAixnNEwOIQwIU5RbOTCCfAgFIeoyXl7r/Y0SzufLgIwDuIEfdOpjbAQIXiw+4J+b9YuKxjGtwSwKri7HJ5v0vAQAfyIvqbyT/YJ3YtnDIKwMAuFRwu10TAwCU0EesjyT+Qdul4iZUKwFL+lVwRAUXALX0RA4ZMyT+AB7h5ejALwFrIAeJoo0XA2Q2OvFmayT/oaL0d1W4JwBTrAPUgKUTA7YBjTNNlyb8Yq3smTLc6QOpbJEbxuUtATYE3XQNpx7+N/uFAm7o6QJfEJyT2XUtAAP1b+FsfyL+okyEx9bY6QDAFggkYcUtAAOAtdSKuyL8Kmzo/crc6QEaPB5oipktAAGCiwzcfrL9IYs0tU0cfwBjV0+HETk3AAKyS8OxtDkC4C1eRZ78GwLJQjqHD9i5AAPpejsEdBUCEA1P0AXwOwEQF+/uhckNAAMv2jxKX9D+s8lnc6OQTwB0zA+bWd09AAOG/SXE9FEDzOKvzJQ8DwGN4/5DsbxbAACZ/XKUDCED0+VnvKtEIwMCKxbgpbTpAgDAnFc75/T/w3OPVGykPwKfbHr1BkUhAAMqMi3LeCkAiTjxNYQoFwBbSZVN2ZClAAPFQL0/+/D94hcFtNAYKwHhJd5ABokNAAGNAGc4H7j9g6gVpnUcMwOke02FwNE1AAJKvmAb9+D+MRPc7ByUGwObEfGsUgT5AAL3AN4k85j+Qak8N4tsIwCoYYIx3b0hAQCh8oQa1OsBP7zX0YTkqQE3WzccBST9AAME7cTEjOcA5hZr/ghEqQHqibbm3/jtAANX2v0ewN8A0IemEINIpQNpSSirgTjhAAHurq+6LNsAu6+HtZhwpQKyIJRWdKTRAwJYnQMKDEUCYJJR24zD8v1Dhh3JMLT/AAI4lYQM5CkAFGa4c5yUTwMmQ/OBmRDTAAGHOGJsQEkAyunV2jlICwGGZ0xqfDSrAgInoQ5DJEECsbM+lmAkMwKJaaC+qACfAwKYNi0R+BUDoAbmZbBYdwNvdL7fJeCBAADphHBgGEUDxFMKyss8HwPS0qm+b0QHAgCl0gXH+C0CACrGvD6QUwH2MeYCUXihAAMGbjuUOEEDhJkLa3dkFwJQmDPxnsRlAAEVtZkAqDEAYSWa14IMQwHsI0cu6LDRAAOxR6pEvAkCobRjt4cEZwFQ94SsOsURAAPBZVNF32b8Q3uVtpMpEQIg33qo2RHrAACAed6r93b+o6gGBd0lCQHprHc+ZjXbAAGvxcag+47/kQRJVPK0/QP/Fa/4P7HLAAG7BOF2l67/McQm7RLc6QCaYT+zfeG7AAN5SNhaY9L/E7UK0+fA1QLUGuFODP2fAgL1qZfdXA8D+K0zUZSQ0QBf8oWjTlGPAgAie50nL/L+QEgkjBzIyQNC1qR85GGDAAKJ7V0LJBMCBB1i6CHoyQOQ4Zme19ljAgLqO8fgM+b/qAwVYObMxQD1nVbym+VHAQEuK6v2KGcDo4OnoCn4UQLTC2x6iBFfAAKwobf9b0T/AJGZmYdhEQBscuivrRXrAAIJzZz+R2z+g7NZwy1dCQDltRq7SjnbAAFB6hvG45D9Aa8obRss/QBuWVHSV7HLAAJULIqCw7z98LICKt9Y6QLwmP6XSd27AgKtsYhy19z/MnfyUTAs2QFpw1jUZPGfAAEOE7X1LBUCMGUi/gkc0QG45TkhwjWPAgLkQWFpJAEBsW/4l6R0yQPsT5TbtF2DAALvDXhn9BkBZm2MjNk4yQMzHuOSs+1jAAEAGN9Uw/T8YnDFCAD0xQNVvMPWXF1LAgHzdeD3WGkCAX64Tgl0UQNSq7G4CHlfAAOBIIuksxb9EX7c18ugewBfg3jFO4EzAgFfPw/SwEcBTh2BKH+YGwLz+kLbn7idAACbM9jhAB8Bw7yHPYSAPwIg0pcw7UENAAKx8HwCh97+8HbE0GzQUwHsbHcBL209AAMHt4ZjJFcAhOFnnh6gDwKYz/4wUAh3AgPggxiFFCsCoHTye7IcJwBWXHdEljTlAQBv1MzgSAMDALGjFxuUPwE+MWaVW2EhAAAug25ivDMCL4SsNMuMFwKvUsl6q3ydAAOrS/QWs/r/0JpHuqOUKwK5qDjj/wkNAACivHrmV8L/gOxRn97AMwALZ9CjvXE1AAJAD+0kE+r8AfSC+yDsHwHQDJtOtrD5AAFyHic2S57/QnU2oB4EJwExnbsU/pUhAAPXOrutGPEB0yJRbH8ooQBY7D4LliUJAgL97kENBOkCWv2Ywb38oQP7WdQTGFUBAQEorSmNWOECEUv1eKwkoQJQ8bDsLzTpAwMLkCXG0NkD+lmCKFPgmQNSgAVJT8jRAwPAm300yEcBAiP+tgIr6v8o7uhK9HkDAAAti0DoSCMCb05EyPzUTwMQOf1m2jTPAACVB01XFEMDqdCIs1ioDwKBvFZG6xivAgKL/AjfADsBLh3YR/U0MwABDOFGuNyXAQOWYxSAIAcCJeCFwhzwdwDnXh+kezCFAgEEDAkJZDsC0HujlVosIwM15h+kvheu/ABzl25SqB8ASx8NtSfYUwMGQnaTnNitAALMCpst7C8APmoSRVl0HwALXi8PjKyJAACUV/CpnCMBC8FY0FwMRwIrS5iQMWTZAAAoS2UNa/7/mTyoCnxcawPljgFY1WkVA",
-  "q": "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",
-  "it": 125
+  "key": "1lbjeaz1rzlg5xlq3",
+  "n": 420,
+  "dx": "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",
+  "q": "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",
+  "it": 500
  },
- "calcMode": "vent",
+ "calcMode": "repos",
  "wind": {
-  "V": 5.833333333333333,
+  "V": 7.083333333333333,
   "probe": false,
   "sfDirect": true,
   "sfTail": {
-   "sig": "433/476",
+   "sig": "444/488",
    "ax": [
-    -0.0008035246740533594,
-    0.8699074866647054,
-    0.49321427290052516
+    0.024316588349103115,
+    0.860749693445517,
+    0.5084473116897256
    ],
    "V": 5.833333333333333,
    "dir": [
-    -0.000005083105357413127,
-    -0.999999999987081,
+    -0.0001684319591331217,
+    -0.9999999858153374,
     0
    ],
    "pieces": [
@@ -3705,2717 +3794,2765 @@
       72
      ],
      "F": [
-      0.3989291835286353,
-      0.25136652374172547,
-      0.816553097287192
+      -0.45832293297065063,
+      0.39086293664538396,
+      0.6557604692220462
      ],
      "sd": [
-      0.6178772047477178,
-      0.7145397713411993,
-      0.5800049050251269
+      0.6378900220260896,
+      1.2054227893032086,
+      0.6136705184639146
      ],
-     "W": 0.27664211601808986
+     "W": 0.28935456138757637
     },
     {
      "hinge": [
       94,
-      395,
+      403,
       121,
       135,
-      405
+      413
      ],
      "F": [
-      4.7974593234326965,
-      -1.8236777874909227,
-      -0.3307854460224772
+      4.483486256034422,
+      -5.634983101085598,
+      -1.8128665453208004
      ],
      "sd": [
-      0.8174295403694054,
-      1.0163716512309435,
-      0.8117726780490339
+      1.818389100505658,
+      2.2318152831903553,
+      1.4858755361050902
      ],
-     "W": 1.0061683267356571
+     "W": 0.9911227267266288
     },
     {
      "hinge": [
-      253,
-      278,
-      283
+      256,
+      281,
+      286
      ],
      "F": [
-      0.04139283680335134,
-      0.36845930334982296,
-      -0.48638186316963444
+      0.8170790098606886,
+      1.189102297712645,
+      -0.28387092206619474
      ],
      "sd": [
-      0.2852612223137069,
-      0.26586112198469386,
-      0.3328382070873784
+      0.684343553435208,
+      0.7893839118072439,
+      0.6053171676080692
      ],
-     "W": 0.27157109760953346
+     "W": 0.2911108761946397
     }
    ],
-   "dur": 1.0162222566551662,
-   "date": "2026-11-30T20:19:53.369Z",
-   "tsig": "166:0,-19516,21320:414:165:4:7",
+   "dur": 1.0183367424763279,
+   "date": "2026-11-25T19:11:32.250Z",
+   "tsig": "166:0,-19721,22145:414:165:4:7",
    "hp": [
     [
      [
       877.7,
-      -17444.7,
-      22615.5
+      -17425.5,
+      22981.5
      ],
      [
       1106,
-      -17391.6,
-      22648
+      -17366.7,
+      23002.2
      ],
      [
       1232.9,
-      -17375.7,
-      22657.3
+      -17349.2,
+      23008.1
      ]
     ],
     [
      [
       -481.7,
-      -18229.2,
-      22124.2
+      -18294.9,
+      22664
      ],
      [
       -202.1,
-      -18313.6,
-      22071.4
+      -18388.5,
+      22630
      ],
      [
       0,
-      -18230.7,
-      22123.2
+      -18296.6,
+      22663.4
      ],
      [
       481.7,
-      -18229.2,
-      22124.2
+      -18294.9,
+      22664
      ],
      [
       202.1,
-      -18313.6,
-      22071.4
+      -18388.5,
+      22630
      ]
     ],
     [
      [
       -877.7,
-      -17444.7,
-      22615.5
+      -17425.5,
+      22981.5
      ],
      [
       -1106,
-      -17391.6,
-      22648
+      -17366.7,
+      23002.2
      ],
      [
       -1232.9,
-      -17375.7,
-      22657.3
+      -17349.2,
+      23008.1
      ]
     ]
    ],
    "shape": {
     "X": [
-     29,
-     77.046,
-     70.491,
-     29.552,
-     77.545,
-     66.837,
-     32.234,
-     74.19,
-     70.493,
-     39.142,
-     69.003,
-     65.079,
-     38.83,
-     68.649,
-     70.484,
-     35.505,
-     71.386,
-     70.49,
-     36.154,
-     72.035,
-     64.123,
-     33.199,
-     75.098,
-     63.178,
-     32.84,
-     74.208,
-     66.828,
-     31.396,
-     76.343,
-     65.014,
-     43.566,
-     65.465,
-     60.89,
-     43.386,
-     65.153,
-     64.075,
-     41.227,
-     67.732,
-     62.56,
-     43.257,
-     66.427,
-     60.017,
-     43.375,
-     65.144,
-     67.275,
-     43.376,
-     65.153,
-     70.478,
-     41.112,
-     66.883,
-     70.481,
+     19.424,
+     51.183,
+     39.27,
+     20.428,
+     50.185,
+     38.011,
+     20.264,
+     49.65,
+     40.467,
+     19,
+     50.845,
+     41.714,
+     21.055,
+     48.825,
+     41.712,
+     23.159,
+     46.829,
+     41.715,
+     22.872,
+     47.344,
+     40.501,
+     25.701,
+     45.328,
+     38.108,
+     25.329,
+     44.906,
+     41.72,
+     24.301,
+     46.347,
+     39.31,
+     23.676,
+     47.341,
+     37.462,
+     21.675,
+     49.37,
+     36.801,
+     21.428,
+     48.799,
+     39.257,
+     28.686,
+     42.981,
+     35.306,
+     28.509,
+     42.712,
+     37.436,
+     27.154,
+     44.531,
+     36.437,
+     28.472,
+     43.627,
+     34.712,
+     28.427,
+     42.591,
+     39.582,
+     28.367,
+     42.502,
+     41.728,
+     26.839,
+     43.697,
+     41.724,
+     29.685,
+     44.47,
+     28.87,
+     29.29,
+     43.909,
+     30.988,
+     28.937,
+     45.061,
+     28.728,
+     30.112,
+     45.073,
+     26.769,
+     28.95,
+     43.398,
+     33.131,
+     28.018,
+     45.333,
+     30.806,
+     27.043,
+     45.553,
+     32.863,
+     40.045,
+     37.78,
+     32.388,
+     39.661,
+     37.198,
+     34.693,
+     38.301,
+     39.147,
+     32.1,
+     30.41,
+     41.052,
+     41.734,
+     39.429,
+     36.674,
+     39.462,
+     39.105,
+     36.042,
+     41.75,
+     36.874,
+     37.195,
+     41.752,
+     39.627,
+     37.064,
+     37.095,
+     37.078,
+     39.172,
+     35.197,
+     36.409,
+     40.288,
+     31.773,
+     36.734,
+     38.616,
+     37.6,
+     36.431,
+     37.998,
+     40.066,
+     34.674,
+     38.407,
+     41.748,
+     34.431,
+     41.261,
+     31.404,
+     35.257,
+     40.447,
+     33.921,
+     32.427,
+     41.582,
+     32.67,
+     34.941,
+     39.938,
+     36.387,
+     34.636,
+     39.347,
+     38.841,
+     30.553,
+     42.275,
+     33.986,
+     33.119,
+     41.128,
+     35.121,
+     32.858,
+     40.607,
+     37.547,
+     32.515,
+     39.689,
+     41.741,
+     32.554,
+     40.099,
+     40.029,
+     30.98,
+     41.818,
+     36.26,
+     30.721,
+     41.352,
+     38.751,
+     32.687,
+     41.953,
+     29.734,
+     31.327,
+     43.418,
+     28.213,
+     58.046,
+     40.208,
+     36.376,
+     57.094,
+     40.239,
+     35.777,
+     58.079,
+     39.645,
+     36.009,
+     55.44,
+     40.502,
+     34.561,
+     57.044,
+     40.186,
+     35.736,
+     53.527,
+     40.443,
+     33.409,
+     55.037,
+     40.362,
+     34.554,
+     51.597,
+     40.485,
+     33.497,
+     53.175,
+     40.551,
+     32.844,
+     50.475,
+     40.748,
+     34.668,
+     50.967,
+     40.26,
+     33.707,
+     49.896,
+     41.156,
+     34.589,
+     42.052,
+     42.363,
+     26.733,
+     39.751,
+     42.713,
+     27.69,
+     41.917,
+     45.194,
+     27.221,
+     39.055,
+     42.174,
+     30.047,
+     40.212,
+     44.545,
+     28.803,
+     36.875,
+     41.831,
+     31.257,
+     38.567,
+     43.535,
+     30.271,
+     36.548,
+     42.333,
+     30.865,
+     48.99,
+     41.858,
+     34.424,
+     49.516,
+     41.433,
+     34.936,
+     47.563,
+     43.186,
+     32.88,
+     48.557,
+     42.307,
+     33.939,
+     46.427,
+     43.245,
+     30.96,
+     46.727,
+     43.416,
+     32.412,
+     47.128,
+     43.704,
+     32.406,
+     47.526,
+     44.33,
+     29.899,
+     45.675,
+     44.807,
+     29.925,
+     45.761,
+     45.123,
+     28.96,
+     45.243,
+     44.764,
+     27.716,
+     45.748,
+     44.941,
+     28.186,
      44.926,
-     67.737,
-     51.302,
-     44.369,
-     66.849,
-     54.449,
-     43.775,
-     68.57,
-     51.094,
-     45.54,
-     68.705,
-     48.188,
-     43.911,
-     66.065,
-     57.641,
-     42.513,
-     69.003,
-     54.227,
-     41.086,
-     69.295,
-     57.303,
-     60.546,
-     57.972,
-     56.626,
-     60.056,
-     57.336,
-     60.121,
-     58.023,
-     60.09,
-     56.157,
-     46.39,
-     62.979,
-     70.473,
-     59.803,
-     56.462,
-     67.075,
-     59.322,
-     55.472,
-     70.486,
-     55.993,
-     57.177,
-     70.47,
-     60.23,
-     57.339,
-     63.626,
-     56.321,
-     60.365,
-     60.792,
-     55.223,
-     61.818,
-     55.651,
-     55.691,
-     59.19,
-     64.252,
-     55.311,
-     58.361,
-     67.955,
-     52.721,
-     58.994,
-     70.465,
-     52.281,
-     63.264,
-     55.091,
-     53.517,
-     62.088,
-     58.848,
-     49.455,
-     64.183,
-     57.068,
-     52.986,
-     61.135,
-     62.466,
-     52.603,
-     60.317,
-     66.125,
-     46.507,
-     64.82,
-     58.976,
-     50.273,
-     62.943,
-     60.617,
-     49.878,
-     62.068,
-     64.199,
-     49.519,
-     60.931,
-     70.468,
-     49.537,
-     61.479,
-     67.916,
-     47.024,
-     63.789,
-     62.29,
-     46.745,
-     63.229,
-     66.01,
-     49.804,
-     64.679,
-     52.688,
-     47.447,
-     66.296,
-     50.32,
-     91.93,
-     60.159,
-     54.897,
-     90.937,
-     60.506,
-     55.141,
-     92.631,
-     60.136,
-     54.984,
-     90.023,
-     62.811,
-     56.977,
-     90.926,
-     60.982,
-     54.372,
-     86.881,
-     64.543,
-     57.259,
-     89.972,
-     62.907,
-     53.642,
-     83.282,
-     64.82,
-     56.55,
-     86.701,
-     61.591,
-     55.264,
-     80.157,
-     65.017,
-     54.758,
-     82.835,
-     61.835,
-     54.865,
-     79.118,
-     62.708,
-     54.772,
-     60.753,
-     66.473,
-     46.607,
-     61.129,
-     63.605,
-     48.751,
-     60.375,
-     62.948,
-     44.155,
-     57.937,
-     62.779,
-     50.537,
-     59.416,
-     63.913,
-     47.509,
-     55.142,
-     63.118,
-     52.967,
-     57.346,
-     62.728,
-     50.238,
-     55.342,
-     63.461,
-     53.142,
-     76.832,
-     65.641,
-     53.293,
-     77.956,
-     64.484,
-     53.912,
-     74.434,
-     66.476,
-     50.873,
-     76.954,
-     63.971,
-     52.087,
-     71.452,
-     66.808,
-     48.772,
-     73.016,
-     66.848,
-     50.48,
-     75.135,
-     64.89,
-     48.993,
-     72.172,
-     65.764,
-     46.82,
-     68.826,
-     67.728,
-     47.378,
-     68.602,
-     66.731,
-     46.456,
-     65.771,
-     65.872,
-     45.621,
-     69.542,
-     64.728,
-     44.736,
-     66.145,
-     64.35,
-     45.586,
-     62.045,
-     63.362,
-     45.373,
-     63.815,
-     63.496,
-     45.893,
-     63.108,
-     62.533,
-     44.743,
-     55.782,
-     63.455,
-     53.192,
-     58.758,
-     62.473,
-     50.831,
-     60.32,
-     60.496,
-     48.013,
-     60.793,
-     60.636,
-     44.417,
-     63.363,
-     62.558,
-     45.361,
-     48.135,
-     66.769,
-     48.101,
-     51.281,
-     66.092,
-     48.457,
-     54.46,
-     66.041,
-     49.063,
-     58.515,
-     64.313,
-     49.247,
-     76.951,
-     49.934,
-     58.931,
-     76.761,
-     49.315,
-     61.373,
-     73.448,
-     51.148,
-     58.426,
-     63.211,
-     55.382,
-     57.063,
-     76.482,
-     48.377,
-     65.875,
-     76.426,
-     47.954,
-     70.458,
-     72.97,
-     49.314,
-     70.467,
-     72.276,
-     51.152,
-     61.962,
-     72.237,
-     50.729,
-     65.699,
-     66.766,
-     54.32,
-     57.518,
-     69.952,
-     52.418,
-     58.008,
-     69.48,
-     52.888,
-     60.189,
-     69.397,
-     52.566,
-     63.889,
-     69.52,
-     50.775,
-     70.476,
-     69.128,
-     51.855,
-     67.567,
-     66.091,
-     52.278,
-     70.484,
-     66.527,
-     54.232,
-     62.064,
-     66.377,
-     53.693,
-     65.755,
-     63.595,
-     55.699,
-     60.279,
-     63.505,
-     55.278,
-     63.903,
-     63.228,
-     54.578,
-     67.62,
-     62.689,
-     53.84,
-     70.489,
-     126.399,
-     37.192,
-     71.799,
-     123.398,
-     39.098,
-     72.437,
-     123.525,
-     40.304,
-     66.99,
-     126.76,
-     38.411,
-     66.6,
-     76.493,
-     48.345,
-     75.043,
-     79.98,
-     46.667,
-     70.448,
-     120.368,
-     40.943,
-     73.183,
-     119.767,
-     41.581,
-     71.137,
-     120.075,
-     41.687,
-     67.343,
-     116.847,
-     42.118,
-     73.865,
-     116.411,
-     42.44,
-     67.693,
-     113.11,
-     42.472,
-     74.437,
-     113.363,
-     42.669,
-     71.702,
-     112.654,
-     42.581,
-     68.02,
-     109.376,
-     43.031,
-     74.965,
-     108.887,
-     42.403,
-     68.345,
-     105.644,
-     43.679,
-     75.315,
-     106.936,
-     42.313,
-     72.261,
-     105.151,
-     42.044,
-     68.707,
-     101.866,
-     43.99,
-     75.706,
-     98.128,
-     43.949,
-     76.368,
-     100.383,
-     42.104,
-     72.885,
-     97.789,
-     42.768,
-     69.44,
-     101.405,
-     41.814,
-     69.041,
-     94.401,
-     43.849,
-     77.101,
-     93.924,
-     42.566,
-     73.312,
-     94.208,
-     43.914,
-     69.839,
-     90.462,
-     44.366,
-     70.012,
-     90.67,
-     43.853,
-     77.789,
-     86.978,
-     44.569,
-     78.289,
-     90.816,
-     43.155,
-     75.442,
-     83.197,
-     45.048,
-     70.351,
-     86.706,
-     44.597,
-     70.059,
-     87.538,
-     43.867,
-     73.711,
-     83.355,
-     45.768,
-     78.814,
-     84.55,
-     44.988,
-     75.799,
-     80.079,
-     47.346,
-     79.355,
-     81.426,
-     45.783,
-     74.248,
-     76.797,
-     49.237,
-     79.553,
-     78.768,
-     47.75,
-     76.074,
-     126.535,
-     39.215,
-     61.32,
-     123.078,
-     40.714,
-     61.403,
-     119.154,
-     41.793,
-     63.669,
-     119.478,
-     41.612,
-     61.482,
-     115.754,
-     42.1,
-     61.607,
-     112.711,
-     42.325,
-     64.352,
-     111.986,
-     42.011,
-     61.745,
-     108.216,
-     41.844,
-     61.968,
-     106.338,
-     42.399,
-     64.922,
-     104.519,
-     42.093,
-     62.146,
-     100.991,
-     42.998,
-     62.271,
-     99.821,
-     42.223,
-     65.504,
-     97.61,
+     43.942,
+     27.758,
+     43.602,
+     43.259,
+     26.751,
+     43.726,
+     43.841,
+     27.274,
+     42.542,
+     44.251,
+     28.18,
+     36.759,
+     42.311,
+     30.486,
+     38.324,
      44.422,
-     62.396,
-     93.825,
-     44.468,
-     66.242,
-     94.018,
-     45.65,
-     62.365,
-     90.221,
-     45.57,
-     62.163,
-     90.601,
-     45.128,
-     64.53,
-     86.441,
-     45.58,
-     61.998,
-     87.382,
-     44.875,
-     66.487,
-     84.149,
-     45.434,
-     64.766,
-     83.174,
-     45.709,
-     61.96,
-     81.441,
-     45.868,
-     66.638,
-     80.075,
-     47.477,
-     61.551,
-     78.772,
-     47.846,
-     64.839,
-     127.069,
-     38.777,
-     62.923,
-     130.035,
-     36.942,
-     62.958,
-     133.24,
-     35.513,
-     63.997,
-     129.842,
-     36.279,
-     66.231,
-     135.903,
-     34.458,
-     65.383,
-     132.813,
-     34.05,
-     65.74,
-     138.864,
-     33.639,
-     67.524,
-     135.655,
-     31.859,
-     65.885,
-     141.59,
-     33.484,
-     70.088,
-     137.888,
-     31.911,
-     68.744,
-     144.54,
-     33.192,
-     72.143,
-     140.588,
-     31.987,
-     71.343,
-     147.909,
-     31.535,
-     72.218,
-     143.865,
-     31.363,
-     72.852,
-     151.069,
-     29.568,
-     72.024,
-     147.306,
-     30.15,
-     73.196,
-     153.675,
-     27.119,
-     71.368,
-     150.349,
-     28.336,
-     72.627,
-     156.698,
-     25.003,
-     71.263,
-     153.37,
-     26.462,
-     72.373,
-     159.01,
-     22.459,
-     70.176,
-     156.4,
-     24.361,
-     71.973,
-     160.55,
-     19.232,
-     69.138,
-     158.67,
-     21.981,
-     70.647,
-     162.742,
-     16.337,
-     68.972,
-     160.782,
-     19.401,
-     69.542,
-     164.248,
-     14.417,
-     67.292,
-     162.657,
-     16.164,
-     69.141,
-     29.563,
-     77.549,
-     74.144,
-     39.144,
-     68.988,
-     75.892,
-     36.146,
-     72.007,
-     76.849,
-     33.2,
-     75.08,
-     77.794,
-     32.833,
-     74.19,
-     74.145,
-     31.43,
-     76.358,
-     75.95,
-     43.585,
-     65.451,
-     80.065,
-     41.235,
-     67.714,
-     78.406,
-     43.399,
-     65.146,
-     76.88,
-     43.278,
-     66.413,
-     80.94,
-     43.382,
-     65.141,
-     73.68,
-     44.937,
-     67.719,
-     89.655,
-     43.78,
-     68.541,
-     89.867,
-     44.385,
-     66.832,
-     86.509,
-     45.545,
-     68.679,
-     92.773,
-     42.515,
-     68.972,
-     86.735,
-     43.929,
-     66.048,
-     83.316,
-     41.09,
-     69.266,
-     83.657,
-     60.68,
-     58.136,
-     84.397,
-     58.071,
-     60.156,
-     84.827,
-     60.12,
-     57.278,
-     80.96,
-     59.813,
-     56.468,
-     73.879,
-     56.298,
-     60.245,
-     80.199,
-     60.127,
-     57.125,
-     77.388,
-     55.21,
-     61.788,
-     85.312,
-     55.756,
-     59.296,
-     76.654,
-     55.314,
-     58.355,
-     72.984,
-     52.328,
-     63.374,
-     85.788,
-     53.513,
-     62.032,
-     82.117,
-     49.492,
-     64.24,
-     83.859,
-     53.058,
-     61.242,
-     78.45,
-     52.612,
-     60.318,
-     74.812,
-     46.532,
-     64.828,
-     81.968,
-     50.303,
-     62.959,
-     80.326,
-     49.904,
-     62.091,
-     76.739,
-     49.537,
-     61.469,
-     73.025,
-     47.053,
-     63.806,
-     78.655,
-     46.749,
-     63.218,
-     74.937,
-     49.808,
-     64.603,
-     88.256,
-     47.471,
-     66.295,
-     90.631,
-     77.295,
-     55.867,
-     86.084,
-     76.555,
-     56.021,
-     86.92,
-     76.121,
-     55.825,
-     85.583,
-     76.737,
-     55.907,
-     85.655,
-     74.101,
-     56.972,
-     85.707,
-     73.941,
-     57.1,
-     85.727,
-     71.633,
-     59.534,
-     86.224,
-     71.376,
-     59.846,
-     86.259,
-     69.498,
-     62.308,
-     85.749,
-     69.02,
-     62.752,
-     85.838,
-     67.389,
-     64.847,
-     86.738,
-     67.57,
-     64.862,
-     87.095,
-     60.479,
-     67.02,
-     95.119,
-     60.379,
-     63.257,
-     96.738,
-     60.876,
-     64.533,
-     92.437,
-     59.495,
-     64.068,
-     93.311,
-     58.449,
-     63.677,
-     89.762,
-     57.293,
-     63.821,
-     90.583,
-     55.659,
-     63.715,
-     87.292,
-     55.097,
-     63.44,
-     88.034,
-     66.473,
-     66.759,
-     87.452,
-     66.246,
-     67.738,
-     88.472,
-     64.912,
-     69.937,
-     90.53,
-     65.917,
-     67.275,
-     89.201,
-     63.522,
-     70.161,
-     91.357,
-     64.388,
-     69.573,
-     92.958,
-     65.345,
-     69.551,
-     91.88,
-     65.106,
-     69.001,
-     94.606,
-     62.497,
-     68.01,
-     96.456,
-     63.334,
-     67.382,
-     95.345,
-     62.576,
-     64.632,
-     97.938,
-     64.337,
-     65.935,
-     95.958,
-     62.452,
-     63.85,
-     97.807,
-     61.834,
-     62.166,
-     96.461,
-     61.901,
-     63.676,
-     96.274,
-     61.614,
-     61.524,
-     96.186,
-     55.863,
-     64.064,
-     87.493,
-     57.64,
-     62.291,
-     90.459,
-     59.962,
-     60.536,
-     93.075,
-     60.46,
-     60.889,
-     96.652,
-     62.188,
-     61.75,
-     95.887,
-     48.156,
-     66.765,
-     92.851,
-     51.296,
-     66.054,
-     92.508,
-     54.461,
-     66.203,
-     91.842,
-     58.461,
-     64.348,
-     91.621,
-     77,
-     49.828,
-     82.001,
-     73.501,
-     51.042,
-     82.538,
-     63.454,
-     55.652,
-     84.02,
-     72.325,
-     51.118,
-     79,
-     72.235,
-     50.673,
-     75.251,
-     66.941,
-     54.411,
-     83.49,
-     69.615,
-     52.971,
-     80.787,
-     70.021,
-     52.356,
-     82.945,
-     69.424,
-     52.531,
-     77.082,
-     69.118,
-     51.809,
-     73.393,
-     66.585,
-     54.216,
-     78.939,
-     66.36,
-     53.627,
-     75.215,
-     63.68,
-     55.685,
-     80.764,
-     63.488,
-     55.209,
-     77.071,
-     63.228,
-     54.562,
-     73.344,
-     126.982,
-     37.531,
-     70.191,
-     130.306,
-     36.354,
-     69.562,
-     132.741,
-     33.558,
-     68.808,
-     134.914,
-     30.656,
-     68.155,
-     137.857,
-     29.439,
-     68.744,
-     140.355,
-     29.681,
-     71.472,
-     143.139,
-     29.84,
-     74.016,
-     146.823,
-     28.986,
-     74.342,
-     150.258,
-     27.934,
-     74.126,
-     153.299,
-     26.07,
-     73.561,
-     156.301,
+     29.801,
+     39.961,
+     46.443,
+     29.019,
+     42.213,
+     46.165,
+     28.151,
+     42.715,
+     44.483,
+     27.662,
+     31.793,
+     43.696,
+     26.716,
+     33.647,
+     42.566,
+     26.763,
+     35.747,
+     42.933,
+     27.195,
+     37.387,
+     45.061,
+     28.47,
+     50.859,
+     31.848,
+     33.995,
+     50.698,
+     31.465,
+     35.625,
+     48.634,
+     32.97,
+     33.676,
+     41.897,
+     36.101,
+     32.64,
+     50.485,
+     30.93,
+     38.671,
+     50.489,
+     30.775,
+     41.767,
+     48.192,
+     31.744,
+     41.767,
+     47.81,
+     32.964,
+     36.014,
+     47.669,
+     32.566,
+     38.53,
+     44.232,
+     35.247,
+     32.999,
+     46.335,
+     33.922,
+     33.356,
+     46.01,
+     34.228,
+     34.805,
+     45.822,
+     33.869,
+     37.302,
+     45.899,
+     32.779,
+     41.763,
+     45.617,
+     33.424,
+     39.791,
+     43.618,
+     33.837,
+     41.757,
+     43.956,
+     35.058,
+     36.055,
+     43.781,
+     34.66,
+     38.561,
+     42.028,
+     36.082,
+     34.829,
+     41.878,
+     35.769,
+     37.318,
+     41.707,
+     35.366,
+     39.826,
+     41.353,
+     34.923,
+     41.751,
+     82.152,
+     22.207,
+     36.089,
+     80.034,
+     23.231,
+     36.679,
+     79.935,
+     25.231,
+     34.058,
+     82.134,
+     24.285,
+     33.183,
+     50.583,
+     31.162,
+     44.84,
+     52.853,
+     29.853,
+     41.763,
+     77.722,
      23.988,
-     72.863,
-     158.677,
-     21.552,
-     71.267,
-     160.576,
-     19.244,
-     69.166,
-     162.59,
-     16.318,
-     68.944
+     37.393,
+     77.131,
+     24.181,
+     36.088,
+     77.461,
+     25.733,
+     34.349,
+     75.175,
+     24.646,
+     37.511,
+     75.072,
+     26.25,
+     35.093,
+     73.04,
+     25.646,
+     38.402,
+     73.422,
+     25.869,
+     37.788,
+     72.73,
+     26.633,
+     36.064,
+     70.896,
+     26.34,
+     39.612,
+     70.732,
+     26.7,
+     37.488,
+     68.459,
+     26.633,
+     40.36,
+     69.411,
+     26.888,
+     39.075,
+     68.31,
+     27.123,
+     38.202,
+     66.011,
+     27.007,
+     41.152,
+     63.938,
+     27.724,
+     42.486,
+     65.213,
+     27.719,
+     40.267,
+     63.446,
+     28.329,
+     39.047,
+     65.869,
+     27.784,
+     38.588,
+     61.539,
+     28.254,
+     43.551,
+     61.104,
+     28.924,
+     41.139,
+     61.073,
+     28.397,
+     40.002,
+     58.657,
+     28.905,
+     40.649,
+     59.124,
+     29.055,
+     44.354,
+     56.84,
+     30.245,
+     45.162,
+     59.07,
+     29.237,
+     42.761,
+     54.07,
+     29.505,
+     41.52,
+     56.219,
+     28.94,
+     41.286,
+     57.035,
+     30.406,
+     42.192,
+     54.847,
+     31.672,
+     45.925,
+     55.109,
+     31.467,
+     43.861,
+     52.793,
+     33.005,
+     46.729,
+     53.139,
+     32.017,
+     43.349,
+     50.842,
+     31.86,
+     47.85,
+     52.175,
+     31.148,
+     45.415,
+     81.363,
+     25.933,
+     30.12,
+     79.106,
+     25.742,
+     30.978,
+     76.724,
+     26.028,
+     33.066,
+     76.707,
+     26.264,
+     31.609,
+     74.236,
+     26.412,
+     32.164,
+     72.574,
+     26.294,
+     34.303,
+     71.75,
+     26.088,
+     32.702,
+     69.351,
+     25.587,
+     33.468,
+     68.644,
+     25.87,
+     35.882,
+     67.123,
+     24.809,
+     34.445,
+     64.687,
+     24.897,
+     35.166,
+     64.485,
+     26.022,
+     37.37,
+     62.243,
+     25.312,
+     35.687,
+     60.356,
+     26.836,
+     38.547,
+     59.813,
+     25.733,
+     36.239,
+     57.523,
+     26.047,
+     37.188,
+     58.041,
+     26.85,
+     37.943,
+     55.218,
+     26.657,
+     36.881,
+     56.123,
+     27.812,
+     39.356,
+     53.782,
+     28.019,
+     38.379,
+     53.016,
+     27.663,
+     36.395,
+     52.344,
+     28.344,
+     39.476,
+     51.686,
+     29.138,
+     35.929,
+     51.896,
+     30.338,
+     37.977,
+     81.915,
+     25.347,
+     30.96,
+     84.048,
+     24.683,
+     30.595,
+     86.44,
+     24.779,
+     30.702,
+     84.132,
+     23.378,
+     32.447,
+     88.727,
+     25.631,
+     31.299,
+     86.52,
+     23.757,
+     32.512,
+     91.098,
+     26.261,
+     31.85,
+     88.76,
+     24.775,
+     33.027,
+     93.323,
+     26.892,
+     32.726,
+     91.278,
+     25.035,
+     33.03,
+     95.504,
+     27.659,
+     33.689,
+     93.757,
+     25.434,
+     33.171,
+     97.977,
+     27.944,
+     33.551,
+     95.815,
+     26.42,
+     34.279,
+     100.366,
+     27.677,
+     32.717,
+     98.176,
+     26.912,
+     34.178,
+     102.883,
+     27.643,
+     32.631,
+     100.472,
+     26.757,
+     33.213,
+     104.931,
+     26.63,
+     31.628,
+     102.958,
+     27.019,
+     33.238,
+     107.103,
+     25.622,
+     30.846,
+     104.849,
+     26.004,
+     31.908,
+     109.377,
+     24.934,
+     30.226,
+     107.116,
+     25.273,
+     31.243,
+     111.479,
+     24.5,
+     31.08,
+     109.399,
+     25.259,
+     30.309,
+     112.685,
+     23.361,
+     30.287,
+     111.39,
+     24.356,
+     31.085,
+     19.428,
+     51.183,
+     44.157,
+     20.266,
+     49.651,
+     42.96,
+     20.411,
+     50.176,
+     45.422,
+     22.867,
+     47.342,
+     42.929,
+     25.693,
+     45.334,
+     45.33,
+     24.298,
+     46.353,
+     44.124,
+     23.682,
+     47.362,
+     45.973,
+     21.662,
+     49.37,
+     46.634,
+     21.422,
+     48.798,
+     44.177,
+     28.641,
+     42.969,
+     48.151,
+     27.135,
+     44.533,
+     47.008,
+     28.481,
+     42.702,
+     46.02,
+     28.373,
+     43.578,
+     48.761,
+     28.414,
+     42.587,
+     43.873,
+     29.677,
+     44.448,
+     54.583,
+     28.967,
+     45.085,
+     54.721,
+     29.256,
+     43.896,
+     52.469,
+     30.141,
+     45.038,
+     56.68,
+     28.012,
+     45.338,
+     52.656,
+     28.904,
+     43.386,
+     50.328,
+     27.013,
+     45.555,
+     50.61,
+     39.901,
+     37.575,
+     51.111,
+     38.153,
+     38.927,
+     51.437,
+     39.604,
+     37.175,
+     48.756,
+     39.433,
+     36.708,
+     44.036,
+     37.03,
+     39.154,
+     48.314,
+     39.685,
+     37.205,
+     46.377,
+     36.124,
+     39.786,
+     51.812,
+     36.684,
+     38.559,
+     45.921,
+     36.424,
+     38.002,
+     43.436,
+     34.045,
+     40.516,
+     52.184,
+     35.076,
+     40.162,
+     49.64,
+     32.291,
+     41.418,
+     50.833,
+     34.881,
+     39.875,
+     47.126,
+     34.619,
+     39.341,
+     44.655,
+     30.464,
+     42.194,
+     49.494,
+     33.025,
+     41.008,
+     48.394,
+     32.827,
+     40.589,
+     45.942,
+     32.549,
+     40.106,
+     43.451,
+     30.932,
+     41.784,
+     47.221,
+     30.708,
+     41.355,
+     44.718,
+     32.565,
+     41.799,
+     53.726,
+     31.254,
+     43.304,
+     55.246,
+     62.011,
+     42.013,
+     55.948,
+     61.911,
+     42.178,
+     55.979,
+     60.802,
+     41.347,
+     55.721,
+     60.342,
+     41.562,
+     56.245,
+     59.554,
+     41.682,
+     56.31,
+     59.132,
+     41.413,
+     56.411,
+     57.306,
+     41.384,
+     55.628,
+     57.375,
+     41.706,
+     54.967,
+     56.064,
+     42.228,
+     54.749,
+     55.594,
+     42.018,
+     55.776,
+     53.78,
+     41.815,
+     55.165,
+     53.191,
+     42.223,
+     55.138,
+     42.97,
+     40.242,
+     54.884,
+     42.124,
+     37.945,
+     56.427,
+     40.518,
+     40.032,
+     54.359,
+     39.954,
+     38.3,
+     55.356,
+     38.193,
+     39.572,
+     53.512,
+     37.89,
+     38.307,
+     54.065,
+     35.823,
+     39.088,
+     52.936,
+     35.751,
+     39.001,
+     53.085,
+     52.298,
+     42.014,
+     55.046,
+     51.645,
+     40.841,
+     54.765,
+     49.524,
+     41.338,
+     55.083,
+     50.851,
+     41.753,
+     55.226,
+     48.629,
+     41.552,
+     55.297,
+     47.251,
+     41.457,
+     55.68,
+     48.877,
+     41.472,
+     55.185,
+     46.968,
+     42.092,
+     56.619,
+     44.72,
+     41.633,
+     57.147,
+     44.725,
+     41.977,
+     55.842,
+     43.248,
+     40.61,
+     56.958,
+     44.646,
+     41.324,
+     56.842,
+     42.503,
+     40.934,
+     57.235,
+     42.586,
+     39.721,
+     56.518,
+     42.67,
+     40.272,
+     55.266,
+     41.847,
+     38.887,
+     57.071,
+     35.602,
+     39.007,
+     53.809,
+     37.374,
+     37.739,
+     55.433,
+     39.339,
+     36.742,
+     57.024,
+     41.749,
+     36.452,
+     56.811,
+     42.402,
+     38.688,
+     57.197,
+     31.736,
+     43.562,
+     56.741,
+     33.22,
+     41.974,
+     56.825,
+     34.65,
+     40.352,
+     56.898,
+     36.819,
+     38.319,
+     56.981,
+     51.001,
+     32.302,
+     49.465,
+     48.694,
+     33.236,
+     49.803,
+     41.756,
+     35.908,
+     50.802,
+     47.965,
+     33.37,
+     47.425,
+     47.749,
+     32.771,
+     44.954,
+     44.093,
+     35.056,
+     50.463,
+     46.027,
+     34.382,
+     48.655,
+     46.296,
+     33.916,
+     50.076,
+     45.888,
+     34.077,
+     46.159,
+     45.649,
+     33.515,
+     43.707,
+     43.965,
+     35.17,
+     47.408,
+     43.815,
+     34.77,
+     44.922,
+     41.99,
+     36.097,
+     48.636,
+     41.88,
+     35.814,
+     46.174,
+     41.719,
+     35.414,
+     43.67,
+     82.387,
+     22.706,
+     35.068,
+     84.268,
+     22.074,
+     34.311,
+     86.715,
+     22.389,
+     34.053,
+     88.923,
+     23.555,
+     34.522,
+     91.376,
+     24.105,
+     34.508,
+     93.882,
+     24.184,
+     34.139,
+     96.143,
+     25.155,
+     34.781,
+     98.414,
+     25.912,
+     34.856,
+     100.588,
+     25.78,
+     33.56,
+     103.011,
+     26.373,
+     33.805,
+     104.803,
+     25.432,
+     32.289,
+     106.853,
+     25.465,
+     30.894,
+     109.354,
+     24.925,
+     30.261,
+     111.523,
+     24.421,
+     31.011
     ],
     "p0": [
      [
-      0,
-      -15513.6,
-      23820.6
-     ],
-     [
       200,
-      -15513.6,
-      23820.6
-     ],
-     [
-      0,
-      -15709.2,
-      23698.4
-     ],
-     [
-      295.8,
-      -16100.9,
-      23454.6
-     ],
-     [
-      0,
-      -16100.5,
-      23454
-     ],
-     [
-      0,
-      -15904.9,
-      23576.2
-     ],
-     [
-      347.9,
-      -15906.6,
-      23575.5
-     ],
-     [
-      400,
-      -15712.3,
-      23696.5
-     ],
-     [
-      197.5,
-      -15727.8,
-      23686.9
+      -15286,
+      23758.8
      ],
      [
       300,
-      -15612.9,
-      23758.6
+      -15396,
+      23718.7
+     ],
+     [
+      100,
+      -15417.1,
+      23711.1
+     ],
+     [
+      0,
+      -15286,
+      23758.8
+     ],
+     [
+      0,
+      -15502.8,
+      23679.9
+     ],
+     [
+      0,
+      -15719.5,
+      23601
+     ],
+     [
+      98.6,
+      -15677.7,
+      23616.5
+     ],
+     [
+      295.8,
+      -15936.5,
+      23522.8
+     ],
+     [
+      0,
+      -15936.3,
+      23522.2
+     ],
+     [
+      197.2,
+      -15807.1,
+      23569.6
+     ],
+     [
+      347.9,
+      -15721.3,
+      23600.7
+     ],
+     [
+      400,
+      -15506.1,
+      23678.7
+     ],
+     [
+      197.5,
+      -15523.3,
+      23672.5
      ],
      [
       517.7,
-      -16361.5,
-      23292.1
+      -16225.3,
+      23418.1
      ],
      [
       345.1,
-      -16361.4,
-      23290.4
+      -16225.5,
+      23416.4
      ],
      [
       433.5,
-      -16210.2,
-      23385.9
+      -16057.7,
+      23478.3
      ],
      [
       571.3,
-      -16319.5,
-      23317.2
+      -16178.9,
+      23433.9
      ],
      [
       172.6,
-      -16361.2,
-      23290.7
+      -16225.2,
+      23416.7
      ],
      [
       0,
-      -16361,
-      23291.2
+      -16224.9,
+      23417.1
      ],
      [
       0,
-      -16230.8,
-      23372.6
+      -16080.6,
+      23469.7
      ],
      [
       1054.1,
-      -16367.6,
-      23302.5
+      -16229.1,
+      23429.6
      ],
      [
       875.3,
-      -16365.1,
-      23299.8
+      -16227.2,
+      23426.3
      ],
      [
       1066.4,
-      -16301.1,
-      23340.1
+      -16156.2,
+      23452.5
      ],
      [
       1232.9,
-      -16368.7,
-      23303.6
+      -16229.9,
+      23430.8
      ],
      [
       696.5,
-      -16362.6,
-      23296
+      -16225.5,
+      23422.1
      ],
      [
       899.9,
-      -16233.5,
-      23376.6
+      -16082.5,
+      23474.1
      ],
      [
       733.4,
-      -16165.9,
-      23413.1
+      -16008.8,
+      23495.8
      ],
      [
       773.2,
-      -17224.5,
-      22784.4
+      -17174.9,
+      23100.9
      ],
      [
       579.9,
-      -17224.5,
-      22784.4
+      -17174.9,
+      23100.9
      ],
      [
       799.5,
-      -17069.6,
-      22870.9
+      -17005.4,
+      23153.3
      ],
      [
       0,
-      -16533.7,
-      23189.9
+      -16414.9,
+      23353.9
      ],
      [
       193.3,
-      -17224.5,
-      22784.4
+      -17174.9,
+      23100.9
      ],
      [
       0,
-      -17224.5,
-      22784.4
+      -17174.9,
+      23100.9
      ],
      [
       0,
-      -17051.8,
-      22885.8
+      -16984.9,
+      23164.1
      ],
      [
       386.6,
-      -17224.5,
-      22784.4
+      -17174.9,
+      23100.9
      ],
      [
       546.3,
-      -16997.2,
-      22914.4
+      -16925.6,
+      23180.8
      ],
      [
       825.8,
-      -16914.7,
-      22957.4
+      -16835.9,
+      23205.7
      ],
      [
       346.5,
-      -16996.2,
-      22916.7
+      -16924.1,
+      23182.9
      ],
      [
       141,
-      -16998.6,
-      22916.5
+      -16926.5,
+      23183.1
      ],
      [
       0,
-      -16879.1,
-      22987.1
+      -16794.9,
+      23227.4
      ],
      [
       852.1,
-      -16759.8,
-      23043.8
+      -16666.4,
+      23258.1
      ],
      [
       649.5,
-      -16841.9,
-      23002.2
+      -16755.4,
+      23234.4
      ],
      [
       740.6,
-      -16627,
-      23126.6
+      -16519.4,
+      23311.4
      ],
      [
       445.8,
-      -16842.5,
-      23005.3
+      -16755.4,
+      23237.6
      ],
      [
       241.8,
-      -16844.7,
-      23005.8
+      -16757.4,
+      23238.6
      ],
      [
       629.2,
-      -16494.3,
-      23209.3
+      -16372.3,
+      23364.7
      ],
      [
       546,
-      -16691.1,
-      23093.2
+      -16589,
+      23292
      ],
      [
       345.6,
-      -16694.5,
-      23093.4
+      -16592.3,
+      23292.9
      ],
      [
       0,
-      -16706.4,
-      23088.5
+      -16604.9,
+      23290.6
      ],
      [
       140.7,
-      -16694.1,
-      23094.9
+      -16591.6,
+      23294.4
      ],
      [
       447.2,
-      -16539.8,
-      23184.5
+      -16422,
+      23349.9
      ],
      [
       242.3,
-      -16541,
-      23184.7
+      -16423.1,
+      23350.3
      ],
      [
       979,
-      -16629.4,
-      23130.4
+      -16520.9,
+      23315.6
      ],
      [
       1106,
-      -16499.1,
-      23217
+      -16375.4,
+      23373.2
      ],
      [
       954.5,
-      -19499.6,
-      21330.5
+      -19702.6,
+      22151.8
      ],
      [
       948.1,
-      -19328.4,
-      21437.6
+      -19512.8,
+      22221
      ],
      [
       1232.9,
-      -19499.6,
-      21330.5
+      -19702.6,
+      22151.8
      ],
      [
       941.7,
-      -19157.1,
-      21544.7
+      -19323.1,
+      22290.1
      ],
      [
       1232.9,
-      -19320.4,
-      21442.5
+      -19504,
+      22224.1
      ],
      [
       935.3,
-      -18985.9,
-      21651.8
+      -19133.3,
+      22359.2
      ],
      [
       1232.9,
-      -19141.2,
-      21554.4
+      -19305.4,
+      22296.3
      ],
      [
       928.9,
-      -18814.6,
-      21758.8
+      -18943.5,
+      22428.4
      ],
      [
       1232.9,
-      -18962,
-      21666.4
+      -19106.9,
+      22368.6
      ],
      [
       922.5,
-      -18643.4,
-      21865.9
+      -18753.8,
+      22497.5
      ],
      [
       1232.9,
-      -18782.7,
-      21778.3
+      -18908.3,
+      22440.8
      ],
      [
       1232.9,
-      -18603.5,
-      21890.3
+      -18709.7,
+      22513.1
      ],
      [
       877.7,
-      -17444.7,
-      22615.5
+      -17425.5,
+      22981.5
      ],
      [
       871.3,
-      -17273.5,
-      22722.6
+      -17235.7,
+      23050.6
      ],
      [
       1106,
-      -17391.6,
-      22648
-     ],
-     [
-      864.9,
-      -17102.3,
-      22829.7
-     ],
-     [
-      1042.5,
-      -17233.6,
-      22747
-     ],
-     [
-      858.5,
-      -16931,
-      22936.8
-     ],
-     [
-      979,
-      -17075.7,
-      22845.9
-     ],
-     [
-      915.5,
-      -16917.7,
-      22944.9
-     ],
-     [
-      916.1,
-      -18472.2,
-      21973
-     ],
-     [
-      1031.6,
-      -18530.2,
-      21936.5
-     ],
-     [
-      909.7,
-      -18300.9,
-      22080.1
-     ],
-     [
-      1232.9,
-      -18424.3,
-      22002.3
-     ],
-     [
-      903.3,
-      -18129.7,
-      22187.2
-     ],
-     [
-      1029,
-      -18233.2,
-      22122.1
-     ],
-     [
-      1232.9,
-      -18245.1,
-      22114.2
-     ],
-     [
-      1232.9,
-      -18065.9,
-      22226.2
-     ],
-     [
-      896.9,
-      -17958.5,
-      22294.3
-     ],
-     [
-      1029,
-      -17933.6,
-      22309.4
-     ],
-     [
-      890.5,
-      -17787.2,
-      22401.3
-     ],
-     [
-      1232.9,
-      -17886.7,
-      22338.1
-     ],
-     [
-      1232.9,
-      -17707.5,
-      22450.1
-     ],
-     [
-      884.1,
-      -17616,
-      22508.4
-     ],
-     [
-      1028.8,
-      -17636.4,
-      22495.2
-     ],
-     [
-      1169.4,
-      -17549.5,
-      22549.1
-     ],
-     [
-      979,
-      -16909.8,
-      22949.6
-     ],
-     [
-      1106,
-      -17059.8,
-      22855.3
-     ],
-     [
-      1232.9,
-      -17209.8,
-      22761
-     ],
-     [
-      1232.9,
-      -17375.7,
-      22657.3
-     ],
-     [
-      1232.9,
-      -17541.6,
-      22553.7
-     ],
-     [
-      1232.4,
-      -16514.1,
-      23207
-     ],
-     [
-      1232,
-      -16659.5,
-      23110.5
-     ],
-     [
-      1231.5,
-      -16804.9,
-      23013.9
-     ],
-     [
-      1232.2,
-      -17007.4,
-      22887.4
-     ],
-     [
-      632.4,
-      -18056.3,
-      22232.2
-     ],
-     [
-      496.2,
-      -18056.3,
-      22232.2
-     ],
-     [
-      660.5,
-      -17889.9,
-      22342.6
-     ],
-     [
-      745,
-      -17390.8,
-      22674
-     ],
-     [
-      248.1,
-      -18057.1,
-      22231.7
-     ],
-     [
-      0,
-      -18057.9,
-      22231.1
-     ],
-     [
-      0,
-      -17891.2,
-      22341.8
-     ],
-     [
-      469.2,
-      -17838.2,
-      22377
-     ],
-     [
-      264.4,
-      -17839.8,
-      22375.9
-     ],
-     [
-      716.9,
-      -17557.2,
-      22563.5
-     ],
-     [
-      688.7,
-      -17723.6,
-      22453.1
-     ],
-     [
-      570.7,
-      -17693.2,
-      22473.2
-     ],
-     [
-      367.6,
-      -17691.1,
-      22474.6
-     ],
-     [
-      0,
-      -17724.5,
-      22452.4
-     ],
-     [
-      163.9,
-      -17690.3,
-      22475.1
-     ],
-     [
-      0,
-      -17557.8,
-      22563.1
-     ],
-     [
-      470.4,
-      -17544.8,
-      22571.7
-     ],
-     [
-      266.1,
-      -17544.6,
-      22571.8
-     ],
-     [
-      569.2,
-      -17399.5,
-      22668.2
-     ],
-     [
-      366.7,
-      -17398,
-      22669.2
-     ],
-     [
-      162.2,
-      -17399.3,
-      22668.3
-     ],
-     [
-      0,
-      -17391.2,
-      22673.7
-     ],
-     [
-      -292.3,
-      -20476.7,
-      20720.1
-     ],
-     [
-      -306.8,
-      -20303.8,
-      20828.1
-     ],
-     [
-      0,
-      -20304,
-      20828
-     ],
-     [
-      0,
-      -20476.7,
-      20720.1
-     ],
-     [
-      -248.1,
-      -18057.1,
-      22231.7
-     ],
-     [
-      0,
-      -18230.7,
-      22123.2
-     ],
-     [
-      -321.4,
-      -20130.9,
-      20936.1
-     ],
-     [
-      -204.3,
-      -20105.6,
-      20951.9
-     ],
-     [
-      0,
-      -20131.2,
-      20936
-     ],
-     [
-      -336,
-      -19958.1,
-      21044.1
-     ],
-     [
-      0,
-      -19958.4,
-      21043.9
-     ],
-     [
-      -350.5,
-      -19785.2,
-      21152.1
-     ],
-     [
-      -203.3,
-      -19804.4,
-      21140.1
-     ],
-     [
-      0,
-      -19785.6,
-      21151.8
-     ],
-     [
-      -365.1,
-      -19612.3,
-      21260.1
-     ],
-     [
-      0,
-      -19612.9,
-      21259.8
-     ],
-     [
-      -379.7,
-      -19439.4,
-      21368.1
-     ],
-     [
-      -202,
-      -19509.2,
-      21324.5
-     ],
-     [
-      0,
-      -19440.1,
-      21367.7
-     ],
-     [
-      -394.3,
-      -19266.5,
-      21476.1
-     ],
-     [
-      -408.8,
-      -19093.6,
-      21584.1
-     ],
-     [
-      -203.9,
-      -19208.6,
-      21512.3
-     ],
-     [
-      0,
-      -19094.6,
-      21583.6
-     ],
-     [
-      0,
-      -19267.3,
-      21475.6
-     ],
-     [
-      -423.4,
-      -18920.7,
-      21692.1
-     ],
-     [
-      -201.9,
-      -18912.1,
-      21697.5
-     ],
-     [
-      0,
-      -18921.8,
-      21691.5
-     ],
-     [
-      0,
-      -18749,
-      21799.4
-     ],
-     [
-      -438,
-      -18747.8,
-      21800.2
-     ],
-     [
-      -452.5,
-      -18574.9,
-      21908.2
-     ],
-     [
-      -306.1,
-      -18763.8,
-      21790.2
-     ],
-     [
-      0,
-      -18403.5,
-      22015.3
-     ],
-     [
-      0,
-      -18576.2,
-      21907.3
-     ],
-     [
-      -203,
-      -18613.8,
-      21883.9
-     ],
-     [
-      -467.1,
-      -18402.1,
-      22016.2
-     ],
-     [
-      -306.3,
-      -18465.6,
-      21976.5
-     ],
-     [
-      -481.7,
-      -18229.2,
-      22124.2
-     ],
-     [
-      -202.1,
-      -18313.6,
-      22071.4
-     ],
-     [
-      -496.2,
-      -18056.3,
-      22232.2
-     ],
-     [
-      -305.5,
-      -18165,
-      22164.3
-     ],
-     [
-      292.3,
-      -20476.7,
-      20720.1
-     ],
-     [
-      306.8,
-      -20303.8,
-      20828.1
-     ],
-     [
-      204.3,
-      -20105.6,
-      20951.9
-     ],
-     [
-      321.4,
-      -20130.9,
-      20936.1
-     ],
-     [
-      336,
-      -19958.1,
-      21044.1
-     ],
-     [
-      203.3,
-      -19804.4,
-      21140.1
-     ],
-     [
-      350.5,
-      -19785.2,
-      21152.1
-     ],
-     [
-      365.1,
-      -19612.3,
-      21260.1
-     ],
-     [
-      202,
-      -19509.2,
-      21324.5
-     ],
-     [
-      379.7,
-      -19439.4,
-      21368.1
-     ],
-     [
-      394.3,
-      -19266.5,
-      21476.1
-     ],
-     [
-      203.9,
-      -19208.6,
-      21512.3
-     ],
-     [
-      408.8,
-      -19093.6,
-      21584.1
-     ],
-     [
-      201.9,
-      -18912.1,
-      21697.5
-     ],
-     [
-      423.4,
-      -18920.7,
-      21692.1
-     ],
-     [
-      438,
-      -18747.8,
-      21800.2
-     ],
-     [
-      306.1,
-      -18763.8,
-      21790.2
-     ],
-     [
-      452.5,
-      -18574.9,
-      21908.2
-     ],
-     [
-      203,
-      -18613.8,
-      21883.9
-     ],
-     [
-      306.3,
-      -18465.6,
-      21976.5
-     ],
-     [
-      467.1,
-      -18402.1,
-      22016.2
-     ],
-     [
-      202.1,
-      -18313.6,
-      22071.4
-     ],
-     [
-      481.7,
-      -18229.2,
-      22124.2
-     ],
-     [
-      305.5,
-      -18165,
-      22164.3
-     ],
-     [
-      199.1,
-      -20476.7,
-      20720.1
-     ],
-     [
-      184.9,
-      -20649.1,
-      20612.4
-     ],
-     [
-      170.6,
-      -20821.5,
-      20504.7
-     ],
-     [
-      0,
-      -20649.1,
-      20612.4
-     ],
-     [
-      156.4,
-      -20993.9,
-      20397
-     ],
-     [
-      0,
-      -20821.5,
-      20504.7
-     ],
-     [
-      142.2,
-      -21166.3,
-      20289.3
-     ],
-     [
-      0,
-      -20993.9,
-      20397
-     ],
-     [
-      128,
-      -21338.7,
-      20181.6
-     ],
-     [
-      0,
-      -21166.3,
-      20289.3
-     ],
-     [
-      113.8,
-      -21511.1,
-      20073.9
-     ],
-     [
-      0,
-      -21338.7,
-      20181.6
-     ],
-     [
-      99.5,
-      -21683.5,
-      19966.2
-     ],
-     [
-      0,
-      -21511.1,
-      20073.9
-     ],
-     [
-      85.3,
-      -21855.9,
-      19858.5
-     ],
-     [
-      0,
-      -21683.5,
-      19966.2
-     ],
-     [
-      71.1,
-      -22028.3,
-      19750.8
-     ],
-     [
-      0,
-      -21855.9,
-      19858.5
-     ],
-     [
-      56.9,
-      -22200.7,
-      19643.1
-     ],
-     [
-      0,
-      -22028.3,
-      19750.8
-     ],
-     [
-      42.7,
-      -22373.1,
-      19535.4
-     ],
-     [
-      0,
-      -22200.7,
-      19643.1
-     ],
-     [
-      28.4,
-      -22545.5,
-      19427.7
-     ],
-     [
-      0,
-      -22373.1,
-      19535.4
-     ],
-     [
-      14.2,
-      -22717.9,
-      19320
-     ],
-     [
-      0,
-      -22545.5,
-      19427.7
-     ],
-     [
-      0,
-      -22890.3,
-      19212.3
-     ],
-     [
-      0,
-      -22717.9,
-      19320
-     ],
-     [
-      -200,
-      -15513.6,
-      23820.6
-     ],
-     [
-      -295.8,
-      -16100.9,
-      23454.6
-     ],
-     [
-      -347.9,
-      -15906.6,
-      23575.5
-     ],
-     [
-      -400,
-      -15712.3,
-      23696.5
-     ],
-     [
-      -197.5,
-      -15727.8,
-      23686.9
-     ],
-     [
-      -300,
-      -15612.9,
-      23758.6
-     ],
-     [
-      -517.7,
-      -16361.5,
-      23292.1
-     ],
-     [
-      -433.5,
-      -16210.2,
-      23385.9
-     ],
-     [
-      -345.1,
-      -16361.4,
-      23290.4
-     ],
-     [
-      -571.3,
-      -16319.5,
-      23317.2
-     ],
-     [
-      -172.6,
-      -16361.2,
-      23290.7
-     ],
-     [
-      -1054.1,
-      -16367.6,
-      23302.5
-     ],
-     [
-      -1066.4,
-      -16301.1,
-      23340.1
-     ],
-     [
-      -875.3,
-      -16365.1,
-      23299.8
-     ],
-     [
-      -1232.9,
-      -16368.7,
-      23303.6
-     ],
-     [
-      -899.9,
-      -16233.5,
-      23376.6
-     ],
-     [
-      -696.5,
-      -16362.6,
-      23296
-     ],
-     [
-      -733.4,
-      -16165.9,
-      23413.1
-     ],
-     [
-      -773.2,
-      -17224.5,
-      22784.4
-     ],
-     [
-      -799.5,
-      -17069.6,
-      22870.9
-     ],
-     [
-      -579.9,
-      -17224.5,
-      22784.4
-     ],
-     [
-      -193.3,
-      -17224.5,
-      22784.4
-     ],
-     [
-      -546.3,
-      -16997.2,
-      22914.4
-     ],
-     [
-      -386.6,
-      -17224.5,
-      22784.4
-     ],
-     [
-      -825.8,
-      -16914.7,
-      22957.4
-     ],
-     [
-      -346.5,
-      -16996.2,
-      22916.7
-     ],
-     [
-      -141,
-      -16998.6,
-      22916.5
-     ],
-     [
-      -852.1,
-      -16759.8,
-      23043.8
-     ],
-     [
-      -649.5,
-      -16841.9,
+      -17366.7,
       23002.2
      ],
      [
+      864.9,
+      -17046,
+      23119.8
+     ],
+     [
+      1042.5,
+      -17191.6,
+      23066.2
+     ],
+     [
+      858.5,
+      -16856.2,
+      23188.9
+     ],
+     [
+      979,
+      -17016.6,
+      23130.1
+     ],
+     [
+      915.5,
+      -16841.5,
+      23194.1
+     ],
+     [
+      916.1,
+      -18564,
+      22566.7
+     ],
+     [
+      1031.6,
+      -18628.4,
+      22543
+     ],
+     [
+      909.7,
+      -18374.3,
+      22635.8
+     ],
+     [
+      1232.9,
+      -18511.1,
+      22585.3
+     ],
+     [
+      903.3,
+      -18184.5,
+      22704.9
+     ],
+     [
+      1029,
+      -18299.3,
+      22662.8
+     ],
+     [
+      1232.9,
+      -18312.6,
+      22657.6
+     ],
+     [
+      1232.9,
+      -18114,
+      22729.8
+     ],
+     [
+      896.9,
+      -17994.7,
+      22774.1
+     ],
+     [
+      1029,
+      -17967.3,
+      22783.7
+     ],
+     [
+      890.5,
+      -17805,
+      22843.2
+     ],
+     [
+      1232.9,
+      -17915.4,
+      22802.1
+     ],
+     [
+      1232.9,
+      -17716.8,
+      22874.3
+     ],
+     [
+      884.1,
+      -17615.2,
+      22912.4
+     ],
+     [
+      1028.8,
+      -17638,
+      22903.6
+     ],
+     [
+      1169.4,
+      -17541.8,
+      22938.3
+     ],
+     [
+      979,
+      -16832.8,
+      23197
+     ],
+     [
+      1106,
+      -16999.1,
+      23136
+     ],
+     [
+      1232.9,
+      -17165.4,
+      23074.9
+     ],
+     [
+      1232.9,
+      -17349.2,
+      23008.1
+     ],
+     [
+      1232.9,
+      -17533,
+      22941.2
+     ],
+     [
+      1232.4,
+      -16392.2,
+      23366.6
+     ],
+     [
+      1232,
+      -16554.5,
+      23302.4
+     ],
+     [
+      1231.5,
+      -16716.8,
+      23238.2
+     ],
+     [
+      1232.2,
+      -16941.1,
+      23156.6
+     ],
+     [
+      632.4,
+      -18103.4,
+      22733.7
+     ],
+     [
+      496.2,
+      -18103.4,
+      22733.7
+     ],
+     [
+      660.5,
+      -17917.7,
+      22807.1
+     ],
+     [
+      745,
+      -17360.6,
+      23027.5
+     ],
+     [
+      248.1,
+      -18104.3,
+      22733.4
+     ],
+     [
+      0,
+      -18105.2,
+      22733
+     ],
+     [
+      0,
+      -17919.1,
+      22806.6
+     ],
+     [
+      469.2,
+      -17859.9,
+      22830
+     ],
+     [
+      264.4,
+      -17861.7,
+      22829.3
+     ],
+     [
+      716.9,
+      -17546.3,
+      22954
+     ],
+     [
+      688.7,
+      -17732,
+      22880.6
+     ],
+     [
+      570.7,
+      -17698.1,
+      22894
+     ],
+     [
+      367.6,
+      -17695.8,
+      22894.9
+     ],
+     [
+      0,
+      -17733.1,
+      22880.2
+     ],
+     [
+      163.9,
+      -17694.9,
+      22895.3
+     ],
+     [
+      0,
+      -17547,
+      22953.8
+     ],
+     [
+      470.4,
+      -17532.5,
+      22959.5
+     ],
+     [
+      266.1,
+      -17532.3,
+      22959.6
+     ],
+     [
+      569.2,
+      -17370.2,
+      23023.6
+     ],
+     [
+      366.7,
+      -17368.6,
+      23024.3
+     ],
+     [
+      162.2,
+      -17370.1,
+      23023.7
+     ],
+     [
+      0,
+      -17360.9,
+      23027.3
+     ],
+     [
+      -292.3,
+      -20785.3,
+      21757.9
+     ],
+     [
+      -306.8,
+      -20593.7,
+      21827.6
+     ],
+     [
+      0,
+      -20593.8,
+      21827.5
+     ],
+     [
+      0,
+      -20785.3,
+      21757.9
+     ],
+     [
+      -248.1,
+      -18104.3,
+      22733.4
+     ],
+     [
+      0,
+      -18296.6,
+      22663.4
+     ],
+     [
+      -321.4,
+      -20402.2,
+      21897.3
+     ],
+     [
+      -204.3,
+      -20374.1,
+      21907.5
+     ],
+     [
+      0,
+      -20402.4,
+      21897.2
+     ],
+     [
+      -336,
+      -20210.6,
+      21967
+     ],
+     [
+      0,
+      -20211,
+      21966.8
+     ],
+     [
+      -350.5,
+      -20019,
+      22036.7
+     ],
+     [
+      -203.3,
+      -20040.3,
+      22028.9
+     ],
+     [
+      0,
+      -20019.5,
+      22036.5
+     ],
+     [
+      -365.1,
+      -19827.5,
+      22106.4
+     ],
+     [
+      0,
+      -19828.1,
+      22106.2
+     ],
+     [
+      -379.7,
+      -19635.9,
+      22176.1
+     ],
+     [
+      -202,
+      -19713.3,
+      22147.9
+     ],
+     [
+      0,
+      -19636.7,
+      22175.8
+     ],
+     [
+      -394.3,
+      -19444.3,
+      22245.8
+     ],
+     [
+      -408.8,
+      -19252.8,
+      22315.5
+     ],
+     [
+      -203.9,
+      -19380.2,
+      22269.1
+     ],
+     [
+      0,
+      -19253.8,
+      22315.1
+     ],
+     [
+      0,
+      -19445.2,
+      22245.5
+     ],
+     [
+      -423.4,
+      -19061.2,
+      22385.2
+     ],
+     [
+      -201.9,
+      -19051.6,
+      22388.7
+     ],
+     [
+      0,
+      -19062.4,
+      22384.8
+     ],
+     [
+      0,
+      -18870.9,
+      22454.4
+     ],
+     [
+      -438,
+      -18869.6,
+      22454.9
+     ],
+     [
+      -452.5,
+      -18678.1,
+      22524.6
+     ],
+     [
+      -306.1,
+      -18887.3,
+      22448.5
+     ],
+     [
+      0,
+      -18488,
+      22593.7
+     ],
+     [
+      0,
+      -18679.5,
+      22524.1
+     ],
+     [
+      -203,
+      -18721.1,
+      22508.9
+     ],
+     [
+      -467.1,
+      -18486.5,
+      22594.3
+     ],
+     [
+      -306.3,
+      -18556.8,
+      22568.7
+     ],
+     [
+      -481.7,
+      -18294.9,
+      22664
+     ],
+     [
+      -202.1,
+      -18388.5,
+      22630
+     ],
+     [
+      -496.2,
+      -18103.4,
+      22733.7
+     ],
+     [
+      -305.5,
+      -18223.8,
+      22689.9
+     ],
+     [
+      292.3,
+      -20785.3,
+      21757.9
+     ],
+     [
+      306.8,
+      -20593.7,
+      21827.6
+     ],
+     [
+      204.3,
+      -20374.1,
+      21907.5
+     ],
+     [
+      321.4,
+      -20402.2,
+      21897.3
+     ],
+     [
+      336,
+      -20210.6,
+      21967
+     ],
+     [
+      203.3,
+      -20040.3,
+      22028.9
+     ],
+     [
+      350.5,
+      -20019,
+      22036.7
+     ],
+     [
+      365.1,
+      -19827.5,
+      22106.4
+     ],
+     [
+      202,
+      -19713.3,
+      22147.9
+     ],
+     [
+      379.7,
+      -19635.9,
+      22176.1
+     ],
+     [
+      394.3,
+      -19444.3,
+      22245.8
+     ],
+     [
+      203.9,
+      -19380.2,
+      22269.1
+     ],
+     [
+      408.8,
+      -19252.8,
+      22315.5
+     ],
+     [
+      201.9,
+      -19051.6,
+      22388.7
+     ],
+     [
+      423.4,
+      -19061.2,
+      22385.2
+     ],
+     [
+      438,
+      -18869.6,
+      22454.9
+     ],
+     [
+      306.1,
+      -18887.3,
+      22448.5
+     ],
+     [
+      452.5,
+      -18678.1,
+      22524.6
+     ],
+     [
+      203,
+      -18721.1,
+      22508.9
+     ],
+     [
+      306.3,
+      -18556.8,
+      22568.7
+     ],
+     [
+      467.1,
+      -18486.5,
+      22594.3
+     ],
+     [
+      202.1,
+      -18388.5,
+      22630
+     ],
+     [
+      481.7,
+      -18294.9,
+      22664
+     ],
+     [
+      305.5,
+      -18223.8,
+      22689.9
+     ],
+     [
+      199.1,
+      -20785.3,
+      21757.9
+     ],
+     [
+      184.9,
+      -20976.3,
+      21688.4
+     ],
+     [
+      170.6,
+      -21167.3,
+      21618.9
+     ],
+     [
+      0,
+      -20976.3,
+      21688.4
+     ],
+     [
+      156.4,
+      -21358.4,
+      21549.4
+     ],
+     [
+      0,
+      -21167.3,
+      21618.9
+     ],
+     [
+      142.2,
+      -21549.4,
+      21479.9
+     ],
+     [
+      0,
+      -21358.4,
+      21549.4
+     ],
+     [
+      128,
+      -21740.4,
+      21410.4
+     ],
+     [
+      0,
+      -21549.4,
+      21479.9
+     ],
+     [
+      113.8,
+      -21931.4,
+      21340.9
+     ],
+     [
+      0,
+      -21740.4,
+      21410.4
+     ],
+     [
+      99.5,
+      -22122.5,
+      21271.4
+     ],
+     [
+      0,
+      -21931.4,
+      21340.9
+     ],
+     [
+      85.3,
+      -22313.5,
+      21201.9
+     ],
+     [
+      0,
+      -22122.5,
+      21271.4
+     ],
+     [
+      71.1,
+      -22504.5,
+      21132.4
+     ],
+     [
+      0,
+      -22313.5,
+      21201.9
+     ],
+     [
+      56.9,
+      -22695.5,
+      21062.8
+     ],
+     [
+      0,
+      -22504.5,
+      21132.4
+     ],
+     [
+      42.7,
+      -22886.6,
+      20993.3
+     ],
+     [
+      0,
+      -22695.5,
+      21062.8
+     ],
+     [
+      28.4,
+      -23077.6,
+      20923.8
+     ],
+     [
+      0,
+      -22886.6,
+      20993.3
+     ],
+     [
+      14.2,
+      -23268.6,
+      20854.3
+     ],
+     [
+      0,
+      -23077.6,
+      20923.8
+     ],
+     [
+      0,
+      -23459.6,
+      20784.8
+     ],
+     [
+      0,
+      -23268.6,
+      20854.3
+     ],
+     [
+      -200,
+      -15286,
+      23758.8
+     ],
+     [
+      -100,
+      -15417.1,
+      23711.1
+     ],
+     [
+      -300,
+      -15396,
+      23718.7
+     ],
+     [
+      -98.6,
+      -15677.7,
+      23616.5
+     ],
+     [
+      -295.8,
+      -15936.5,
+      23522.8
+     ],
+     [
+      -197.2,
+      -15807.1,
+      23569.6
+     ],
+     [
+      -347.9,
+      -15721.3,
+      23600.7
+     ],
+     [
+      -400,
+      -15506.1,
+      23678.7
+     ],
+     [
+      -197.5,
+      -15523.3,
+      23672.5
+     ],
+     [
+      -517.7,
+      -16225.3,
+      23418.1
+     ],
+     [
+      -433.5,
+      -16057.7,
+      23478.3
+     ],
+     [
+      -345.1,
+      -16225.5,
+      23416.4
+     ],
+     [
+      -571.3,
+      -16178.9,
+      23433.9
+     ],
+     [
+      -172.6,
+      -16225.2,
+      23416.7
+     ],
+     [
+      -1054.1,
+      -16229.1,
+      23429.6
+     ],
+     [
+      -1066.4,
+      -16156.2,
+      23452.5
+     ],
+     [
+      -875.3,
+      -16227.2,
+      23426.3
+     ],
+     [
+      -1232.9,
+      -16229.9,
+      23430.8
+     ],
+     [
+      -899.9,
+      -16082.5,
+      23474.1
+     ],
+     [
+      -696.5,
+      -16225.5,
+      23422.1
+     ],
+     [
+      -733.4,
+      -16008.8,
+      23495.8
+     ],
+     [
+      -773.2,
+      -17174.9,
+      23100.9
+     ],
+     [
+      -799.5,
+      -17005.4,
+      23153.3
+     ],
+     [
+      -579.9,
+      -17174.9,
+      23100.9
+     ],
+     [
+      -193.3,
+      -17174.9,
+      23100.9
+     ],
+     [
+      -546.3,
+      -16925.6,
+      23180.8
+     ],
+     [
+      -386.6,
+      -17174.9,
+      23100.9
+     ],
+     [
+      -825.8,
+      -16835.9,
+      23205.7
+     ],
+     [
+      -346.5,
+      -16924.1,
+      23182.9
+     ],
+     [
+      -141,
+      -16926.5,
+      23183.1
+     ],
+     [
+      -852.1,
+      -16666.4,
+      23258.1
+     ],
+     [
+      -649.5,
+      -16755.4,
+      23234.4
+     ],
+     [
       -740.6,
-      -16627,
-      23126.6
+      -16519.4,
+      23311.4
      ],
      [
       -445.8,
-      -16842.5,
-      23005.3
+      -16755.4,
+      23237.6
      ],
      [
       -241.8,
-      -16844.7,
-      23005.8
+      -16757.4,
+      23238.6
      ],
      [
       -629.2,
-      -16494.3,
-      23209.3
+      -16372.3,
+      23364.7
      ],
      [
       -546,
-      -16691.1,
-      23093.2
+      -16589,
+      23292
      ],
      [
       -345.6,
-      -16694.5,
-      23093.4
+      -16592.3,
+      23292.9
      ],
      [
       -140.7,
-      -16694.1,
-      23094.9
+      -16591.6,
+      23294.4
      ],
      [
       -447.2,
-      -16539.8,
-      23184.5
+      -16422,
+      23349.9
      ],
      [
       -242.3,
-      -16541,
-      23184.7
+      -16423.1,
+      23350.3
      ],
      [
       -979,
-      -16629.4,
-      23130.4
+      -16520.9,
+      23315.6
      ],
      [
       -1106,
-      -16499.1,
-      23217
+      -16375.4,
+      23373.2
      ],
      [
       -954.5,
-      -19499.6,
-      21330.5
+      -19702.6,
+      22151.8
      ],
      [
       -1232.9,
-      -19499.6,
-      21330.5
+      -19702.6,
+      22151.8
      ],
      [
       -948.1,
-      -19328.4,
-      21437.6
+      -19512.8,
+      22221
      ],
      [
       -1232.9,
-      -19320.4,
-      21442.5
+      -19504,
+      22224.1
      ],
      [
       -941.7,
-      -19157.1,
-      21544.7
+      -19323.1,
+      22290.1
      ],
      [
       -1232.9,
-      -19141.2,
-      21554.4
+      -19305.4,
+      22296.3
      ],
      [
       -935.3,
-      -18985.9,
-      21651.8
+      -19133.3,
+      22359.2
      ],
      [
       -1232.9,
-      -18962,
-      21666.4
+      -19106.9,
+      22368.6
      ],
      [
       -928.9,
-      -18814.6,
-      21758.8
+      -18943.5,
+      22428.4
      ],
      [
       -1232.9,
-      -18782.7,
-      21778.3
+      -18908.3,
+      22440.8
      ],
      [
       -922.5,
-      -18643.4,
-      21865.9
+      -18753.8,
+      22497.5
      ],
      [
       -1232.9,
-      -18603.5,
-      21890.3
+      -18709.7,
+      22513.1
      ],
      [
       -877.7,
-      -17444.7,
-      22615.5
+      -17425.5,
+      22981.5
      ],
      [
       -1106,
-      -17391.6,
-      22648
+      -17366.7,
+      23002.2
      ],
      [
       -871.3,
-      -17273.5,
-      22722.6
+      -17235.7,
+      23050.6
      ],
      [
       -1042.5,
-      -17233.6,
-      22747
+      -17191.6,
+      23066.2
      ],
      [
       -864.9,
-      -17102.3,
-      22829.7
+      -17046,
+      23119.8
      ],
      [
       -979,
-      -17075.7,
-      22845.9
+      -17016.6,
+      23130.1
      ],
      [
       -858.5,
-      -16931,
-      22936.8
+      -16856.2,
+      23188.9
      ],
      [
       -915.5,
-      -16917.7,
-      22944.9
+      -16841.5,
+      23194.1
      ],
      [
       -1031.6,
-      -18530.2,
-      21936.5
+      -18628.4,
+      22543
      ],
      [
       -916.1,
-      -18472.2,
-      21973
+      -18564,
+      22566.7
      ],
      [
       -909.7,
-      -18300.9,
-      22080.1
+      -18374.3,
+      22635.8
      ],
      [
       -1232.9,
-      -18424.3,
-      22002.3
+      -18511.1,
+      22585.3
      ],
      [
       -1029,
-      -18233.2,
-      22122.1
+      -18299.3,
+      22662.8
      ],
      [
       -903.3,
-      -18129.7,
-      22187.2
+      -18184.5,
+      22704.9
      ],
      [
       -1232.9,
-      -18245.1,
-      22114.2
+      -18312.6,
+      22657.6
      ],
      [
       -1232.9,
-      -18065.9,
-      22226.2
+      -18114,
+      22729.8
      ],
      [
       -1029,
-      -17933.6,
-      22309.4
+      -17967.3,
+      22783.7
      ],
      [
       -896.9,
-      -17958.5,
-      22294.3
+      -17994.7,
+      22774.1
      ],
      [
       -890.5,
-      -17787.2,
-      22401.3
+      -17805,
+      22843.2
      ],
      [
       -1232.9,
-      -17886.7,
-      22338.1
+      -17915.4,
+      22802.1
      ],
      [
       -1232.9,
-      -17707.5,
-      22450.1
+      -17716.8,
+      22874.3
      ],
      [
       -1028.8,
-      -17636.4,
-      22495.2
+      -17638,
+      22903.6
      ],
      [
       -884.1,
-      -17616,
-      22508.4
+      -17615.2,
+      22912.4
      ],
      [
       -1169.4,
-      -17549.5,
-      22549.1
+      -17541.8,
+      22938.3
      ],
      [
       -979,
-      -16909.8,
-      22949.6
+      -16832.8,
+      23197
      ],
      [
       -1106,
-      -17059.8,
-      22855.3
+      -16999.1,
+      23136
      ],
      [
       -1232.9,
-      -17209.8,
-      22761
+      -17165.4,
+      23074.9
      ],
      [
       -1232.9,
-      -17375.7,
-      22657.3
+      -17349.2,
+      23008.1
      ],
      [
       -1232.9,
-      -17541.6,
-      22553.7
+      -17533,
+      22941.2
      ],
      [
       -1232.4,
-      -16514.1,
-      23207
+      -16392.2,
+      23366.6
      ],
      [
       -1232,
-      -16659.5,
-      23110.5
+      -16554.5,
+      23302.4
      ],
      [
       -1231.5,
-      -16804.9,
-      23013.9
+      -16716.8,
+      23238.2
      ],
      [
       -1232.2,
-      -17007.4,
-      22887.4
+      -16941.1,
+      23156.6
      ],
      [
       -632.4,
-      -18056.3,
-      22232.2
+      -18103.4,
+      22733.7
      ],
      [
       -660.5,
-      -17889.9,
-      22342.6
+      -17917.7,
+      22807.1
      ],
      [
       -745,
-      -17390.8,
-      22674
+      -17360.6,
+      23027.5
      ],
      [
       -469.2,
-      -17838.2,
-      22377
+      -17859.9,
+      22830
      ],
      [
       -264.4,
-      -17839.8,
-      22375.9
+      -17861.7,
+      22829.3
      ],
      [
       -716.9,
-      -17557.2,
-      22563.5
+      -17546.3,
+      22954
      ],
      [
       -570.7,
-      -17693.2,
-      22473.2
+      -17698.1,
+      22894
      ],
      [
       -688.7,
-      -17723.6,
-      22453.1
+      -17732,
+      22880.6
      ],
      [
       -367.6,
-      -17691.1,
-      22474.6
+      -17695.8,
+      22894.9
      ],
      [
       -163.9,
-      -17690.3,
-      22475.1
+      -17694.9,
+      22895.3
      ],
      [
       -470.4,
-      -17544.8,
-      22571.7
+      -17532.5,
+      22959.5
      ],
      [
       -266.1,
-      -17544.6,
-      22571.8
+      -17532.3,
+      22959.6
      ],
      [
       -569.2,
-      -17399.5,
-      22668.2
+      -17370.2,
+      23023.6
      ],
      [
       -366.7,
-      -17398,
-      22669.2
+      -17368.6,
+      23024.3
      ],
      [
       -162.2,
-      -17399.3,
-      22668.3
+      -17370.1,
+      23023.7
      ],
      [
       -199.1,
-      -20476.7,
-      20720.1
+      -20785.3,
+      21757.9
      ],
      [
       -184.9,
-      -20649.1,
-      20612.4
+      -20976.3,
+      21688.4
      ],
      [
       -170.6,
-      -20821.5,
-      20504.7
+      -21167.3,
+      21618.9
      ],
      [
       -156.4,
-      -20993.9,
-      20397
+      -21358.4,
+      21549.4
      ],
      [
       -142.2,
-      -21166.3,
-      20289.3
+      -21549.4,
+      21479.9
      ],
      [
       -128,
-      -21338.7,
-      20181.6
+      -21740.4,
+      21410.4
      ],
      [
       -113.8,
-      -21511.1,
-      20073.9
+      -21931.4,
+      21340.9
      ],
      [
       -99.5,
-      -21683.5,
-      19966.2
+      -22122.5,
+      21271.4
      ],
      [
       -85.3,
-      -21855.9,
-      19858.5
+      -22313.5,
+      21201.9
      ],
      [
       -71.1,
-      -22028.3,
-      19750.8
+      -22504.5,
+      21132.4
      ],
      [
       -56.9,
-      -22200.7,
-      19643.1
+      -22695.5,
+      21062.8
      ],
      [
       -42.7,
-      -22373.1,
-      19535.4
+      -22886.6,
+      20993.3
      ],
      [
       -28.4,
-      -22545.5,
-      19427.7
+      -23077.6,
+      20923.8
      ],
      [
       -14.2,
-      -22717.9,
-      19320
+      -23268.6,
+      20854.3
      ]
     ]
    }
@@ -6424,8 +6561,7 @@
   "lsoft": true
  },
  "fpos": {
-  "L": 26.5,
-  "alpha": 32
+  "L": 26.5
  },
  "vol": {
   "F": 20,
@@ -6434,24 +6570,32 @@
  "links": [],
  "palette": [
   "#ffffff",
-  "#ff0000"
+  "#ff0000",
+  "#d3c5c5"
  ],
  "disp": {
   "d": {
    "aim": true,
-   "cotes": false,
+   "cotes": true,
    "q": "ombre",
    "amp": 1,
-   "ghost": true,
+   "ghost": false,
    "mesh": false,
    "wr": true,
-   "grid": true,
+   "other": "dim",
    "ptsz": 0.5,
+   "grid": false,
+   "hideTub": false,
+   "hideBr": true,
+   "liveShade": false,
+   "hideCab": true,
    "sky": true,
-   "skyMode": "pano"
+   "rulers": false,
+   "skyMode": "pano",
+   "assyOpen": false
   },
-  "az": 1.0888932190404783,
-  "el": -0.0151086990327306,
+  "az": 1.2907963267948965,
+  "el": -0.8800173634113176,
   "pano": "prairie"
  }
 }
