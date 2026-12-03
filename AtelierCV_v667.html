@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="google" content="notranslate">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>AtelierCV v666</title>
+  <title>AtelierCV v667</title>
   <style>
     :root {
       --bg: #f4f3ef;
@@ -1242,7 +1242,7 @@
   <script id="engine">
     'use strict';
     /* ================= MOTEUR (sans DOM) ================= */
-    const VERSION = 'v666';
+    const VERSION = 'v667';
     const V = {
       add: (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]],
       sub: (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]],
@@ -3033,12 +3033,24 @@
       for (const e of bars) for (const i of [e.a, e.b]) {const o = inc.get(i); if (!o) continue; if (e.g) o.g.add(e.g); else o.b.push(e);}
       const en = i => {const o = inc.get(i); let E = 0; for (const g of o.g) {let L = 0; for (const e of g.bars) L += V.len(V.sub(P(e.b), P(e.a))); E += half(ea(g) / g.L0, L - g.L0, true);}
         for (const e of o.b) E += half(ea(e) / e.L0, V.len(V.sub(P(e.b), P(e.a))) - e.L0, !!e.to); const f = fe && fe.get(i); if (f) E -= f[0] * x[3 * i] + f[1] * x[3 * i + 1] + f[2] * x[3 * i + 2]; return E;}; let S = state(), r = 0, fm = 0; if (fe) for (const v of fe.values()) fm = Math.max(fm, V.len(v));
+      /* v667 : effort et raideur d'un seul point, d'après ses seuls brins (mêmes calculs et même ordre que state()) — avant, tout l'état était recalculé après chaque point déplacé :
+         282 points de bride découpés (WideWing) → 5 à 10 s sans message à la fin de chaque « Forme sous le vent » */
+      const loc = new Map(); for (const i of B) loc.set(i, {bs: [], gs: []});
+      for (const e of bars) for (const [i, sg] of [[e.a, 1], [e.b, -1]]) {const o = loc.get(i); if (!o) continue; o.bs.push([e, sg]); if (e.g && !o.gs.includes(e.g)) o.gs.push(e.g);}
+      const local = i => {const o = loc.get(i), F = [0, 0, 0], k = [0, 0, 0, 0, 0, 0, 0, 0, 0], gv = new Map();
+        for (const g of o.gs) {let L = 0; for (const e of g.bars) L += V.len(V.sub(P(e.b), P(e.a))); let N = ea(g) * (L - g.L0) / g.L0; if (N < 0) N *= EPSW; gN.set(g, N); gL.set(g, L);}
+        for (const [e, sg] of o.bs) {const d = V.sub(P(e.b), P(e.a)), L = V.len(d) || 1e-12, u = V.mul(d, 1 / L); let N; if (e.g) N = gN.get(e.g); else {N = ea(e) * (L - e.L0) / e.L0; if (e.to && N < 0) N *= EPSW;}
+          const w = V.mul(u, sg); for (let c = 0; c < 3; c++) F[c] += N * w[c];
+          const kg = Math.max(0, N) / L; for (let r = 0; r < 3; r++) for (let c = 0; c < 3; c++) k[3 * r + c] += kg * ((r === c ? 1 : 0) - w[r] * w[c]);
+          if (e.g) {const v = gv.get(e.g) || [0, 0, 0]; gv.set(e.g, V.add(v, w));} else {const ka = (N > 0 || !e.to ? 1 : EPSW) * ea(e) / e.L0; for (let r = 0; r < 3; r++) for (let c = 0; c < 3; c++) k[3 * r + c] += ka * w[r] * w[c];} }
+        for (const [g, v] of gv) {const ka = (gN.get(g) > 0 ? 1 : EPSW) * ea(g) / g.L0; for (let r = 0; r < 3; r++) for (let c = 0; c < 3; c++) k[3 * r + c] += ka * v[r] * v[c];}
+        return {F, k};};
       for (let it = 0; it < itMax; it++) {r = 0; const fN = [0, 0, 0];
-        for (const i of B) {const f = V.add(S.F.get(i), fe ? fe.get(i) || fN : fN), fl = V.len(f); r = Math.max(r, fl); if (fl < 1e-9) continue;
-          const k = S.K.get(i), tr = k[0] + k[4] + k[8], reg = 1e-6 * tr + 1e-9; k[0] += reg; k[4] += reg; k[8] += reg; let d = solve3(k, f); if (!d || V.dot(d, f) <= 0) d = V.mul(f, 1 / (tr || 1)); const dl = V.len(d), cap = 50; if (dl > cap) d = V.mul(d, cap / dl);
+        for (const i of B) {const Li = local(i), f = V.add(Li.F, fe ? fe.get(i) || fN : fN), fl = V.len(f); r = Math.max(r, fl); if (fl < 1e-9) continue;
+          const k = Li.k, tr = k[0] + k[4] + k[8], reg = 1e-6 * tr + 1e-9; k[0] += reg; k[4] += reg; k[8] += reg; let d = solve3(k, f); if (!d || V.dot(d, f) <= 0) d = V.mul(f, 1 / (tr || 1)); const dl = V.len(d), cap = 50; if (dl > cap) d = V.mul(d, cap / dl);
           const E0 = en(i), p0 = P(i); let t = 1, ok = false; for (let ls = 0; ls < 12; ls++) {for (let c = 0; c < 3; c++) x[3 * i + c] = p0[c] + t * d[c]; if (en(i) <= E0 - 1e-4 * t * V.dot(d, f)) {ok = true; break;} t *= 0.5;}
-          if (!ok) for (let c = 0; c < 3; c++) x[3 * i + c] = p0[c]; S = state();}
-        if (r < 1e-3 * Math.max(S.Nm, fm, 1e-6)) break;}
+          if (!ok) for (let c = 0; c < 3; c++) x[3 * i + c] = p0[c];}
+        S = state(); if (r < 1e-3 * Math.max(S.Nm, fm, 1e-6)) break;}
       return {F: S.F, Nm: S.Nm, r, gN, gL, bN};
     }
     /* mise en ligne de la bride (vol au vent, cerf-volant figé) : points de bride seuls (anneau, jonctions, poulies) à l'équilibre sous la traction de la ligne Fr à l'anneau ;
