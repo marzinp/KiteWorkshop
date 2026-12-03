@@ -4,7 +4,7 @@
 
 AtelierCV sert à dessiner un cerf-volant (armature, voile, bridage) et à calculer sa forme :
 au repos, en vol au vent ou en vol plané. C'est **un seul fichier** : ouvrir
-`AtelierCV_v662.html` dans un navigateur récent (Chrome ou Edge conseillés), sans rien installer.
+`AtelierCV_v663.html` dans un navigateur récent (Chrome ou Edge conseillés), sans rien installer.
 
 Le dossier **`Modeles/`** contient une bibliothèque de cerfs-volants prêts à ouvrir (Eddy, Edo,
 Flare, Sled, Eclipse, Mouette…) : bouton **Ouvrir**, puis le fichier `.json`. C'est le plus
@@ -29,7 +29,7 @@ L'interface existe en français, en anglais et en espagnol (choix dans l'en-têt
 ## État des parties
 
 **Solide** — à utiliser en confiance, dans les limites ci-dessus :
-- dessin par plans, symétrie, « Vérifier » et « Symétriser », panneaux et coutures, découpe des baguettes et jonctions ;
+- dessin par plans, symétrie, « Vérifier le cerf-volant » et « Symétriser », panneaux et coutures, découpe des baguettes et jonctions ;
 - forme au repos : armature, toile, câbles et brides ;
 - patrons à plat (.dxf), rapport de calcul, bibliothèque de matériaux.
 
@@ -126,7 +126,7 @@ Les mêmes gestes valent dans la vue de dessin et dans la vue 3D.
 
 ## Vérifier avant de calculer
 
-**Vérifier le dessin** liste ce qui empêcherait un calcul juste : points non raccordés, câbles
+**Vérifier le cerf-volant** (en haut du cadre Dessin) liste ce qui empêcherait un calcul juste : points non raccordés, câbles
 qui passent par un point libre, patrons incohérents, lattes coudées, noms en double… La plupart
 des lignes ont un bouton qui corrige (Raccorder, Recouper, Aligner, Renommer…).
 

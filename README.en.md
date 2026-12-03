@@ -3,7 +3,7 @@
 [Français](README.md) · **English** · [Español](README.es.md)
 
 AtelierCV is for drawing a kite (frame, sail, bridle) and calculating its shape: at rest, flying
-in the wind or gliding. It is **a single file**: open `AtelierCV_v662.html` in a recent
+in the wind or gliding. It is **a single file**: open `AtelierCV_v663.html` in a recent
 browser (Chrome or Edge recommended), nothing to install.
 
 The **`Modeles/`** folder holds a library of kites ready to open (Eddy, Edo, Flare, Sled,
@@ -29,7 +29,7 @@ The interface is available in French, English and Spanish (choice in the header)
 ## State of each part
 
 **Solid** — use with confidence, within the limits above:
-- drawing by planes, symmetry, "Vérifier" and "Symétriser", panels and seams, cutting rods and joints;
+- drawing by planes, symmetry, "Check the kite" and "Symmetrize", panels and seams, cutting rods and joints;
 - rest shape: frame, fabric, cables and bridles;
 - flat patterns (.dxf), calculation report, materials library.
 
@@ -125,7 +125,7 @@ The same gestures work in the drawing view and in the 3D view.
 
 ## Check before calculating
 
-**Check the drawing** lists what would prevent a sound calculation: points not joined, cables
+**Check the kite** (top of the Drawing frame) lists what would prevent a sound calculation: points not joined, cables
 passing through a loose point, inconsistent patterns, kinked battens, duplicate names… Most lines
 have a button that fixes it (Join, Recut on the frame, Align, Rename…).
 

@@ -3,7 +3,7 @@
 [Français](README.md) · [English](README.en.md) · **Español**
 
 AtelierCV sirve para dibujar una cometa (armazón, vela, embridado) y calcular su forma: en
-reposo, en vuelo con viento o en planeo. Es **un solo archivo**: abrir `AtelierCV_v662.html`
+reposo, en vuelo con viento o en planeo. Es **un solo archivo**: abrir `AtelierCV_v663.html`
 en un navegador reciente (se recomiendan Chrome o Edge), sin instalar nada.
 
 La carpeta **`Modeles/`** contiene una biblioteca de cometas listas para abrir (Eddy, Edo, Flare,
@@ -29,7 +29,7 @@ La interfaz existe en francés, inglés y español (elección en la cabecera).
 ## Estado de cada parte
 
 **Sólido** — se puede usar con confianza, dentro de los límites anteriores:
-- dibujo por planos, simetría, «Vérifier» y «Symétriser», paneles y costuras, corte de varillas y uniones;
+- dibujo por planos, simetría, «Verificar la cometa» y «Simetrizar», paneles y costuras, corte de varillas y uniones;
 - forma en reposo: armazón, tela, cables y bridas;
 - patrones planos (.dxf), informe de cálculo, biblioteca de materiales.
 
@@ -125,7 +125,7 @@ Los mismos gestos valen en la vista de dibujo y en la vista 3D.
 
 ## Verificar antes de calcular
 
-**Verificar el dibujo** enumera lo que impediría un cálculo correcto: puntos sin unir, cables que
+**Verificar la cometa** (arriba del marco Dibujo) enumera lo que impediría un cálculo correcto: puntos sin unir, cables que
 pasan por un punto suelto, patrones incoherentes, sables acodados, nombres repetidos… La mayoría
 de las líneas tienen un botón que lo corrige (Unir, Recortar sobre el armazón, Alinear, Renombrar…).
 
