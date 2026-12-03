@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="google" content="notranslate">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>AtelierCV v663</title>
+  <title>AtelierCV v664</title>
   <style>
     :root {
       --bg: #f4f3ef;
@@ -1244,7 +1244,7 @@
   <script id="engine">
     'use strict';
     /* ================= MOTEUR (sans DOM) ================= */
-    const VERSION = 'v663';
+    const VERSION = 'v664';
     const V = {
       add: (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]],
       sub: (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]],
@@ -5243,7 +5243,8 @@ const SF_HTML = "<!doctype html>\n<html lang=\"fr\">\n<head>\n<meta charset=\"ut
       const used = new Set(); for (const S of SH) for (const q of ptsOf(S)) used.add(q);
       for (const q in P) if (!okPt(q)) add('err', 'Points', `Point ${pname(q)} : coordonnées invalides (${JSON.stringify(P[q])}).`, {pid: q});
       {const un = Object.keys(P).filter(q => !used.has(q)); if (un.length) add('info', 'Points', `${un.length} point(s) non utilisé(s) par aucune forme : ${lst(un)}. Supprimés au prochain nettoyage, sans effet sur le calcul.`);}
-      {const tol = 0.2, A = Object.keys(P).filter(okPt).map(q => ({q, x: P[q][0], p: P[q]})).sort((a, b) => a.x - b.x), sym = d.symMap || {}; let n = 0;
+      {const GPo = new Set(); for (const S of SH) if (S.kind === 'guide') ptsOf(S).forEach(q => GPo.add(q)); for (const S of SH) if (S.kind !== 'guide') ptsOf(S).forEach(q => GPo.delete(q));/* v664 : points des lignes de construction : posés sur l'armature sans s'y lier, voulu (v660) */
+        const tol = 0.2, A = Object.keys(P).filter(q => okPt(q) && !GPo.has(q)).map(q => ({q, x: P[q][0], p: P[q]})).sort((a, b) => a.x - b.x), sym = d.symMap || {}; let n = 0;
         for (let i = 0; i < A.length; i++) for (let j = i + 1; j < A.length && A[j].x - A[i].x < tol; j++) {const dd = dist(A[i].p, A[j].p); if (dd >= tol) continue; if (d.sym && (sym[A[i].q] === A[j].q || sym[A[j].q] === A[i].q)) continue; if (++n <= 25) add('warn', 'Points en double', `Points ${pname(A[i].q)} et ${pname(A[j].q)} confondus (écart ${dd.toFixed(3)} mm) : doublon non fusionné ? Les éléments ne sont pas raccordés entre eux.`, {pid: A[i].q});}
         if (n > 25) add('warn', 'Points en double', `… et ${n - 25} autre(s) paire(s) de points confondus.`);}
       /* pièces d'armature en double : une pièce couchée sur une autre (tube sous une latte, sur au moins 80 % de sa longueur, à moins de 3 mm) — invisible au dessin, elle compte au calcul
