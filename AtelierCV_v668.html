@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="google" content="notranslate">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>AtelierCV v667</title>
+  <title>AtelierCV v668</title>
   <style>
     :root {
       --bg: #f4f3ef;
@@ -1160,8 +1160,9 @@
   </header>
   <main>
     <section class="cad" id="c1">
-      <div class="ph"><span class="pt" title="Clic : replier / déplier le panneau">Dessin</span><button id="bCheck" style="margin-left:auto;font-size:11px;padding:1px 8px"
-          title="Vérifie le cerf-volant sans lancer de calcul : points confondus ou inutilisés, panneaux et éléments en double, voiles qui se croisent ou se chevauchent, références cassées, données manquantes ou invalides, connecteurs, point fixe et ligne, queues, puis construction à blanc du maillage. « Voir » sélectionne l'élément en cause.">Vérifier le cerf-volant</button><button class="io pb"
+      <div class="ph"><span class="pt" title="Clic : replier / déplier le panneau">Dessin</span><button id="bCheck" style="margin-left:auto;font-size:11px;padding:1px 6px;white-space:nowrap"
+          title="Vérifie le cerf-volant sans lancer de calcul : points confondus ou inutilisés, panneaux et éléments en double, voiles qui se croisent ou se chevauchent, références cassées, données manquantes ou invalides, connecteurs, point fixe et ligne, queues, puis construction à blanc du maillage. « Voir » sélectionne l'élément en cause.">Vérifier le cerf-volant</button><button id="bSymz" style="margin-left:3px;font-size:11px;padding:1px 6px;white-space:nowrap"
+          title="Rend le dessin exactement symétrique : points proches de l'axe posés dessus, points appariés avec leur symétrique (à 5 mm près), côté esclave recopié du côté maître, tracés sur l'axe ou qui le traversent rendus symétriques. Puis liste ce qui reste asymétrique (éléments qui ne passent pas par les mêmes points, réglages différents, fil de chaîne), avec une correction proposée quand c'est possible. Un dessin exactement symétrique est calculé comme tel : maillage, panneaux de vent et amorce de flambement en miroir.">Symétriser</button><button class="io pb"
           title="Replier le panneau (clic sur la bande pour le rouvrir)">⟨</button></div>
       <h2>outil<span class="i"
           title="Sélection : glisser une ancre ou une poignée ; glisser le fond = fenêtre de sélection (gauche→droite : formes entièrement dedans ; droite→gauche : formes touchées ; Maj/Ctrl = ajouter) ; clic sur le fond = tout désélectionner.&#10;Navigation (mêmes gestes dans les deux vues) : clic droit glissé = tourner en perspective et en vue 3D, déplacer dans les vues à plat (Dessus, Face, Côté, Décalé) ; Maj+clic droit, bouton du milieu ou Espace+glisser = déplacer ; molette = zoom (vers le curseur dans les vues à plat, vers la croix orange — le pivot — en perspective et en vue 3D) ; F = placer le pivot sur la sélection ou sur le point sous la souris ; double-clic = recadrer (pivot au centre du cerf-volant, sans la ligne de retenue). Le clic gauche reste à l'édition dans le dessin. Clic droit sans glisser : ajouter/retirer un point, ou annuler le tracé en cours.&#10;Ligne / Triangle / Quad : un clic par sommet, ligne élastique qui suit la souris, Échap = annuler. Un clic sur un point existant (même d'un autre plan) s'y raccorde ; sur un tracé, il ajoute un point et s'y raccorde.&#10;Clic droit (sans glisser) ou Maj+clic : sur un tracé = ajouter un point ; sur une ancre = la retirer.&#10;Les deux affichés : la fenêtre et Ctrl+clic prennent voiles et armature ensemble ; Dupliquer (D) et Transformer / reproduire (translation, rotation, symétrie, échelle, n copies) s'appliquent à toute la sélection. Le jonc d'un fourreau suit toujours sa voile.&#10;Raccourcis : V, L, T, Q ; Suppr = effacer la forme ; Ctrl+Z = annuler.">ⓘ</span>
@@ -1199,8 +1200,7 @@
               id="bCotes"
               title="Cotes : longueurs des bords de la forme sélectionnée (corde et flèche si courbe), coordonnées du point sélectionné, envergure et hauteur hors tout, longueur pendant le tracé ; angles des connecteurs (plis « géom. », sorties de tube). Les bras et secteurs du connecteur sélectionné ont leur propre case.">Cotes</button><span id="v2show" class="btns" style="margin:0" title="Familles affichées dans la vue de dessin ; Tout = toutes"></span><button
               id="bSym"
-              title="Symétrie gauche/droite par rapport au plan X = 0 (axe vertical des vues Dessus et Face) : une forme dessinée d'un côté est recopiée de l'autre, et les déplacements, poignées, ajouts/retraits de points, bords et réglages sont reportés sur le symétrique. Un point près de l'axe s'y colle. Le plan se choisit à droite (X, Y ou Z = 0) ; le côté négatif est le maître.">Symétrie</button><button id="bSymz"
-          title="Rend le dessin exactement symétrique : points proches de l'axe posés dessus, points appariés avec leur symétrique (à 5 mm près), côté esclave recopié du côté maître, tracés sur l'axe ou qui le traversent rendus symétriques. Puis liste ce qui reste asymétrique (éléments qui ne passent pas par les mêmes points, réglages différents, fil de chaîne), avec une correction proposée quand c'est possible. Un dessin exactement symétrique est calculé comme tel : maillage, panneaux de vent et amorce de flambement en miroir.">Symétriser</button><select id="symAx" title="Plan de symétrie : X = 0 (gauche/droite, cerfs-volants plats), Y = 0 (haut/bas) ou Z = 0 (avant/arrière, ex. box kites). Le côté négatif de l'axe est le maître, l'autre est recopié." style="margin:0 4px"><option value="0">X = 0</option><option value="1">Y = 0</option><option value="2">Z = 0</option></select><span
+              title="Symétrie gauche/droite par rapport au plan X = 0 (axe vertical des vues Dessus et Face) : une forme dessinée d'un côté est recopiée de l'autre, et les déplacements, poignées, ajouts/retraits de points, bords et réglages sont reportés sur le symétrique. Un point près de l'axe s'y colle. Le plan se choisit à droite (X, Y ou Z = 0) ; le côté négatif est le maître.">Symétrie</button><select id="symAx" title="Plan de symétrie : X = 0 (gauche/droite, cerfs-volants plats), Y = 0 (haut/bas) ou Z = 0 (avant/arrière, ex. box kites). Le côté négatif de l'axe est le maître, l'autre est recopié." style="margin:0 4px"><option value="0">X = 0</option><option value="1">Y = 0</option><option value="2">Z = 0</option></select><span
               class="i"
               title="Plan de travail : on dessine en 2D dans le plan choisi. Les formes des autres plans apparaissent en gris (projetées) et leurs points servent de raccords.&#10;Repère : X envergure, Y vers l'avant du cerf-volant (haut de la vue Dessus), Z vers l'observateur de la vue Dessus — on dessine la voile vue côté intrados (brides vers soi). Face = vue depuis l'avant (X, Z), Côté = vue de profil (Y, Z).&#10;Plan décalé : réglages dans le cadre de gauche.">ⓘ</span>
           </div>
@@ -1242,7 +1242,7 @@
   <script id="engine">
     'use strict';
     /* ================= MOTEUR (sans DOM) ================= */
-    const VERSION = 'v667';
+    const VERSION = 'v668';
     const V = {
       add: (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]],
       sub: (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]],
