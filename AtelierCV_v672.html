@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="google" content="notranslate">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>AtelierCV v671</title>
+  <title>AtelierCV v672</title>
   <style>
     :root {
       --bg: #f4f3ef;
@@ -1242,7 +1242,7 @@
   <script id="engine">
     'use strict';
     /* ================= MOTEUR (sans DOM) ================= */
-    const VERSION = 'v671';
+    const VERSION = 'v672';
     const V = {
       add: (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]],
       sub: (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]],
@@ -8143,8 +8143,10 @@ void main_setup() { // AtelierCV; required extensions in defines.hpp: FP16S, EQU
       const d = el('div', 'btns'); for (const [k, l, tt] of TAIL_OPTS) {const b = el('button', null, l); b.title = tt; b.onclick = () => {const W = doc.wind || (doc.wind = {V: 6}); W.traine = k; delete W.sf; changed(true); buildSolve(); if (k === 'voile') {renderInfo(); draw3D();} else {tailCycleClick(); runCalc();} };/* clic : la fenêtre de la soufflerie peut s'ouvrir (premier choix « soufflerie » d'un nouveau cerf-volant) */ d.append(b);} box.append(d);
       box.append(el('div', 'n', 'Choix gardé avec le projet ; il se change dans le cadre Soufflerie.')); I.prepend(box);
     }
+    /* v672 : traîne repérée sur le dessin, sans calcul — le choix de son traitement est visible dès qu'il y a une traîne (Delta serpent : cadre absent tant que le résultat n'était pas à jour) */
+    function tailOnDrawing() {const c = ui.tailDraw; if (c && c.ver === ui.ver) return c.on; let on = null; try {on = !!tailMask(buildModel(calcDoc(), {}));} catch (e) {on = null;} ui.tailDraw = {ver: ui.ver, on}; return on;}
     function sfPanel(o, WD) {
-      const r = ui.result, ok = r && r.M && r.M.done && ui.resVer === ui.ver, M = ok ? r.M : null, tl = M ? !!tailMask(M) : null, S = WD().sfTail;
+      const r = ui.result, ok = r && r.M && r.M.done && ui.resVer === ui.ver, M = ok ? r.M : null, tl = M ? !!tailMask(M) : tailOnDrawing(), S = WD().sfTail;
       /* Traîne : cadre à part (ouvert), dès qu'une traîne est repérée, mesurée ou réglée */
       if (tl !== false && (tl || S || (doc.wind && doc.wind.traine))) {const md = tailMode(), o2 = TAIL_OPTS.find(q => q[0] === (md || 'voile')), ft = fold(o, 'calcTraine', 'Traîne', 'Toile repérée comme une traîne : elle flotte au-delà de l\'armature (traîne, bras, flammes…). Comment la calculer en vol au vent.', true, md ? o2[1] : 'à choisir');
         tailChoice(ft, M, true);
