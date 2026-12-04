@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="google" content="notranslate">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>AtelierCV v670</title>
+  <title>AtelierCV v671</title>
   <style>
     :root {
       --bg: #f4f3ef;
@@ -1242,7 +1242,7 @@
   <script id="engine">
     'use strict';
     /* ================= MOTEUR (sans DOM) ================= */
-    const VERSION = 'v670';
+    const VERSION = 'v671';
     const V = {
       add: (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]],
       sub: (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]],
@@ -7670,7 +7670,10 @@ void main_setup() { // AtelierCV; required extensions in defines.hpp: FP16S, EQU
     function tailMask(M) {if (M._tail !== undefined) return M._tail; const I = tailCore(M, M.x0 || M.x); if (!I) return (M._tail = null); const T = new Set(I.tail);
       /* s : position le long de la traîne, 0 à l'attache, 1 au bout (par nœud et par triangle) */
       const ns = new Map(); for (const q of I.tail) {const v = I.u(q); ns.set(q, Number.isFinite(v) ? Math.max(0, Math.min(1, Math.sqrt((v - I.thr) / Math.max(1e-9, I.umax - I.thr)))) : 1);}
-      return (M._tail = {nodes: T, ns, tri: Uint8Array.from(M.tris, t => T.has(t.a) && T.has(t.b) && T.has(t.c) ? 1 : 0), s: Float32Array.from(M.tris, t => T.has(t.a) && T.has(t.b) && T.has(t.c) ? (ns.get(t.a) + ns.get(t.b) + ns.get(t.c)) / 3 : 0)});}
+      /* v671 : triangle d'une voile cochée « Traîne » : traîne entier, même s'il touche la couture d'un panneau non coché (ses nœuds de couture restent à la tête et servent d'attache) —
+         sinon la bande le long de la couture (haut de P6 et P7 du Kiteman) restait voile, avec la pression du vent, en plus des rubans */
+      const forced = t => {const si = M.shapesInfo[t.owner]; return !!(si && si.props && si.props.traine === true) && (T.has(t.a) || T.has(t.b) || T.has(t.c));}, inT = t => (T.has(t.a) && T.has(t.b) && T.has(t.c)) || forced(t), sv = q => ns.has(q) ? ns.get(q) : 0;
+      return (M._tail = {nodes: T, ns, tri: Uint8Array.from(M.tris, t => inT(t) ? 1 : 0), s: Float32Array.from(M.tris, t => inT(t) ? (sv(t.a) + sv(t.b) + sv(t.c)) / 3 : 0)});}
     /* toile maillée pour la « traîne vivante » de la soufflerie (calcul unique) : nœuds partagés (m), triangles, nœuds de traîne (libres) / de tête (tenus),
        lattes de la traîne (chaînes de nœuds de toile les plus proches), tissu de la traîne. null sans traîne */
     function sfMesh(M, ks) {
