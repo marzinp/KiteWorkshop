@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="google" content="notranslate">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>AtelierCV v673</title>
+  <title>AtelierCV v674</title>
   <style>
     :root {
       --bg: #f4f3ef;
@@ -1242,7 +1242,7 @@
   <script id="engine">
     'use strict';
     /* ================= MOTEUR (sans DOM) ================= */
-    const VERSION = 'v673';
+    const VERSION = 'v674';
     const V = {
       add: (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]],
       sub: (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]],
@@ -3381,12 +3381,15 @@ const GK = {
   for(var s=128u;s>0u;s=s>>1u){if(li<s){sM[li]+=sM[li+s];sD[li]+=sD[li+s];sO[li]+=sO[li+s];}workgroupBarrier();}
   if(li==0u){let lam=clamp((S[3]-S[11]+1.0)/max(S[12],1.0),0.0,1.0);var a=vec3f(0.0);
    if(lam>0.0){let Mo=sM[0];let Ixx=sD[0].x;let Iyy=sD[0].y;let Izz=sD[0].z;let Ixy=sO[0].x;let Ixz=sO[0].y;let Iyz=sO[0].z;
-    let u=vec3f(RV[0],RV[1],RV[2]);var t0=vec3f(0.0,1.0,0.0);if(abs(u.x)<0.9){t0=vec3f(1.0,0.0,0.0);}
+    let u=vec3f(RV[0],RV[1],RV[2]);
+    if(length(u)<0.5){let I=mat3x3f(vec3f(Ixx,Ixy,Ixz),vec3f(Ixy,Iyy,Iyz),vec3f(Ixz,Iyz,Izz));let de=determinant(I);if(abs(de)>1e-12){
+      let c0=cross(I[1],I[2]);let c1=cross(I[2],I[0]);let c2=cross(I[0],I[1]);a=vec3f(dot(c0,Mo),dot(c1,Mo),dot(c2,Mo))/de;}}
+    else{var t0=vec3f(0.0,1.0,0.0);if(abs(u.x)<0.9){t0=vec3f(1.0,0.0,0.0);}
     let e1=normalize(cross(u,t0));let e2=cross(u,e1);
     let I1=vec3f(Ixx*e1.x+Ixy*e1.y+Ixz*e1.z,Ixy*e1.x+Iyy*e1.y+Iyz*e1.z,Ixz*e1.x+Iyz*e1.y+Izz*e1.z);
     let I2=vec3f(Ixx*e2.x+Ixy*e2.y+Ixz*e2.z,Ixy*e2.x+Iyy*e2.y+Iyz*e2.z,Ixz*e2.x+Iyz*e2.y+Izz*e2.z);
     let g11=dot(e1,I1);let g12=dot(e1,I2);let g22=dot(e2,I2);let b1=dot(e1,Mo);let b2=dot(e2,Mo);let dd=g11*g22-g12*g12;
-    if(abs(dd)>1e-12){let a1=(b1*g22-b2*g12)/dd;let a2=(g11*b2-g12*b1)/dd;a=a1*e1+a2*e2;}}
+    if(abs(dd)>1e-12){let a1=(b1*g22-b2*g12)/dd;let a2=(g11*b2-g12*b1)/dd;a=a1*e1+a2*e2;}}}
    RA[0]=a.x;RA[1]=a.y;RA[2]=a.z;RA[3]=length(sM[0]);}}`},
   RelA: {
     r: 1, b: [['F', 'f'], ['U', 'f'], ['X0', 'f'], ['RL', 'u'], ['RA', 'f']], c: REL_WGSL + `@compute @workgroup_size(${WG}) fn main(@builtin(global_invocation_id) g:vec3u){let k=g.x;if(k>=P.nrel){return;}
@@ -3490,7 +3493,7 @@ class GpuSolver {
     const M = this.M, n = M.n, nt = M.tris.length, nb = M.bars.length, ng = (M.sgrp || []).length, nbe = M.beams.length, nr = M.rigs.length, nl = M.links.length, na = M.atts.length, F32 = Float32Array, U32 = Uint32Array;
     this.cnt = { n, nt, nb, ng, nbe, nr, nl, na };
     /* vent suiveur (vol couplé) : NC panneaux, nta triangles de voile, nrel nœuds de l'allègement (tangage libre : M.reliefAx) */
-    const AE = M.aero || null, nca = AE ? AE.NC : 0, nta = AE ? AE.pan.length : 0, nrel = AE && M.relief && M.reliefAx ? M.relief.length : 0; this.hasA = !!AE; this.relG = nrel > 0; this.pre = []; this.every = AE ? Math.max(1, Math.round(AE.every || 20)) : 20; this.ph = 0;
+    const AE = M.aero || null, nca = AE ? AE.NC : 0, nta = AE ? AE.pan.length : 0, nrel = M.relief && !M.reliefFree && !M.reliefBody && (!AE || M.reliefAx) ? M.relief.length : 0;/* v674 : allègement aussi sur la carte graphique en tours alternés (avant : corrigé par le processeur toutes les 250 itérations seulement — le Dazzle tournait en lacet entre deux corrections, la bride passait d'un côté à l'autre) */ this.hasA = !!AE; this.relG = nrel > 0; this.pre = []; this.every = AE ? Math.max(1, Math.round(AE.every || 20)) : 20; this.ph = 0;
     /* emplacements de forces (3 flottants chacun) : triangles, barres, poutres, rigs, liaisons, attaches */
     const PTc = M.pin ? Float64Array.from(M.pin, (v, k) => v + (M.pT && M.pT.length === nt ? M.pT[k] : 0)) : M.pT, hasP = !!(PTc && PTc.length === nt),/* v300 : pression des caissons ajoutée à celle du vent */ offBar = 3 * nt, offBeam = offBar + 2 * nb, offRig = offBeam + 2 * nbe, offLink = offRig + 2 * nr, offAtt = offLink + 2 * nl, offPres = offAtt + na, nc = (M.sides || []).length, offSide = offPres + (hasP ? 3 * nt : 0), offAero = offSide + 3 * nc, nh = (M.hng || []).length, offHng = offAero + 3 * nta, nSlot = offHng + 4 * nh, moffRig = 2 * nbe, nMSlot = moffRig + nr;
     const fl = Array.from({ length: n }, () => []), ml = Array.from({ length: n }, () => []), hl = Array.from({ length: n }, () => []);
@@ -3544,8 +3547,8 @@ class GpuSolver {
       const pl = Array.from({ length: nca }, () => []); for (let t = 0; t < nta; t++) pl[AE.pan[t]].push(t);
       const ofs = new U32(nca + 1); let s = 0; for (let k = 0; k < nca; k++) { ofs[k] = s; s += pl[k].length; } ofs[nca] = s; const AOa = new U32(nca + 1 + s); AOa.set(ofs); let jj = nca + 1; for (const l of pl) for (const v of l) AOa[jj++] = v; B.AO = this.buf(AOa);
       B.AV = this.buf(new F32([AE.V[0], AE.V[1], AE.V[2], AE.cal || 1])); B.AN = this.buf(new F32(3 * nca)); B.AD = this.buf(new F32(2 * nca)); B.AS = this.buf(new F32(16));
-      if (nrel) { B.RL = this.buf(U32.from(M.relief)); B.RV = this.buf(F32.from([M.reliefAx[0], M.reliefAx[1], M.reliefAx[2], 0])); B.RQ = this.buf(new F32(9 * Math.ceil(nrel / WG))); B.RA = this.buf(new F32(4)); }
     }
+    if (nrel) { B.RL = this.buf(U32.from(M.relief)); B.RV = this.buf(F32.from(M.reliefAx ? [M.reliefAx[0], M.reliefAx[1], M.reliefAx[2], 0] : [0, 0, 0, 0]));/* axe nul : roulis, lacet et tangage retirés */ B.RQ = this.buf(new F32(9 * Math.ceil(nrel / WG))); B.RA = this.buf(new F32(4)); }
     /* v325 : symétrie imposée — déplacements U (depuis la référence), vitesses VW et rotations Q (depuis la référence) recopiés en miroir après chaque pas */
     this.symG = !!(M.symLock && M.mir); if (this.symG) { const S = symPrep(M), SY = new U32(3 + S.P.length + S.A.length); SY[0] = S.P.length / 2; SY[1] = S.A.length; SY[2] = S.ax; SY.set(S.P, 3); SY.set(S.A, 3 + S.P.length); B.SY = this.buf(SY); this.nsy = SY[0]; }
     this.oscG = !AE && (!M.ext || !!M.reliefFree);/* v459-s63 : comme sur le processeur — aussi au repos et tenu par la ligne. Avant, en plané seulement : sur GPU, la toile de traîne battait sans fin à la charnière (Kiteman) */ if (this.oscG) {
