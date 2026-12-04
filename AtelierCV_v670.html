@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="google" content="notranslate">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>AtelierCV v669</title>
+  <title>AtelierCV v670</title>
   <style>
     :root {
       --bg: #f4f3ef;
@@ -1242,7 +1242,7 @@
   <script id="engine">
     'use strict';
     /* ================= MOTEUR (sans DOM) ================= */
-    const VERSION = 'v669';
+    const VERSION = 'v670';
     const V = {
       add: (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]],
       sub: (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]],
@@ -2398,8 +2398,11 @@
       const SL = [...sl], near = q => {let best = q, bd = Infinity; for (const r of SL) {const d = (X[3 * q] - X[3 * r]) ** 2 + (X[3 * q + 1] - X[3 * r + 1]) ** 2 + (X[3 * q + 2] - X[3 * r + 2]) ** 2; if (d < bd) {bd = d; best = r;}} return best;};
       /* v631 : réglage « Traîne » de la voile (props.traine) — oui : toute la voile est traîne, quelle que soit sa taille (flap qui bat, frange) ; non : jamais traîne ;
          sinon détection automatique ci-dessous */
-      const forced = new Set(), nOk = new Map(), nNo = new Map(); for (const t of M.tris) {const p = M.shapesInfo[t.owner] && M.shapesInfo[t.owner].props, tr = p ? p.traine : undefined;
-        for (const q of [t.a, t.b, t.c]) {if (tr === true && !fr.has(q)) forced.add(q); if (tr === false) nNo.set(q, 1); else nOk.set(q, 1);} }
+      const forced = new Set(), nOk = new Map(), nNo = new Map(), nFree = new Set(); for (const t of M.tris) {const p = M.shapesInfo[t.owner] && M.shapesInfo[t.owner].props, tr = p ? p.traine : undefined;
+        for (const q of [t.a, t.b, t.c]) {if (tr === true && !fr.has(q)) forced.add(q); if (tr !== true) nFree.add(q); if (tr === false) nNo.set(q, 1); else nOk.set(q, 1);} }
+      /* v670 : un nœud que la voile cochée « Traîne » partage avec un panneau qui ne l'est pas (couture P7 / P8 du Kiteman) reste à la tête : la couture devient l'attache.
+         Avant, il passait en traîne et les triangles du voisin qui le touchaient recevaient un ruban au milieu du panneau */
+      for (const q of nFree) forced.delete(q);
       const banned = q => nNo.has(q) && !nOk.has(q);
       const tail = [...new Set([...[...new Set([...sl, ...loose])].filter(q => !fr.has(q) && uq(sl.has(q) ? q : near(q)) > thr), ...forced])].filter(q => !banned(q)); if (!tail.length) return null;/* lattes libres : selon la toile qui les porte */
       /* v459-s99 : l'extension de la traîne aux voisins presque libres (s93) est retirée — la bande qui battait sous la baguette d'épaule du Kiteman venait du fourreau
