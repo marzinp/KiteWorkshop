@@ -1,0 +1,1786 @@
+{
+ "v": 3,
+ "nid": 97,
+ "points": {
+  "p1": [
+   0,
+   160,
+   0
+  ],
+  "p2": [
+   249.3655562372976,
+   0.8548298916152444,
+   0
+  ],
+  "p3": [
+   0,
+   -270,
+   0
+  ],
+  "p6": [
+   -249.3655562372976,
+   0.8548298916152444,
+   0
+  ],
+  "p8": [
+   -165.16007591328184,
+   54.59479178703983,
+   0
+  ],
+  "p9": [
+   165.16007591328184,
+   54.59479178703983,
+   0
+  ],
+  "p16": [
+   0,
+   95.79449663966204,
+   0
+  ],
+  "p26": [
+   0,
+   -155.6892197974441,
+   0
+  ],
+  "p27": [
+   0,
+   19.23837638490768,
+   267.34696407079
+  ],
+  "p38": [
+   0,
+   54.594791787039824,
+   0
+  ],
+  "p47": [
+   0,
+   -28.480389787925425,
+   0
+  ],
+  "p52": [
+   -135.48407823600135,
+   -122.84047437283667,
+   0
+  ],
+  "p53": [
+   135.48407823600135,
+   -122.84047437283667,
+   0
+  ],
+  "p58": [
+   0,
+   -82.57616991158692,
+   0
+  ],
+  "p63": [
+   -72.4164630880236,
+   -191.34299104085594,
+   0
+  ],
+  "p64": [
+   72.4164630880236,
+   -191.34299104085594,
+   0
+  ],
+  "p87": [
+   0,
+   114.55219087700296,
+   0
+  ]
+ },
+ "shapes": [
+  {
+   "id": "s54",
+   "kind": "sail",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p47",
+    "p6",
+    "p52"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": -44.7,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "D": 0.02,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "couleur": "#ff0000"
+   },
+   "name": "Voile 1 · P1",
+   "voile": "Voile 1"
+  },
+  {
+   "id": "s65",
+   "kind": "sail",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p58",
+    "p52",
+    "p63"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": -47.1,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "D": 0.02,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "couleur": "#ff0000"
+   },
+   "name": "Voile 1 · P2",
+   "voile": "Voile 1"
+  },
+  {
+   "id": "s69",
+   "kind": "sail",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p63",
+    "p3",
+    "p26"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": -48.1,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "D": 0.02,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "couleur": "#ff0000"
+   },
+   "name": "Voile 1 · P3",
+   "voile": "Voile 1"
+  },
+  {
+   "id": "s70",
+   "kind": "sail",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p26",
+    "p58",
+    "p63"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": 0,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "D": 0.02,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "couleur": "#ffea00"
+   },
+   "name": "Voile 1 · P4",
+   "voile": "Voile 1"
+  },
+  {
+   "id": "s60",
+   "kind": "sail",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p58",
+    "p47",
+    "p52"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": 0,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "D": 0.02,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "couleur": "#ffea00"
+   },
+   "name": "Voile 1 · P5",
+   "voile": "Voile 1"
+  },
+  {
+   "id": "s49",
+   "kind": "sail",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p47",
+    "p38",
+    "p6"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": 0,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "D": 0.02,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "couleur": "#ffea00"
+   },
+   "name": "Voile 1 · P6",
+   "voile": "Voile 1"
+  },
+  {
+   "id": "s83",
+   "kind": "sail",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p8",
+    "p6",
+    "p38"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      -28.068493441338575,
+      -17.913320631808197,
+      0
+     ],
+     "c2": [
+      28.068493441338603,
+      17.913320631808197,
+      0
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s92",
+      "mode": "glissant",
+      "manual": true
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": 32.5,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "D": 0.02,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "couleur": "#ff0000"
+   },
+   "name": "Voile 1 · P7",
+   "voile": "Voile 1"
+  },
+  {
+   "id": "s88",
+   "kind": "sail",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p8",
+    "p38",
+    "p16",
+    "p87"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": 0,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "D": 0.02,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "couleur": "#ffea00"
+   },
+   "name": "Voile 1 · P8",
+   "voile": "Voile 1"
+  },
+  {
+   "id": "s89",
+   "kind": "sail",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p87",
+    "p1",
+    "p8"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant",
+      "manual": true
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": 30.3,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "D": 0.02,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "couleur": "#ff0000"
+   },
+   "name": "Voile 1 · P9",
+   "voile": "Voile 1"
+  },
+  {
+   "id": "s85",
+   "kind": "sail",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p9",
+    "p2",
+    "p38"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      28.068493441338575,
+      -17.913320631808197,
+      0
+     ],
+     "c2": [
+      -28.068493441338603,
+      17.913320631808197,
+      0
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s94",
+      "mode": "glissant",
+      "manual": true
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": -32.5,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "D": 0.02,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "couleur": "#ff0000"
+   },
+   "name": "Voile 1 · P7 ′",
+   "voile": "Voile 1"
+  },
+  {
+   "id": "s90",
+   "kind": "sail",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p9",
+    "p38",
+    "p16",
+    "p87"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": 0,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "D": 0.02,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "couleur": "#ffea00"
+   },
+   "name": "Voile 1 · P8 ′",
+   "voile": "Voile 1"
+  },
+  {
+   "id": "s91",
+   "kind": "sail",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p87",
+    "p1",
+    "p9"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant",
+      "manual": true
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": -30.3,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "D": 0.02,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "couleur": "#ff0000"
+   },
+   "name": "Voile 1 · P9 ′",
+   "voile": "Voile 1"
+  },
+  {
+   "id": "s56",
+   "kind": "sail",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p47",
+    "p2",
+    "p53"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": 44.7,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "D": 0.02,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "couleur": "#ff0000"
+   },
+   "name": "Voile 1 · P1 ′",
+   "voile": "Voile 1"
+  },
+  {
+   "id": "s67",
+   "kind": "sail",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p58",
+    "p53",
+    "p64"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": 47.1,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "D": 0.02,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "couleur": "#ff0000"
+   },
+   "name": "Voile 1 · P2 ′",
+   "voile": "Voile 1"
+  },
+  {
+   "id": "s71",
+   "kind": "sail",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p64",
+    "p3",
+    "p26"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": 48.1,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "D": 0.02,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "couleur": "#ff0000"
+   },
+   "name": "Voile 1 · P3 ′",
+   "voile": "Voile 1"
+  },
+  {
+   "id": "s72",
+   "kind": "sail",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p26",
+    "p58",
+    "p64"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": 0,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "D": 0.02,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "couleur": "#ffea00"
+   },
+   "name": "Voile 1 · P4 ′",
+   "voile": "Voile 1"
+  },
+  {
+   "id": "s62",
+   "kind": "sail",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p58",
+    "p47",
+    "p53"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": 0,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "D": 0.02,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "couleur": "#ffea00"
+   },
+   "name": "Voile 1 · P5 ′",
+   "voile": "Voile 1"
+  },
+  {
+   "id": "s51",
+   "kind": "sail",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p47",
+    "p38",
+    "p2"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": 0,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "D": 0.02,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "couleur": "#ffea00"
+   },
+   "name": "Voile 1 · P6 ′",
+   "voile": "Voile 1"
+  },
+  {
+   "id": "s92",
+   "kind": "baguette",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p6",
+    "p8"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      28.068493441338603,
+      17.913320631808197,
+      0
+     ],
+     "c2": [
+      -28.068493441338575,
+      -17.913320631808197,
+      0
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "forme": "rond",
+    "de": 2,
+    "di": 0,
+    "b": 10,
+    "e": 1.5,
+    "E": 135,
+    "sigR": 1500,
+    "droit": true,
+    "sur": 1.1,
+    "renfort": 20,
+    "tenue": "fourreau-ouvert",
+    "creux": 1,
+    "passants": "points",
+    "pasMm": 300,
+    "matId": "cp",
+    "mat": "Carbone pultrudé",
+    "compId": "comp_umvbku3ov",
+    "tenueSet": true,
+    "ouvertBout": "deux"
+   },
+   "name": "Baguette 1a",
+   "ends": {}
+  },
+  {
+   "id": "s93",
+   "kind": "baguette",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p8",
+    "p16"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      29.675997677280492,
+      19.535241569105928,
+      0
+     ],
+     "c2": [
+      -52.31285442309448,
+      1.4210854715202004e-14,
+      0
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "forme": "rond",
+    "de": 2,
+    "di": 0,
+    "b": 10,
+    "e": 1.5,
+    "E": 135,
+    "sigR": 1500,
+    "droit": true,
+    "sur": 1.9,
+    "renfort": 20,
+    "tenue": "fourreau-ouvert",
+    "creux": 1,
+    "passants": "points",
+    "pasMm": 300,
+    "matId": "cp",
+    "mat": "Carbone pultrudé",
+    "compId": "comp_umvbku3ov",
+    "tenueSet": true,
+    "ouvertBout": "deux"
+   },
+   "name": "Baguette 1b",
+   "kinks": {},
+   "ends": {}
+  },
+  {
+   "id": "s94",
+   "kind": "baguette",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p2",
+    "p9"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      -28.068493441338603,
+      17.913320631808197,
+      0
+     ],
+     "c2": [
+      28.068493441338575,
+      -17.913320631808197,
+      0
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "forme": "rond",
+    "de": 2,
+    "di": 0,
+    "b": 10,
+    "e": 1.5,
+    "E": 135,
+    "sigR": 1500,
+    "droit": true,
+    "sur": 1.1,
+    "renfort": 20,
+    "tenue": "fourreau-ouvert",
+    "creux": 1,
+    "passants": "points",
+    "pasMm": 300,
+    "matId": "cp",
+    "mat": "Carbone pultrudé",
+    "compId": "comp_umvbku3ov",
+    "tenueSet": true,
+    "ouvertBout": "deux"
+   },
+   "name": "Baguette 1 ′a",
+   "ends": {}
+  },
+  {
+   "id": "s95",
+   "kind": "baguette",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p9",
+    "p16"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      -29.675997677280492,
+      19.535241569105928,
+      0
+     ],
+     "c2": [
+      52.31285442309448,
+      1.4210854715202004e-14,
+      0
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "forme": "rond",
+    "de": 2,
+    "di": 0,
+    "b": 10,
+    "e": 1.5,
+    "E": 135,
+    "sigR": 1500,
+    "droit": true,
+    "sur": 1.9,
+    "renfort": 20,
+    "tenue": "fourreau-ouvert",
+    "creux": 1,
+    "passants": "points",
+    "pasMm": 300,
+    "matId": "cp",
+    "mat": "Carbone pultrudé",
+    "compId": "comp_umvbku3ov",
+    "tenueSet": true,
+    "ouvertBout": "deux"
+   },
+   "name": "Baguette 1 ′b",
+   "kinks": {},
+   "ends": {}
+  },
+  {
+   "id": "s25",
+   "kind": "baguette",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p1",
+    "p87",
+    "p16",
+    "p38",
+    "p47",
+    "p58",
+    "p26",
+    "p3"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "forme": "rond",
+    "de": 2,
+    "di": 0,
+    "b": 10,
+    "e": 1.5,
+    "E": 135,
+    "sigR": 1500,
+    "droit": true,
+    "sur": 2,
+    "renfort": 20,
+    "tenue": "fourreau-ferme",
+    "creux": 1,
+    "passants": "points",
+    "pasMm": 300,
+    "matId": "cp",
+    "mat": "Carbone pultrudé",
+    "compId": "comp_umvbku3ov",
+    "tenueSet": true
+   },
+   "name": "Baguette 2"
+  },
+  {
+   "id": "s28",
+   "kind": "cable",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p26",
+    "p27"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 8000,
+    "rac": 0,
+    "bride": true
+   },
+   "name": "Bride 1"
+  },
+  {
+   "id": "s29",
+   "kind": "cable",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p27",
+    "p16"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 8000,
+    "rac": 0,
+    "bride": true
+   },
+   "name": "Bride 2"
+  }
+ ],
+ "offset": {
+  "base": "face",
+  "d": 150,
+  "tilt": 0,
+  "rot": 0
+ },
+ "h": 25,
+ "hk": 15,
+ "hMode": "rel",
+ "deduce": 1,
+ "nodes": {
+  "p6": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N1"
+  },
+  "p16": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N2"
+  },
+  "p2": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N3"
+  },
+  "p1": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N6"
+  },
+  "p3": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N7"
+  },
+  "p26": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N8"
+  },
+  "p27": {
+   "type": "rigide",
+   "auto": false,
+   "name": "N9",
+   "ring": true
+  },
+  "p8": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N10"
+  },
+  "p9": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N11"
+  },
+  "p38": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N12"
+  },
+  "p47": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N13"
+  },
+  "p58": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N14"
+  },
+  "p87": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N15"
+  }
+ },
+ "name": "Fighter",
+ "sym": true,
+ "symMap": {
+  "p2": "p6",
+  "p9": "p8",
+  "p53": "p52",
+  "p64": "p63"
+ },
+ "tails": {},
+ "lests": {},
+ "rest": {
+  "key": "apeuvmmnfhs8aib",
+  "n": 312,
+  "dx": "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",
+  "q": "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",
+  "it": 1300
+ },
+ "presets": {
+  "comp": [
+   {
+    "id": "c_jv2",
+    "name": "Jonc fibre de verre Ø2mm",
+    "vals": {
+     "forme": "rond",
+     "de": 2,
+     "di": 0,
+     "E": 40,
+     "sigR": 800,
+     "matId": "fv",
+     "mat": "Fibre de verre"
+    }
+   },
+   {
+    "id": "comp_umvbku3ov",
+    "name": "Jonc carbone Ø2mm",
+    "vals": {
+     "forme": "rond",
+     "de": 2,
+     "di": 0,
+     "E": 135,
+     "sigR": 1500,
+     "matId": "cp",
+     "mat": "Carbone pultrudé"
+    }
+   }
+  ],
+  "tissu": [
+   {
+    "id": "t_rpe",
+    "name": "Ripstop polyester 31 g",
+    "vals": {
+     "E1": 150,
+     "E2": 120,
+     "G": 6,
+     "nu": 0.2,
+     "gsm": 31,
+     "D": 0.02
+    }
+   }
+  ],
+  "calc": [
+   {
+    "id": "p_fin",
+    "name": "Précis",
+    "vals": {
+     "hk": 35,
+     "tol": 0.0002,
+     "maxIt": 400000,
+     "stages": 0,
+     "imperf": true
+    }
+   },
+   {
+    "id": "p_rap",
+    "name": "Estimation",
+    "vals": {
+     "hk": 15,
+     "tol": 0.005,
+     "maxIt": 60000,
+     "stages": 0,
+     "imperf": true
+    }
+   },
+   {
+    "id": "p_std",
+    "name": "Standard",
+    "vals": {
+     "hk": 15,
+     "tol": 0.00219,
+     "maxIt": 150000,
+     "stages": 0,
+     "imperf": true
+    }
+   }
+  ]
+ },
+ "calcMode": "vent",
+ "wind": {
+  "V": 4.861111111111111,
+  "probe": false
+ },
+ "fpos": {
+  "L": 10
+ },
+ "palette": [
+  "#ff0000",
+  "#ffea00"
+ ],
+ "disp": {
+  "d": {
+   "aim": true,
+   "cotes": true,
+   "q": "ombre",
+   "amp": 1,
+   "ghost": false,
+   "mesh": false,
+   "wr": true,
+   "other": "dim",
+   "ptsz": 0.5,
+   "grid": false,
+   "hideTub": false,
+   "hideBr": false,
+   "liveShade": false,
+   "hideCab": true,
+   "sky": true,
+   "rulers": false,
+   "skyMode": "pano"
+  },
+  "az": 1.5607963267948965,
+  "el": -1.73,
+  "pano": "prairie"
+ }
+}

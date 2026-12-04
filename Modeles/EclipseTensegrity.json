@@ -1,0 +1,3917 @@
+{
+ "v": 2,
+ "nid": 267,
+ "points": {
+  "p1": [
+   144.7681333333333,
+   259.7958,
+   500
+  ],
+  "p2": [
+   144.7681333333333,
+   109.7958,
+   350
+  ],
+  "p3": [
+   144.7681333333333,
+   -40.2042,
+   500
+  ],
+  "p4": [
+   144.7681333333333,
+   109.7958,
+   650
+  ],
+  "p7": [
+   144.76813333333317,
+   259.7958,
+   -500
+  ],
+  "p8": [
+   144.76813333333317,
+   109.7958,
+   -650
+  ],
+  "p9": [
+   144.76813333333317,
+   -40.2042,
+   -500
+  ],
+  "p10": [
+   144.76813333333317,
+   109.7958,
+   -350
+  ],
+  "p12": [
+   150.03479999999988,
+   109.7958,
+   -441.2074
+  ],
+  "p16": [
+   -144.76813333333317,
+   109.7958,
+   -650
+  ],
+  "p17": [
+   -144.76813333333317,
+   109.7958,
+   -350
+  ],
+  "p18": [
+   -144.7681333333333,
+   109.7958,
+   350
+  ],
+  "p19": [
+   -144.7681333333333,
+   109.7958,
+   650
+  ],
+  "p20": [
+   -150.03479999999988,
+   109.7958,
+   -441.2074
+  ],
+  "p22": [
+   -144.76813333333317,
+   259.7958,
+   -500
+  ],
+  "p23": [
+   -144.76813333333317,
+   -40.2042,
+   -500
+  ],
+  "p25": [
+   -144.7681333333333,
+   259.7958,
+   500
+  ],
+  "p26": [
+   -144.7681333333333,
+   -40.2042,
+   500
+  ],
+  "p27": [
+   820.4263,
+   -33.36,
+   99.99999999999996
+  ],
+  "p32": [
+   -820.4263,
+   -33.36,
+   99.99999999999996
+  ],
+  "p34": [
+   619.9874,
+   166.64,
+   99.99999999999996
+  ],
+  "p36": [
+   619.9874,
+   -233.36,
+   99.99999999999996
+  ],
+  "p37": [
+   419.9874,
+   -33.36,
+   99.99999999999996
+  ],
+  "p40": [
+   -619.9874,
+   166.64,
+   99.99999999999996
+  ],
+  "p41": [
+   -419.9874,
+   -33.36,
+   99.99999999999996
+  ],
+  "p42": [
+   -619.9874,
+   -233.36,
+   99.99999999999996
+  ],
+  "p45": [
+   0,
+   -600,
+   -0.4156528669891016
+  ],
+  "p47": [
+   0,
+   -1000,
+   -0.4156528669891016
+  ],
+  "p48": [
+   -190.10841735850624,
+   -800,
+   -70.67304448266255
+  ],
+  "p51": [
+   0,
+   1000,
+   -0.4156528669891016
+  ],
+  "p53": [
+   0,
+   600,
+   -0.4156528669891016
+  ],
+  "p54": [
+   -190.10841735850624,
+   800,
+   -70.67304448266255
+  ],
+  "p56": [
+   -150.03479999999993,
+   109.7958,
+   -98.11870000000002
+  ],
+  "p57": [
+   0,
+   -299.9963,
+   -6.67910117786972e-16
+  ],
+  "p59": [
+   150.03479999999993,
+   109.7958,
+   -98.11870000000002
+  ],
+  "p62": [
+   0,
+   422.7185,
+   -6.67910117786972e-16
+  ],
+  "p64": [
+   0,
+   -33.36,
+   100
+  ],
+  "p68": [
+   248.67019999999994,
+   -33.36,
+   99.99999999999997
+  ],
+  "p70": [
+   -248.67019999999994,
+   -33.36,
+   99.99999999999997
+  ],
+  "p72": [
+   -150.03479999999996,
+   109.7958,
+   215.97259999999997
+  ],
+  "p74": [
+   150.03479999999996,
+   109.7958,
+   215.97259999999997
+  ],
+  "p109": [
+   190.10841735850624,
+   -800,
+   -70.67304448266255
+  ],
+  "p111": [
+   190.10841735850624,
+   800,
+   -70.67304448266255
+  ]
+ },
+ "shapes": [
+  {
+   "id": "s14",
+   "kind": "tube",
+   "closed": false,
+   "plane": "cote",
+   "pts": [
+    "p16",
+    "p17",
+    "p72",
+    "p18",
+    "p19",
+    "p56",
+    "p20"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "de": 5,
+    "di": 3.5,
+    "E": 135,
+    "sigR": 1500,
+    "droit": true,
+    "sur": 5,
+    "matId": "cp",
+    "mat": "Carbone pultrudé",
+    "compId": "comp_umv3wxddw",
+    "poche": 30,
+    "appui": true,
+    "appuiSet": true
+   },
+   "name": "Tube 2",
+   "kinks": {
+    "p16": "geom",
+    "p17": "geom",
+    "p18": "geom",
+    "p19": "geom",
+    "p72": "geom",
+    "p56": "geom"
+   }
+  },
+  {
+   "id": "s21",
+   "kind": "sail",
+   "closed": true,
+   "plane": "cote",
+   "pts": [
+    "p22",
+    "p16",
+    "p23",
+    "p17"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      0,
+      0,
+      -82.84271247461902
+     ],
+     "c2": [
+      0,
+      82.842712474619,
+      0
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s87",
+      "mode": "glissant",
+      "manual": true
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      0,
+      -82.842712474619,
+      0
+     ],
+     "c2": [
+      0,
+      7.105427357601002e-15,
+      -82.84271247461902
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s87",
+      "mode": "glissant",
+      "manual": true
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      0,
+      -7.105427357601002e-15,
+      82.84271247461902
+     ],
+     "c2": [
+      0,
+      -82.842712474619,
+      0
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s87",
+      "mode": "glissant",
+      "manual": true
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      0,
+      82.842712474619,
+      0
+     ],
+     "c2": [
+      0,
+      0,
+      82.84271247461902
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s87",
+      "mode": "glissant",
+      "manual": true
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": 0,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "D": 0.02,
+    "couleur": "#ffffff"
+   },
+   "name": "Voile 3"
+  },
+  {
+   "id": "s24",
+   "kind": "sail",
+   "closed": true,
+   "plane": "cote",
+   "pts": [
+    "p25",
+    "p18",
+    "p26",
+    "p19"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      0,
+      0,
+      -82.84271247461902
+     ],
+     "c2": [
+      0,
+      82.842712474619,
+      0
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s95",
+      "mode": "glissant",
+      "manual": true
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      0,
+      -82.842712474619,
+      0
+     ],
+     "c2": [
+      0,
+      7.105427357601002e-15,
+      -82.84271247461902
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s95",
+      "mode": "glissant",
+      "manual": true
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      0,
+      -7.105427357601002e-15,
+      82.84271247461902
+     ],
+     "c2": [
+      0,
+      -82.842712474619,
+      0
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s95",
+      "mode": "glissant",
+      "manual": true
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      0,
+      82.842712474619,
+      0
+     ],
+     "c2": [
+      0,
+      0,
+      82.84271247461902
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s95",
+      "mode": "glissant",
+      "manual": true
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": 0,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "D": 0.02,
+    "couleur": "#ffffff"
+   },
+   "name": "Voile 4"
+  },
+  {
+   "id": "s43",
+   "kind": "sail",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p40",
+    "p41",
+    "p42",
+    "p32"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      118.35694996615871,
+      0,
+      0
+     ],
+     "c2": [
+      7.899999999999977,
+      110.45694996615867,
+      0
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s103",
+      "mode": "glissant",
+      "manual": true
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      7.900000000000034,
+      -110.45694996615869,
+      0
+     ],
+     "c2": [
+      118.35694996615871,
+      0,
+      0
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s103",
+      "mode": "colle",
+      "manual": true
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      -102.55694996615864,
+      0,
+      0
+     ],
+     "c2": [
+      7.899999999999977,
+      -110.45694996615869,
+      0
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s103",
+      "mode": "glissant",
+      "manual": true
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      7.899999999999977,
+      110.45694996615867,
+      0
+     ],
+     "c2": [
+      -102.55694996615864,
+      -2.842170943040401e-14,
+      0
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s103",
+      "mode": "colle",
+      "manual": true
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": 0,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "D": 0.02,
+    "couleur": "#8a4d8ff2"
+   },
+   "name": "Voile 6"
+  },
+  {
+   "id": "s44",
+   "kind": "tube",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p27",
+    "p37",
+    "p68",
+    "p64",
+    "p70",
+    "p41",
+    "p32"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "de": 6,
+    "di": 4,
+    "E": 135,
+    "sigR": 1500,
+    "droit": true,
+    "sur": 5,
+    "matId": "cp",
+    "mat": "Carbone pultrudé",
+    "compId": "c_tc64",
+    "poche": 30,
+    "appui": true,
+    "appuiSet": true
+   },
+   "name": "Tube 3",
+   "kinks": {
+    "p37": "geom",
+    "p41": "geom",
+    "p68": "geom",
+    "p70": "geom"
+   }
+  },
+  {
+   "id": "s49",
+   "kind": "sail",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p45",
+    "p47",
+    "p48"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      0,
+      0,
+      0
+     ],
+     "c2": [
+      0,
+      0,
+      0
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant",
+      "manual": true
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      -96.6649000620054,
+      0,
+      -35.69513177134356
+     ],
+     "c2": [
+      6.95203497418899,
+      -110.45694996615862,
+      2.5671552375628295
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s119",
+      "mode": "colle",
+      "manual": true
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      6.952034974188962,
+      110.45694996615862,
+      2.5671552375628153
+     ],
+     "c2": [
+      -96.6649000620054,
+      0,
+      -35.69513177134356
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s119",
+      "mode": "colle",
+      "manual": true
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": 0,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "D": 0.02,
+    "couleur": "#ffffffe6"
+   },
+   "name": "Voile 7"
+  },
+  {
+   "id": "s50",
+   "kind": "sail",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p51",
+    "p53",
+    "p54"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      0,
+      0,
+      0
+     ],
+     "c2": [
+      0,
+      0,
+      0
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant",
+      "manual": true
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      -96.6649000620054,
+      0,
+      -35.69513177134356
+     ],
+     "c2": [
+      6.95203497418899,
+      -110.45694996615862,
+      2.5671552375628295
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s115",
+      "mode": "colle",
+      "manual": true
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      6.952034974188962,
+      110.45694996615862,
+      2.5671552375628153
+     ],
+     "c2": [
+      -96.6649000620054,
+      0,
+      -35.69513177134356
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s115",
+      "mode": "colle",
+      "manual": true
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": 0,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "D": 0.02,
+    "couleur": "#000000"
+   },
+   "name": "Voile 8"
+  },
+  {
+   "id": "s55",
+   "kind": "tube",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p47",
+    "p45",
+    "p57",
+    "p62",
+    "p53",
+    "p51"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "de": 6,
+    "di": 4,
+    "E": 135,
+    "sigR": 1500,
+    "droit": true,
+    "sur": 5,
+    "matId": "cp",
+    "mat": "Carbone pultrudé",
+    "compId": "c_tc64",
+    "poche": 30,
+    "appui": true,
+    "appuiSet": true
+   },
+   "name": "Tube 4",
+   "ends": {},
+   "kinks": {
+    "p45": "geom",
+    "p57": "geom",
+    "p62": "geom",
+    "p53": "geom"
+   }
+  },
+  {
+   "id": "s58",
+   "kind": "cable",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p56",
+    "p57"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 2930,
+    "rac": 0,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 1"
+  },
+  {
+   "id": "s67",
+   "kind": "cable",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p56",
+    "p62"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 2930,
+    "rac": 10,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 6"
+  },
+  {
+   "id": "s71",
+   "kind": "cable",
+   "closed": false,
+   "plane": "dessus",
+   "pts": [
+    "p56",
+    "p70"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 2930,
+    "rac": 10,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 8"
+  },
+  {
+   "id": "s73",
+   "kind": "cable",
+   "closed": false,
+   "plane": "dessus",
+   "pts": [
+    "p70",
+    "p72"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 2930,
+    "rac": 10,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 9"
+  },
+  {
+   "id": "s77",
+   "kind": "cable",
+   "closed": false,
+   "plane": "cote",
+   "pts": [
+    "p72",
+    "p62"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 2930,
+    "rac": 0,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 12"
+  },
+  {
+   "id": "s80",
+   "kind": "cable",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p57",
+    "p70"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 2930,
+    "rac": 0,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 15"
+  },
+  {
+   "id": "s83",
+   "kind": "cable",
+   "closed": false,
+   "plane": "cote",
+   "pts": [
+    "p72",
+    "p57"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 2930,
+    "rac": 60.9,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 5"
+  },
+  {
+   "id": "s87",
+   "kind": "tube",
+   "closed": true,
+   "plane": "cote",
+   "pts": [
+    "p22",
+    "p16",
+    "p23",
+    "p17"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      7.90000000000001,
+      0,
+      -82.842712474619
+     ],
+     "c2": [
+      7.9,
+      82.842712474619,
+      5.072653133236334e-15
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      7.9,
+      -82.842712474619,
+      -5.072653133236334e-15
+     ],
+     "c2": [
+      7.90000000000001,
+      1.0145306266472667e-14,
+      -82.842712474619
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      7.899999999999991,
+      -1.0145306266472667e-14,
+      82.842712474619
+     ],
+     "c2": [
+      7.9,
+      -82.842712474619,
+      -1.5217959399709e-14
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      7.9,
+      82.842712474619,
+      1.5217959399709e-14
+     ],
+     "c2": [
+      7.899999999999991,
+      -2.0290612532945335e-14,
+      82.842712474619
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "de": 2.1,
+    "di": 0,
+    "E": 40,
+    "sigR": 800,
+    "droit": true,
+    "sur": 5,
+    "matId": "fv",
+    "mat": "Fibre de verre",
+    "compId": "comp_umvilndlp",
+    "poche": 30,
+    "appui": true,
+    "appuiSet": true
+   },
+   "name": "Tube 5",
+   "kinks": {
+    "p16": "geom",
+    "p23": "geom"
+   }
+  },
+  {
+   "id": "s95",
+   "kind": "tube",
+   "closed": true,
+   "plane": "cote",
+   "pts": [
+    "p25",
+    "p18",
+    "p26",
+    "p19"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      7.90000000000001,
+      0,
+      -82.842712474619
+     ],
+     "c2": [
+      7.9,
+      82.842712474619,
+      5.072653133236334e-15
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      7.9,
+      -82.842712474619,
+      -5.072653133236334e-15
+     ],
+     "c2": [
+      7.90000000000001,
+      1.0145306266472667e-14,
+      -82.842712474619
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      7.899999999999991,
+      -1.0145306266472667e-14,
+      82.842712474619
+     ],
+     "c2": [
+      7.9,
+      -82.842712474619,
+      -1.5217959399709e-14
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      7.9,
+      82.842712474619,
+      1.5217959399709e-14
+     ],
+     "c2": [
+      7.899999999999991,
+      -2.0290612532945335e-14,
+      82.842712474619
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "de": 2.1,
+    "di": 0,
+    "E": 40,
+    "sigR": 800,
+    "droit": true,
+    "sur": 5,
+    "matId": "fv",
+    "mat": "Fibre de verre",
+    "compId": "comp_umvilndlp",
+    "poche": 30,
+    "appui": true,
+    "appuiSet": true
+   },
+   "name": "Tube 7",
+   "kinks": {
+    "p18": "geom",
+    "p26": "geom"
+   }
+  },
+  {
+   "id": "s103",
+   "kind": "tube",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p40",
+    "p41",
+    "p42",
+    "p32"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      118.35694996615868,
+      0,
+      1.3527075021963557e-14
+     ],
+     "c2": [
+      7.899999999999993,
+      110.45694996615867,
+      -8.282944563736892e-31
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      7.9000000000000075,
+      -110.45694996615867,
+      8.282944563736892e-31
+     ],
+     "c2": [
+      118.35694996615868,
+      1.3527075021963557e-14,
+      1.3527075021963557e-14
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      -102.55694996615867,
+      -1.3527075021963557e-14,
+      -1.3527075021963557e-14
+     ],
+     "c2": [
+      7.900000000000021,
+      -110.45694996615867,
+      2.4848833691210674e-30
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      7.89999999999998,
+      110.45694996615867,
+      -2.4848833691210674e-30
+     ],
+     "c2": [
+      -102.55694996615867,
+      -2.7054150043927113e-14,
+      -1.3527075021963557e-14
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "de": 3.1,
+    "di": 0,
+    "E": 40,
+    "sigR": 800,
+    "droit": true,
+    "sur": 2,
+    "matId": "fv",
+    "mat": "Fibre de verre",
+    "compId": "comp_umvilofn5",
+    "poche": 30,
+    "appui": true,
+    "appuiSet": true
+   },
+   "name": "Tube 9",
+   "kinks": {
+    "p41": "geom",
+    "p42": "geom"
+   }
+  },
+  {
+   "id": "s115",
+   "kind": "tube",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p53",
+    "p54",
+    "p51"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      -95.8955807977176,
+      -1.3527075021963557e-14,
+      -37.77850185874182
+     ],
+     "c2": [
+      7.900000000000019,
+      -110.45694996615867,
+      6.939798206683576e-15
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      7.899999999999982,
+      110.45694996615867,
+      -6.939798206683576e-15
+     ],
+     "c2": [
+      -95.8955807977176,
+      -2.7054150043927113e-14,
+      -37.77850185874182
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "de": 2.1,
+    "di": 0,
+    "E": 40,
+    "sigR": 800,
+    "droit": true,
+    "sur": 0,
+    "matId": "fv",
+    "mat": "Fibre de verre",
+    "compId": "comp_umvilndlp",
+    "poche": 30,
+    "appui": true,
+    "appuiSet": true
+   },
+   "name": "Tube 12",
+   "kinks": {
+    "p54": "geom"
+   }
+  },
+  {
+   "id": "s119",
+   "kind": "tube",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p47",
+    "p48",
+    "p45"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      -95.8955807977176,
+      -1.3527075021963557e-14,
+      -37.77850185874182
+     ],
+     "c2": [
+      7.900000000000019,
+      -110.45694996615867,
+      6.939798206683576e-15
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      7.899999999999982,
+      110.45694996615867,
+      -6.939798206683576e-15
+     ],
+     "c2": [
+      -95.8955807977176,
+      -2.7054150043927113e-14,
+      -37.77850185874182
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "de": 2.1,
+    "di": 0,
+    "E": 40,
+    "sigR": 800,
+    "droit": true,
+    "sur": 0,
+    "matId": "fv",
+    "mat": "Fibre de verre",
+    "compId": "comp_umvilndlp",
+    "poche": 30,
+    "appui": true,
+    "appuiSet": true
+   },
+   "name": "Tube 14",
+   "kinks": {
+    "p48": "geom"
+   }
+  },
+  {
+   "id": "s120",
+   "kind": "cable",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p72",
+    "p74"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 2930,
+    "rac": 40.2,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 13"
+  },
+  {
+   "id": "s121",
+   "kind": "cable",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p56",
+    "p59"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 2930,
+    "rac": 100,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 14"
+  },
+  {
+   "id": "s130",
+   "kind": "cable",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p47",
+    "p48",
+    "p42",
+    "p32"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 4000,
+    "rac": 12,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm",
+    "coul": true
+   },
+   "name": "Câble 18"
+  },
+  {
+   "id": "s136",
+   "kind": "cable",
+   "closed": false,
+   "plane": "dessus",
+   "pts": [
+    "p16",
+    "p32"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 4000,
+    "rac": 120.3,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 21"
+  },
+  {
+   "id": "s137",
+   "kind": "cable",
+   "closed": false,
+   "plane": "dessus",
+   "pts": [
+    "p32",
+    "p19"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 4000,
+    "rac": -58.8,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 22"
+  },
+  {
+   "id": "s150",
+   "kind": "cable",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p32",
+    "p40",
+    "p54",
+    "p51"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 4000,
+    "rac": 62.4,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm",
+    "coul": true
+   },
+   "name": "Câble 20"
+  },
+  {
+   "id": "s153",
+   "kind": "cable",
+   "closed": false,
+   "plane": "cote",
+   "pts": [
+    "p47",
+    "p23",
+    "p16"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 4000,
+    "rac": 30,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 29"
+  },
+  {
+   "id": "s154",
+   "kind": "cable",
+   "closed": false,
+   "plane": "cote",
+   "pts": [
+    "p16",
+    "p22",
+    "p51"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 4000,
+    "rac": 20,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 30"
+  },
+  {
+   "id": "s155",
+   "kind": "cable",
+   "closed": false,
+   "plane": "cote",
+   "pts": [
+    "p51",
+    "p25",
+    "p19"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 4000,
+    "rac": 0,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 31"
+  },
+  {
+   "id": "s156",
+   "kind": "cable",
+   "closed": false,
+   "plane": "cote",
+   "pts": [
+    "p19",
+    "p26",
+    "p47"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 4000,
+    "rac": 0,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 32"
+  },
+  {
+   "id": "s241",
+   "kind": "tube",
+   "closed": false,
+   "plane": "cote",
+   "pts": [
+    "p8",
+    "p10",
+    "p74",
+    "p2",
+    "p4",
+    "p59",
+    "p12"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "de": 5,
+    "di": 3.5,
+    "E": 135,
+    "sigR": 1500,
+    "droit": true,
+    "sur": 5,
+    "matId": "cp",
+    "mat": "Carbone pultrudé",
+    "compId": "comp_umv3wxddw",
+    "poche": 30,
+    "appui": true,
+    "appuiSet": true
+   },
+   "name": "Tube 2 ′",
+   "kinks": {
+    "p8": "geom",
+    "p10": "geom",
+    "p2": "geom",
+    "p4": "geom",
+    "p74": "geom",
+    "p59": "geom"
+   }
+  },
+  {
+   "id": "s242",
+   "kind": "sail",
+   "closed": true,
+   "plane": "cote",
+   "pts": [
+    "p7",
+    "p8",
+    "p9",
+    "p10"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      0,
+      0,
+      -82.84271247461902
+     ],
+     "c2": [
+      0,
+      82.842712474619,
+      0
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s254",
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      0,
+      -82.842712474619,
+      0
+     ],
+     "c2": [
+      0,
+      7.105427357601002e-15,
+      -82.84271247461902
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s254",
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      0,
+      -7.105427357601002e-15,
+      82.84271247461902
+     ],
+     "c2": [
+      0,
+      -82.842712474619,
+      0
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s254",
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      0,
+      82.842712474619,
+      0
+     ],
+     "c2": [
+      0,
+      0,
+      82.84271247461902
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s254",
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": 0,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "D": 0.02,
+    "couleur": "#ffffff"
+   },
+   "name": "Voile 3 ′"
+  },
+  {
+   "id": "s243",
+   "kind": "sail",
+   "closed": true,
+   "plane": "cote",
+   "pts": [
+    "p1",
+    "p2",
+    "p3",
+    "p4"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      0,
+      0,
+      -82.84271247461902
+     ],
+     "c2": [
+      0,
+      82.842712474619,
+      0
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s255",
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      0,
+      -82.842712474619,
+      0
+     ],
+     "c2": [
+      0,
+      7.105427357601002e-15,
+      -82.84271247461902
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s255",
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      0,
+      -7.105427357601002e-15,
+      82.84271247461902
+     ],
+     "c2": [
+      0,
+      -82.842712474619,
+      0
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s255",
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      0,
+      82.842712474619,
+      0
+     ],
+     "c2": [
+      0,
+      0,
+      82.84271247461902
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s255",
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": 0,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "D": 0.02,
+    "couleur": "#ffffff"
+   },
+   "name": "Voile 4 ′"
+  },
+  {
+   "id": "s244",
+   "kind": "sail",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p34",
+    "p37",
+    "p36",
+    "p27"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      -118.35694996615871,
+      0,
+      0
+     ],
+     "c2": [
+      -7.899999999999977,
+      110.45694996615867,
+      0
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s256",
+      "mode": "glissant",
+      "manual": true
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      -7.900000000000034,
+      -110.45694996615869,
+      0
+     ],
+     "c2": [
+      -118.35694996615871,
+      0,
+      0
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s256",
+      "mode": "colle",
+      "manual": true
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      102.55694996615864,
+      0,
+      0
+     ],
+     "c2": [
+      -7.899999999999977,
+      -110.45694996615869,
+      0
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s256",
+      "mode": "glissant",
+      "manual": true
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      -7.899999999999977,
+      110.45694996615867,
+      0
+     ],
+     "c2": [
+      102.55694996615864,
+      -2.842170943040401e-14,
+      0
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s256",
+      "mode": "colle",
+      "manual": true
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": 0,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "D": 0.02,
+    "couleur": "#8a4d8ff2"
+   },
+   "name": "Voile 6 ′"
+  },
+  {
+   "id": "s245",
+   "kind": "sail",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p45",
+    "p47",
+    "p109"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      -0.3069735519055145,
+      0,
+      0
+     ],
+     "c2": [
+      -0.3069735519055145,
+      0,
+      0
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      96.6649000620054,
+      0,
+      -35.69513177134356
+     ],
+     "c2": [
+      -6.95203497418899,
+      -110.45694996615862,
+      2.5671552375628295
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s258",
+      "mode": "colle"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      -6.952034974188962,
+      110.45694996615862,
+      2.5671552375628153
+     ],
+     "c2": [
+      96.6649000620054,
+      0,
+      -35.69513177134356
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s258",
+      "mode": "colle"
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": 0,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "D": 0.02,
+    "couleur": "#ffffffe6"
+   },
+   "name": "Voile 7 ′"
+  },
+  {
+   "id": "s246",
+   "kind": "sail",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p51",
+    "p53",
+    "p111"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      -0.3069735519055145,
+      0,
+      0
+     ],
+     "c2": [
+      -0.3069735519055145,
+      0,
+      0
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      96.6649000620054,
+      0,
+      -35.69513177134356
+     ],
+     "c2": [
+      -6.95203497418899,
+      -110.45694996615862,
+      2.5671552375628295
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s257",
+      "mode": "colle"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      -6.952034974188962,
+      110.45694996615862,
+      2.5671552375628153
+     ],
+     "c2": [
+      96.6649000620054,
+      0,
+      -35.69513177134356
+     ],
+     "edge": {
+      "type": "fourreau",
+      "host": "s257",
+      "mode": "colle"
+     }
+    }
+   ],
+   "props": {
+    "E1": 150,
+    "E2": 120,
+    "G": 6,
+    "nu": 0.2,
+    "ang": 0,
+    "ret": 0,
+    "hemEA": 3000,
+    "gsm": 31,
+    "fabId": "t_rpe",
+    "fab": "Ripstop polyester 31 g",
+    "D": 0.02,
+    "couleur": "#000000"
+   },
+   "name": "Voile 8 ′"
+  },
+  {
+   "id": "s247",
+   "kind": "cable",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p59",
+    "p57"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 2930,
+    "rac": 0,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 1 ′"
+  },
+  {
+   "id": "s248",
+   "kind": "cable",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p59",
+    "p62"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 2930,
+    "rac": 10,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 6 ′"
+  },
+  {
+   "id": "s249",
+   "kind": "cable",
+   "closed": false,
+   "plane": "dessus",
+   "pts": [
+    "p59",
+    "p68"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 2930,
+    "rac": 10,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 8 ′"
+  },
+  {
+   "id": "s250",
+   "kind": "cable",
+   "closed": false,
+   "plane": "dessus",
+   "pts": [
+    "p68",
+    "p74"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 2930,
+    "rac": 10,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 9 ′"
+  },
+  {
+   "id": "s251",
+   "kind": "cable",
+   "closed": false,
+   "plane": "cote",
+   "pts": [
+    "p74",
+    "p62"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 2930,
+    "rac": 0,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 12 ′"
+  },
+  {
+   "id": "s252",
+   "kind": "cable",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p57",
+    "p68"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 2930,
+    "rac": 0,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 15 ′"
+  },
+  {
+   "id": "s253",
+   "kind": "cable",
+   "closed": false,
+   "plane": "cote",
+   "pts": [
+    "p74",
+    "p57"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 2930,
+    "rac": 60.9,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 5 ′"
+  },
+  {
+   "id": "s254",
+   "kind": "tube",
+   "closed": true,
+   "plane": "cote",
+   "pts": [
+    "p7",
+    "p8",
+    "p9",
+    "p10"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      -7.90000000000001,
+      0,
+      -82.842712474619
+     ],
+     "c2": [
+      -7.9,
+      82.842712474619,
+      5.072653133236334e-15
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      -7.9,
+      -82.842712474619,
+      -5.072653133236334e-15
+     ],
+     "c2": [
+      -7.90000000000001,
+      1.0145306266472667e-14,
+      -82.842712474619
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      -7.899999999999991,
+      -1.0145306266472667e-14,
+      82.842712474619
+     ],
+     "c2": [
+      -7.9,
+      -82.842712474619,
+      -1.5217959399709e-14
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      -7.9,
+      82.842712474619,
+      1.5217959399709e-14
+     ],
+     "c2": [
+      -7.899999999999991,
+      -2.0290612532945335e-14,
+      82.842712474619
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "de": 2.1,
+    "di": 0,
+    "E": 40,
+    "sigR": 800,
+    "droit": true,
+    "sur": 5,
+    "matId": "fv",
+    "mat": "Fibre de verre",
+    "compId": "comp_umvilndlp",
+    "poche": 30,
+    "appui": true,
+    "appuiSet": true
+   },
+   "name": "Tube 5 ′",
+   "kinks": {
+    "p8": "geom",
+    "p9": "geom"
+   }
+  },
+  {
+   "id": "s255",
+   "kind": "tube",
+   "closed": true,
+   "plane": "cote",
+   "pts": [
+    "p1",
+    "p2",
+    "p3",
+    "p4"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      -7.90000000000001,
+      0,
+      -82.842712474619
+     ],
+     "c2": [
+      -7.9,
+      82.842712474619,
+      5.072653133236334e-15
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      -7.9,
+      -82.842712474619,
+      -5.072653133236334e-15
+     ],
+     "c2": [
+      -7.90000000000001,
+      1.0145306266472667e-14,
+      -82.842712474619
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      -7.899999999999991,
+      -1.0145306266472667e-14,
+      82.842712474619
+     ],
+     "c2": [
+      -7.9,
+      -82.842712474619,
+      -1.5217959399709e-14
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      -7.9,
+      82.842712474619,
+      1.5217959399709e-14
+     ],
+     "c2": [
+      -7.899999999999991,
+      -2.0290612532945335e-14,
+      82.842712474619
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "de": 2.1,
+    "di": 0,
+    "E": 40,
+    "sigR": 800,
+    "droit": true,
+    "sur": 5,
+    "matId": "fv",
+    "mat": "Fibre de verre",
+    "compId": "comp_umvilndlp",
+    "poche": 30,
+    "appui": true,
+    "appuiSet": true
+   },
+   "name": "Tube 7 ′",
+   "kinks": {
+    "p2": "geom",
+    "p3": "geom"
+   }
+  },
+  {
+   "id": "s256",
+   "kind": "tube",
+   "closed": true,
+   "plane": "face",
+   "pts": [
+    "p34",
+    "p37",
+    "p36",
+    "p27"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      -118.35694996615868,
+      0,
+      1.3527075021963557e-14
+     ],
+     "c2": [
+      -7.899999999999993,
+      110.45694996615867,
+      -8.282944563736892e-31
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      -7.9000000000000075,
+      -110.45694996615867,
+      8.282944563736892e-31
+     ],
+     "c2": [
+      -118.35694996615868,
+      1.3527075021963557e-14,
+      1.3527075021963557e-14
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      102.55694996615867,
+      -1.3527075021963557e-14,
+      -1.3527075021963557e-14
+     ],
+     "c2": [
+      -7.900000000000021,
+      -110.45694996615867,
+      2.4848833691210674e-30
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      -7.89999999999998,
+      110.45694996615867,
+      -2.4848833691210674e-30
+     ],
+     "c2": [
+      102.55694996615867,
+      -2.7054150043927113e-14,
+      -1.3527075021963557e-14
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "de": 3.1,
+    "di": 0,
+    "E": 40,
+    "sigR": 800,
+    "droit": true,
+    "sur": 2,
+    "matId": "fv",
+    "mat": "Fibre de verre",
+    "compId": "comp_umvilofn5",
+    "poche": 30,
+    "appui": true,
+    "appuiSet": true
+   },
+   "name": "Tube 9 ′",
+   "kinks": {
+    "p37": "geom",
+    "p36": "geom"
+   }
+  },
+  {
+   "id": "s257",
+   "kind": "tube",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p53",
+    "p111",
+    "p51"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      95.8955807977176,
+      -1.3527075021963557e-14,
+      -37.77850185874182
+     ],
+     "c2": [
+      -7.900000000000019,
+      -110.45694996615867,
+      6.939798206683576e-15
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      -7.899999999999982,
+      110.45694996615867,
+      -6.939798206683576e-15
+     ],
+     "c2": [
+      95.8955807977176,
+      -2.7054150043927113e-14,
+      -37.77850185874182
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "de": 2.1,
+    "di": 0,
+    "E": 40,
+    "sigR": 800,
+    "droit": true,
+    "sur": 0,
+    "matId": "fv",
+    "mat": "Fibre de verre",
+    "compId": "comp_umvilndlp",
+    "poche": 30,
+    "appui": true,
+    "appuiSet": true
+   },
+   "name": "Tube 12 ′",
+   "kinks": {
+    "p111": "geom"
+   }
+  },
+  {
+   "id": "s258",
+   "kind": "tube",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p47",
+    "p109",
+    "p45"
+   ],
+   "segs": [
+    {
+     "straight": false,
+     "c1": [
+      95.8955807977176,
+      -1.3527075021963557e-14,
+      -37.77850185874182
+     ],
+     "c2": [
+      -7.900000000000019,
+      -110.45694996615867,
+      6.939798206683576e-15
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": false,
+     "c1": [
+      -7.899999999999982,
+      110.45694996615867,
+      -6.939798206683576e-15
+     ],
+     "c2": [
+      95.8955807977176,
+      -2.7054150043927113e-14,
+      -37.77850185874182
+     ],
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "de": 2.1,
+    "di": 0,
+    "E": 40,
+    "sigR": 800,
+    "droit": true,
+    "sur": 0,
+    "matId": "fv",
+    "mat": "Fibre de verre",
+    "compId": "comp_umvilndlp",
+    "poche": 30,
+    "appui": true,
+    "appuiSet": true
+   },
+   "name": "Tube 14 ′",
+   "kinks": {
+    "p109": "geom"
+   }
+  },
+  {
+   "id": "s259",
+   "kind": "cable",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p47",
+    "p109",
+    "p36",
+    "p27"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 4000,
+    "rac": 12,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm",
+    "coul": true
+   },
+   "name": "Câble 18 ′"
+  },
+  {
+   "id": "s260",
+   "kind": "cable",
+   "closed": false,
+   "plane": "dessus",
+   "pts": [
+    "p8",
+    "p27"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 4000,
+    "rac": 120.3,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 21 ′"
+  },
+  {
+   "id": "s261",
+   "kind": "cable",
+   "closed": false,
+   "plane": "dessus",
+   "pts": [
+    "p27",
+    "p4"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 4000,
+    "rac": -58.8,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 22 ′"
+  },
+  {
+   "id": "s262",
+   "kind": "cable",
+   "closed": false,
+   "plane": "face",
+   "pts": [
+    "p27",
+    "p34",
+    "p111",
+    "p51"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 4000,
+    "rac": 62.4,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm",
+    "coul": true
+   },
+   "name": "Câble 20 ′"
+  },
+  {
+   "id": "s263",
+   "kind": "cable",
+   "closed": false,
+   "plane": "cote",
+   "pts": [
+    "p47",
+    "p9",
+    "p8"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 4000,
+    "rac": 30,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 29 ′"
+  },
+  {
+   "id": "s264",
+   "kind": "cable",
+   "closed": false,
+   "plane": "cote",
+   "pts": [
+    "p8",
+    "p7",
+    "p51"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 4000,
+    "rac": 20,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 30 ′"
+  },
+  {
+   "id": "s265",
+   "kind": "cable",
+   "closed": false,
+   "plane": "cote",
+   "pts": [
+    "p51",
+    "p1",
+    "p4"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 4000,
+    "rac": 0,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 31 ′"
+  },
+  {
+   "id": "s266",
+   "kind": "cable",
+   "closed": false,
+   "plane": "cote",
+   "pts": [
+    "p4",
+    "p3",
+    "p47"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    },
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 4000,
+    "rac": 0,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Câble 32 ′"
+  }
+ ],
+ "offset": {
+  "base": "face",
+  "d": 150,
+  "tilt": 0,
+  "rot": 0
+ },
+ "h": 83,
+ "hk": 15,
+ "hMode": "rel",
+ "nodes": {
+  "p2": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N1"
+  },
+  "p4": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N2"
+  },
+  "p8": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N3"
+  },
+  "p10": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N4"
+  },
+  "p16": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N5"
+  },
+  "p17": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N6"
+  },
+  "p18": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N7"
+  },
+  "p19": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N8"
+  },
+  "p27": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N9"
+  },
+  "p37": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N10"
+  },
+  "p41": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N11"
+  },
+  "p32": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N12"
+  },
+  "p45": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N13"
+  },
+  "p47": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N14"
+  },
+  "p51": {
+   "type": "rigide",
+   "auto": false,
+   "name": "N15",
+   "ring": true
+  },
+  "p53": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N16"
+  },
+  "p56": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N17"
+  },
+  "p57": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N18"
+  },
+  "p59": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N19"
+  },
+  "p62": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N20"
+  },
+  "p68": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N22"
+  },
+  "p70": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N23"
+  },
+  "p72": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N24"
+  },
+  "p74": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N25"
+  },
+  "p23": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N26"
+  },
+  "p22": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N27"
+  },
+  "p7": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N28"
+  },
+  "p9": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N29"
+  },
+  "p26": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N30"
+  },
+  "p25": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N31"
+  },
+  "p1": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N32"
+  },
+  "p3": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N33"
+  },
+  "p42": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N34"
+  },
+  "p40": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N35"
+  },
+  "p36": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N36"
+  },
+  "p34": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N37"
+  },
+  "p111": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N38"
+  },
+  "p54": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N39"
+  },
+  "p109": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N40"
+  },
+  "p48": {
+   "type": "rigide",
+   "auto": true,
+   "name": "N41"
+  }
+ },
+ "presets": {
+  "comp": [
+   {
+    "id": "comp_umv3wxddw",
+    "name": "Tube carbone 5/3",
+    "vals": {
+     "de": 5,
+     "di": 3.5,
+     "E": 135,
+     "sigR": 1500,
+     "matId": "cp",
+     "mat": "Carbone pultrudé",
+     "forme": "rond"
+    }
+   },
+   {
+    "id": "comp_umvilofn5",
+    "name": "Jonc Fibre tressée (JTech) 3.1mm",
+    "vals": {
+     "de": 3.1,
+     "di": 0,
+     "E": 40,
+     "sigR": 800,
+     "matId": "fv",
+     "mat": "Fibre de verre",
+     "forme": "rond"
+    }
+   },
+   {
+    "id": "comp_umvilndlp",
+    "name": "Jonc Fibre tressée (JTech) 2.1mm",
+    "vals": {
+     "de": 2.1,
+     "di": 0,
+     "E": 40,
+     "sigR": 800,
+     "matId": "fv",
+     "mat": "Fibre de verre",
+     "forme": "rond"
+    }
+   }
+  ],
+  "calc": [
+   {
+    "id": "p_std",
+    "name": "Standard",
+    "vals": {
+     "hk": 15,
+     "tol": 0.00166,
+     "maxIt": 303000,
+     "stages": 0,
+     "imperf": true
+    }
+   },
+   {
+    "id": "p_rap",
+    "name": "Estimation",
+    "vals": {
+     "hk": 15,
+     "tol": 0.0049,
+     "maxIt": 60000,
+     "stages": 0,
+     "imperf": true
+    }
+   }
+  ],
+  "tissu": [
+   {
+    "id": "t_rpe",
+    "name": "Ripstop polyester 31 g",
+    "vals": {
+     "E1": 150,
+     "E2": 120,
+     "G": 6,
+     "nu": 0.2,
+     "gsm": 31,
+     "D": 0.02
+    }
+   }
+  ]
+ },
+ "vol": {
+  "F": 20,
+  "on": true
+ },
+ "wind": {
+  "V": 6,
+  "bdrag": false
+ },
+ "calcMode": "vent",
+ "name": "EclipseTensegrity",
+ "fpos": {
+  "L": 5.5,
+  "beta": 64
+ },
+ "deduce": 1,
+ "sym": true,
+ "symMap": {
+  "p8": "p16",
+  "p10": "p17",
+  "p74": "p72",
+  "p2": "p18",
+  "p4": "p19",
+  "p59": "p56",
+  "p12": "p20",
+  "p7": "p22",
+  "p9": "p23",
+  "p1": "p25",
+  "p3": "p26",
+  "p34": "p40",
+  "p37": "p41",
+  "p36": "p42",
+  "p27": "p32",
+  "p109": "p48",
+  "p111": "p54",
+  "p68": "p70"
+ },
+ "cabT": 10,
+ "rest": {
+  "key": "e6n1sf1dtwmt7pz5",
+  "n": 1360,
+  "dx": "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",
+  "q": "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",
+  "it": 21000
+ },
+ "tails": {},
+ "palette": [
+  "#000000",
+  "#ffffff",
+  "#8a4d8f",
+  "#8a4d8fd9",
+  "#ffffffe6",
+  "#8a4d8ff2"
+ ]
+}

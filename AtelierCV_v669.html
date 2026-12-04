@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="google" content="notranslate">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>AtelierCV v668</title>
+  <title>AtelierCV v669</title>
   <style>
     :root {
       --bg: #f4f3ef;
@@ -1242,7 +1242,7 @@
   <script id="engine">
     'use strict';
     /* ================= MOTEUR (sans DOM) ================= */
-    const VERSION = 'v668';
+    const VERSION = 'v669';
     const V = {
       add: (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]],
       sub: (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]],
@@ -1814,7 +1814,10 @@
       }
       /* latte : légère cambrure initiale (0,5 % de la longueur) dans le sens du creux choisi, pour amorcer le flambement */
       for (const sh of doc.shapes) {
-        if (!isSheath(sh) || sh.closed) continue; const N = lines[sh.id].nodes; if (N.length < 3) continue; const Fp = frameOf(doc, sh.plane);
+        if (!isSheath(sh) || sh.closed) continue; const N = lines[sh.id].nodes; if (N.length < 3) continue; let Fp = frameOf(doc, sh.plane);
+        /* v669 : latte dessinée dans un autre plan que sa voile (Zozio : latte centrale dessinée en vue Côté, voile en vue Dessus) — cambrée hors de la voile (normale de la voile qui la porte),
+           pas de côté (normale de son plan de dessin : X, la latte quittait l'axe de 6,7 mm, plus de maillage miroir, flambement de côté, queue qui rebique) */
+        {const hs = doc.shapes.find(o => o.kind === 'sail' && !o.hole && !o.reinf && o.pts.some(q => sh.pts.includes(q))); if (hs) {const ns = frameOf(doc, hs.plane).n; if (Math.abs(V.dot(ns, Fp.n)) < 0.9) Fp = {n: ns};} }
         let Lt = 0; const cum = [0]; for (let k = 1; k < N.length; k++) {Lt += V.len(V.sub(X[N[k]], X[N[k - 1]])); cum.push(Lt);} const amp = 0.005 * Lt * (sh.props.creux || 1);
         const fixed = new Set(sh.pts.map(q => pidNode[q])); for (let k = 1; k < N.length - 1; k++) {if (fixed.has(N[k]) && doc.shapes.some(o => o !== sh && o.pts.some(q => pidNode[q] === N[k]))) continue; X[N[k]] = V.add(X[N[k]], V.mul(Fp.n, amp * Math.sin(Math.PI * cum[k] / Lt)));}
       }
