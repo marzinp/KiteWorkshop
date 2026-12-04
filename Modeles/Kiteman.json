@@ -979,9 +979,10 @@
      "c1": null,
      "c2": null,
      "edge": {
-      "type": "ourlet",
-      "host": null,
-      "mode": "glissant"
+      "type": "fourreau",
+      "host": "s147",
+      "mode": "glissant",
+      "auto": true
      }
     },
     {
@@ -1042,7 +1043,6 @@
    "pts": [
     "p17",
     "p138",
-    "p23",
     "p363"
    ],
    "segs": [
@@ -1065,7 +1065,7 @@
       0
      ],
      "c2": [
-      31.066231992749408,
+      -66.35863103419577,
       0,
       0
      ],
@@ -1074,16 +1074,6 @@
       "host": "s147",
       "mode": "glissant",
       "auto": true
-     }
-    },
-    {
-     "straight": true,
-     "c1": null,
-     "c2": null,
-     "edge": {
-      "type": "ourlet",
-      "host": null,
-      "mode": "glissant"
      }
     },
     {
@@ -2958,9 +2948,10 @@
      "c1": null,
      "c2": null,
      "edge": {
-      "type": "ourlet",
-      "host": null,
-      "mode": "glissant"
+      "type": "fourreau",
+      "host": "s147",
+      "mode": "glissant",
+      "auto": true
      }
     },
     {
@@ -3020,7 +3011,6 @@
    "pts": [
     "p17",
     "p139",
-    "p24",
     "p363"
    ],
    "segs": [
@@ -3042,23 +3032,13 @@
       0
      ],
      "c2": [
-      -31.066231992749408,
+      66.35863103419577,
       0,
       0
      ],
      "edge": {
       "type": "fourreau",
       "host": "s147",
-      "mode": "glissant"
-     }
-    },
-    {
-     "straight": true,
-     "c1": null,
-     "c2": null,
-     "edge": {
-      "type": "ourlet",
-      "host": null,
       "mode": "glissant"
      }
     },
@@ -6594,8 +6574,8 @@
    "skyMode": "pano",
    "assyOpen": false
   },
-  "az": 1.5708131194387396,
-  "el": -0.8230884725332578,
+  "az": 1.570796326183114,
+  "el": -0.8192392019433078,
   "pano": "prairie"
  }
 }
