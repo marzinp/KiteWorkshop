@@ -1,6 +1,6 @@
 {
  "v": 3,
- "nid": 195,
+ "nid": 197,
  "points": {
   "p1": [
    0,
@@ -246,9 +246,13 @@
     }
    ],
    "props": {
-    "EA": 8000,
+    "EA": 4000,
     "rac": 0,
-    "bride": true
+    "bride": true,
+    "d": 1,
+    "ml": 0.8,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
    },
    "name": "Bridle 1"
   },
@@ -928,19 +932,54 @@
     }
    ],
    "props": {
-    "EA": 8000,
+    "EA": 4000,
     "rac": 0,
-    "bride": true
+    "bride": true,
+    "d": 1,
+    "ml": 0.8,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
    },
    "name": "Bride 1"
   },
   {
-   "id": "s155",
+   "id": "s195",
    "kind": "cable",
    "closed": false,
    "plane": "cote",
    "pts": [
     "p151",
+    "p150"
+   ],
+   "segs": [
+    {
+     "straight": true,
+     "c1": null,
+     "c2": null,
+     "edge": {
+      "type": "ourlet",
+      "host": null,
+      "mode": "glissant"
+     }
+    }
+   ],
+   "props": {
+    "EA": 4000,
+    "rac": 0,
+    "bride": true,
+    "d": 1,
+    "ml": 0.8,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
+   },
+   "name": "Bride 3"
+  },
+  {
+   "id": "s196",
+   "kind": "cable",
+   "closed": false,
+   "plane": "cote",
+   "pts": [
     "p150",
     "p24"
    ],
@@ -954,25 +993,18 @@
       "host": null,
       "mode": "glissant"
      }
-    },
-    {
-     "straight": true,
-     "c1": null,
-     "c2": null,
-     "edge": {
-      "type": "ourlet",
-      "host": null,
-      "mode": "glissant"
-     }
     }
    ],
    "props": {
-    "EA": 8000,
+    "EA": 4000,
     "rac": 0,
     "bride": true,
-    "coul": true
+    "d": 1,
+    "ml": 0.8,
+    "compId": "k_pe1",
+    "mat": "Polyester tressé 1 mm"
    },
-   "name": "Bride 3"
+   "name": "Bride 2"
   },
   {
    "id": "s173",
@@ -1004,7 +1036,7 @@
     "E": 40,
     "sigR": 800,
     "droit": true,
-    "sur": 1,
+    "sur": 0,
     "creux": 1,
     "matId": "fv",
     "mat": "Fibre de verre",
@@ -1210,7 +1242,7 @@
     "E": 40,
     "sigR": 800,
     "droit": true,
-    "sur": 1,
+    "sur": 0,
     "creux": 1,
     "matId": "fv",
     "mat": "Fibre de verre",
@@ -1533,15 +1565,15 @@
  },
  "sym": true,
  "symMap": {
-  "p23": "p136",
-  "p40": "p137",
-  "p5": "p138",
   "p46": "p141",
   "p44": "p139",
-  "p4": "p135",
   "p3": "p144",
   "p2": "p143",
-  "p48": "p142"
+  "p48": "p142",
+  "p4": "p135",
+  "p23": "p136",
+  "p40": "p137",
+  "p5": "p138"
  },
  "tails": {},
  "links": [],
@@ -1550,11 +1582,12 @@
   "on": true
  },
  "wind": {
-  "V": 2.5,
+  "V": 3.0555555555555554,
   "coupled": false,
-  "probe": true
+  "probe": true,
+  "lsoft": true
  },
- "calcMode": "repos",
+ "calcMode": "vent",
  "presets": {
   "comp": [
    {
@@ -1628,17 +1661,6 @@
   ],
   "calc": [
    {
-    "id": "p_rap",
-    "name": "Estimation",
-    "vals": {
-     "hk": 25,
-     "tol": 0.005,
-     "maxIt": 60000,
-     "stages": 0,
-     "imperf": true
-    }
-   },
-   {
     "id": "p_fin",
     "name": "Précis",
     "vals": {
@@ -1659,12 +1681,34 @@
      "stages": 0,
      "imperf": true
     }
+   },
+   {
+    "id": "p_rap",
+    "name": "Estimation",
+    "vals": {
+     "hk": 25,
+     "tol": 0.005,
+     "maxIt": 60000,
+     "stages": 0,
+     "imperf": true
+    }
+   }
+  ],
+  "cable": [
+   {
+    "id": "k_pe1",
+    "name": "Polyester tressé 1 mm",
+    "vals": {
+     "EA": 4000,
+     "d": 1,
+     "ml": 0.8
+    }
    }
   ]
  },
  "name": "Zozio",
  "fpos": {
-  "L": 4.8,
+  "L": 25.5,
   "beta": 55
  },
  "deduce": 1,
@@ -1679,25 +1723,25 @@
  "disp": {
   "d": {
    "aim": true,
-   "cotes": false,
+   "cotes": true,
    "q": "ombre",
    "amp": 1,
-   "ghost": true,
+   "ghost": false,
    "mesh": false,
    "wr": true,
    "other": "dim",
    "ptsz": 0.5,
-   "grid": true,
+   "grid": false,
    "hideTub": false,
-   "hideBr": true,
+   "hideBr": false,
    "liveShade": false,
    "hideCab": true,
    "sky": true,
    "rulers": false,
    "skyMode": "pano"
   },
-  "az": 1.5625441935509696,
-  "el": 0.06999999999999999,
+  "az": 1.5407963267948965,
+  "el": -0.10999999999999999,
   "pano": "prairie"
  }
 }
