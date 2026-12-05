@@ -4,7 +4,7 @@
 
 AtelierCV sert à dessiner un cerf-volant (armature, voile, bridage) et à calculer sa forme :
 au repos, en vol au vent ou en vol plané. C'est **un seul fichier** : ouvrir
-`AtelierCV_v674.html` dans un navigateur récent (Chrome ou Edge conseillés), sans rien installer.
+`AtelierCV_v678.html` dans un navigateur récent (Chrome ou Edge conseillés), sans rien installer.
 
 Le dossier **`Modeles/`** contient une bibliothèque de cerfs-volants prêts à ouvrir (Eddy, Edo,
 Flare, Sled, Eclipse, Mouette…) : bouton **Ouvrir**, puis le fichier `.json`. C'est le plus
@@ -150,8 +150,8 @@ Choisir les conditions au centre, puis **Calculer** :
   (par exemple le poids de la ligne à l'anneau) restent fixes. Si le lest pend à l'anneau, une
   seconde passe déplace l'anneau le long de la bride, masse fixée. Le dessin ne change qu'avec « Appliquer ».
 
-**Profil de calcul** : Estimation (rapide, maille grossière), Standard, Précis. En cas de doute
-sur un résultat, refaire le calcul en Standard ou Précis.
+**Profil de calcul** : Estimation (rapide, maille grossière) ou Standard. En cas de doute
+sur un résultat, refaire le calcul en Standard.
 
 Le calcul est un modèle : toile et armature sont bien calculées ; l'air l'est de façon simplifiée
 (pas de décrochage ni de couche limite). Il sert surtout à **comparer des variantes** et à trouver
@@ -193,6 +193,70 @@ Le calcul est un modèle : toile et armature sont bien calculées ; l'air l'est 
 - **Forme au repos enregistrée.** Le résultat au repos est gardé dans le fichier ; tant que le
   cerf-volant n'a pas changé (brides exceptées), le calcul suivant repart de lui et finit vite.
 
+## Pour les ingénieurs cerfs-volistes : méthode, validation, problèmes ouverts
+
+Cette partie s'adresse aux lecteurs qui ont une formation d'ingénieur ou d'aérodynamicien. Les
+remarques, objections et surtout les **mesures** (tension de ligne, angle de ligne, incidence en
+vol, déformations) sont les bienvenues : c'est ce qui manque le plus à l'outil.
+
+**Structure.** La voile est une membrane triangulée à raideur orthotrope (chaîne, trame, biais),
+sans raideur en compression (les plis sont modélisés : leur direction suit la tension restante)
+et avec une petite raideur en flexion. Tubes et lattes sont des poutres (traction, flexion,
+torsion), câbles et brides ne travaillent qu'en traction, fourreaux et appuis sont des contacts.
+L'équilibre statique est trouvé par relaxation dynamique (intégration explicite en pseudo-temps,
+vitesses remises à zéro). Les équilibres sont vérifiés : une sonde de flambement refuse un tube
+resté droit au-delà de sa charge d'Euler, et une petite amorce, de la forme de la charge du vent,
+fait choisir la branche physique aux structures à deux équilibres (traverses cintrées, dièdres).
+
+**Air.** Méthode des anneaux tourbillonnaires, stationnaire, sur la surface déformée, résolue par
+itérations (GMRES) ; efforts par Kutta–Joukowski sur les arêtes des panneaux. L'écoulement
+décollé n'est pas calculé : chaque panneau passe de la pression en écoulement attaché à un
+coefficient de plaque plane entre environ 12° et 35° d'incidence locale. La pression suit la toile
+par un opérateur linéarisé, sous-relaxé.
+
+**Vol.** Une boucle aéroélastique statique : (1) le cerf-volant, figé, est tourné autour du point
+de traction jusqu'à ce que le moment de l'air, du poids et des traînées s'annule avec une pente
+qui le ramène ; (2) sa forme est recalculée sous cette charge ; on recommence jusqu'à ce
+qu'incidence et effort à la ligne ne bougent plus. Les sondes de stabilité donnent les moments de
+rappel en tangage, roulis et lacet.
+
+**Cerfs-volants semi-souples : le plus difficile.** Une toile qui bat n'a pas d'équilibre
+statique, et un modèle de surface portante stationnaire ne décrit pas une traîne qui bat. Trois
+réponses à ce jour :
+- **équilibre statistique** : quand la toile ne s'arrête pas, le calcul attend que l'effort moyen
+  à la ligne soit stable, puis relâche la forme moyenne sous pression figée ; le verdict est jugé
+  sur la fluctuation mesurée de l'effort à la ligne ;
+- **soufflerie intégrée** : un solveur d'écoulement de Boltzmann sur réseau, sur la carte
+  graphique, couplé à une traîne « vivante » (masse, raideur, lattes) qui bouge dans l'air pas à
+  pas ; l'effort moyen à ses attaches est ensuite appliqué dans le vol au vent ;
+- **traîne approchée par des rubans** (sans carte graphique compatible) : chaque morceau de
+  traîne devient des rubans virtuels en équilibre traînée–poids, avec un frottement calé sur les
+  mesures en soufflerie (Dazzle, Kiteman) ; ne rend ni la portance ni les efforts latéraux.
+Calculer une grande traîne « comme le reste de la voile » (pression figée) la mettait en travers
+du vent et retournait le cerf-volant : ce choix n'est plus proposé quand la traîne a plus de toile
+que la tête.
+
+**Intégrité.** Chaque défaut trouvé devient un cas d'un banc d'essai de non-régression (une
+centaine de cas, passés avant chaque version) ; les résultats sur processeur et sur carte
+graphique sont comparés ; les limites sont écrites en tête de cette aide. Un problème ouvert, dit
+franchement : sur un cerf-volant cellulaire (Cody), la tolérance du calcul compte peu, mais la
+**finesse du maillage** déplace le centre de poussée calculé d'environ 6 % de la corde ; le moment
+de rappel en tangage étant faible, l'incidence calculée va alors de 6° à 13°. C'est à l'étude.
+
+## Pistes de travail
+
+- Sur les cerfs-volants cellulaires (Cody), le centre de poussée calculé dépend de la finesse du
+  maillage : en trouver la cause (découpage en anneaux tourbillonnaires, bords de fuite des
+  cellules, ou toile qui bat).
+- Une vraie mesure de stabilité pour les cerfs-volants qui volent en mouvement (bebean balinais,
+  longues traînes) : amortissement, cycles — les sondes de stabilité actuelles sont statiques.
+- Une pression qui suit la traîne pendant un tour, au lieu d'être figée.
+- La comparaison avec des mesures réelles : un iFlite à construire, et toutes les mesures que vous
+  m'enverrez.
+
+**Collaborer.** L'outil est développé dans un dépôt privé (sources, banc d'essai, historique).
+Les contributeurs sont les bienvenus, sur demande : écrivez-moi par GitHub ou Facebook.
+
 ## Après le calcul
 
 - **Tendre les câbles** : raccourcit les câbles mous jusqu'à la tension voulue.
@@ -210,7 +274,7 @@ calcule l'air autour de la toile sur la carte graphique (navigateur compatible W
   mieux éprouvé (Dazzle, Kiteman). Sans carte graphique compatible, la traîne est approchée par des rubans.
 - **Cerf-volant sans traîne** : « Envoyer à la soufflerie », ou « Échanges de pression avec la soufflerie » pour refaire
   le vol au vent avec la pression mesurée jusqu'à ce que les forces ne bougent plus. Encore expérimental.
-- Finesse selon le profil de calcul : 32 mailles en Estimation, 48 en Standard, 64 en Précis.
+- Finesse selon le profil de calcul : 32 mailles en Estimation, 48 en Standard.
 
 ## Soufflerie numérique FluidX3D
 
@@ -270,3 +334,9 @@ Matériaux, tubes et joncs, câbles, tissus et profils de calcul. Une **référe
 élément peut être modifiée ensuite ; **Appliquer la bibliothèque au projet** met à jour les
 éléments qui la suivent. Les fiches personnelles ne sont jamais écrasées par les nouvelles
 fiches d'usine.
+
+## Licence
+
+AtelierCV © 2026 Pierre Marzin, sous licence GNU GPL v3.0 (fichier `LICENSE`) : libre d'usage,
+d'étude, de modification et de partage ; toute version modifiée diffusée doit rester sous la même
+licence, avec ses sources et le nom de l'auteur. Les cerfs-volants que vous dessinez vous appartiennent.

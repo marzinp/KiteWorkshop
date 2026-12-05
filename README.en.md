@@ -3,7 +3,7 @@
 [Français](README.md) · **English** · [Español](README.es.md)
 
 AtelierCV is for drawing a kite (frame, sail, bridle) and calculating its shape: at rest, flying
-in the wind or gliding. It is **a single file**: open `AtelierCV_v674.html` in a recent
+in the wind or gliding. It is **a single file**: open `AtelierCV_v678.html` in a recent
 browser (Chrome or Edge recommended), nothing to install.
 
 The **`Modeles/`** folder holds a library of kites ready to open (Eddy, Edo, Flare, Sled,
@@ -150,8 +150,8 @@ Choose the conditions in the centre, then **Calculate**:
   a second pass slides the ring along the bridle, mass fixed. The drawing only changes
   with "Apply".
 
-**Calculation profile**: Estimate (fast, coarse mesh), Standard, Precise. If in doubt about a
-result, calculate again in Standard or Precise.
+**Calculation profile**: Estimate (fast, coarse mesh) or Standard. If in doubt about a
+result, calculate again in Standard.
 
 The calculation is a model: fabric and frame are computed properly; the air is simplified (no
 stall, no boundary layer). It is mainly for **comparing variants** and finding **which way to
@@ -192,6 +192,64 @@ correct** (tension, bridle, balance).
 - **Saved rest shape.** The rest result is kept in the file; as long as the kite has not changed
   (bridles excepted), the next calculation starts from it and finishes quickly.
 
+## For kite engineers: method, validation and open problems
+
+This section is for readers with an engineering or aerodynamics background. Comments, objections
+and, above all, **measured data** (line tension, line angle, flying incidence, deflections) are
+very welcome: they are what the tool lacks most.
+
+**Structure.** The sail is a triangulated membrane with orthotropic stiffness (warp, weft, bias),
+no compressive stiffness (wrinkling is modelled: the wrinkle direction follows the remaining
+tension) and a small bending stiffness. Spars and battens are beams (axial, bending, torsion),
+cables and bridles are tension-only, sleeves and bearings are contacts. The static equilibrium is
+found by dynamic relaxation (explicit pseudo-time integration with velocity resets). Equilibria
+are checked: a buckling probe rejects a straight spar loaded beyond its Euler load, and a small
+initial imperfection, shaped like the wind load, selects the physical branch on structures with
+two equilibria (curved spreaders, dihedral wings).
+
+**Air.** Steady vortex-ring (lattice) method on the deformed surface, solved iteratively (GMRES);
+forces by Kutta–Joukowski on the panel edges. Separated flow is not computed: each panel blends
+from the attached-flow pressure to a flat-plate normal-force coefficient between about 12° and
+35° of local incidence. The pressure follows the fabric through a linearised operator, under-relaxed.
+
+**Flight.** A static aeroelastic loop: (1) the kite, frozen, is rotated about the towing point
+until the moment of air, weight and drag vanishes with a restoring slope; (2) its shape is
+recomputed under that load; repeat until incidence and line force stop changing. Stability
+probes give the pitch, roll and yaw restoring moments.
+
+**Semi-soft kites: the hard part.** A kite whose fabric flaps has no static equilibrium, and a
+steady lifting-surface model does not describe a flapping tail. Three answers so far:
+- **statistical equilibrium**: when the fabric keeps moving, the solver waits until the mean line
+  force is stable, then relaxes the mean shape under frozen pressure; the verdict is judged against
+  the measured fluctuation of the line force;
+- **built-in wind tunnel**: a lattice-Boltzmann flow solver on the graphics card, coupled with a
+  "live" tail (mass, stiffness, battens) moving in the air step by step; the mean force on the tail
+  attachments is then applied in wind flight;
+- **ribbon approximation** (no compatible graphics card): each tail piece becomes virtual ribbons
+  in drag–weight equilibrium, with a friction coefficient calibrated on the wind-tunnel
+  measurements (Dazzle, Kiteman); it does not give the lift or the side forces of a flapping tail.
+Computing a large tail "like the rest of the sail" (frozen pressure) made it turn across the wind
+and flip the kite: this option is no longer offered when the tail has more fabric than the head.
+
+**Integrity.** Every defect found becomes a test case in a regression bench (about a hundred
+cases, run before each version); processor and graphics-card results are compared; the limits
+are written at the top of this help. An open problem, stated plainly: on a cellular kite (Cody),
+the solver tolerance hardly matters, but the **mesh fineness** moves the computed centre of
+pressure by about 6 % of the chord; since the pitch restoring moment is weak, the computed
+incidence then ranges from 6° to 13°. This is being investigated.
+
+## Current work
+
+- On cellular kites (Cody), the computed centre of pressure depends on the mesh fineness: finding
+  why (vortex-ring discretisation, trailing edges of the cells, or flapping fabric).
+- A real stability measure for kites that fly while moving (Balinese bebean, long tails):
+  damping, cycles — today the stability probes are static.
+- A pressure that follows the tail during a round, instead of being frozen.
+- Comparison with real measurements: an iFlite to be built, and any measurements you send.
+
+**Contributing.** The tool is developed in a private repository (sources, regression bench,
+history). Contributors are welcome on request: write to me through GitHub or Facebook.
+
 ## After the calculation
 
 - **Tension the cables**: shortens slack cables until they reach the target tension.
@@ -209,7 +267,7 @@ air around the sail on the graphics card (WebGPU-capable browser) and opens next
   (Dazzle, Kiteman). Without a compatible graphics card, the tail is approximated by ribbons.
 - **Kite without a tail**: "Envoyer à la soufflerie", or "Échanges de pression avec la soufflerie" to redo the wind
   flight with the measured pressure until the forces settle. Still experimental.
-- Resolution follows the calculation profile: 32 cells in Estimation, 48 in Standard, 64 in Précis.
+- Resolution follows the calculation profile: 32 cells in Estimate, 48 in Standard.
 
 ## FluidX3D virtual wind tunnel
 
@@ -268,3 +326,9 @@ In the window: P starts or pauses, H shows the key help, keys 1 to 7 change the 
 Materials, tubes and rods, cables, fabrics and calculation profiles. A **reference** chosen on an
 element can be modified afterwards; **Apply the library to the project** updates the elements
 that follow it. Personal entries are never overwritten by new factory entries.
+
+## License
+
+AtelierCV © 2026 Pierre Marzin, under the GNU General Public License v3.0 (file `LICENSE`):
+free to use, study, modify and share; any modified version you distribute must stay under the
+same license, with its sources and the author's name. The kites you draw with it are yours.

@@ -3,7 +3,7 @@
 [Français](README.md) · [English](README.en.md) · **Español**
 
 AtelierCV sirve para dibujar una cometa (armazón, vela, embridado) y calcular su forma: en
-reposo, en vuelo con viento o en planeo. Es **un solo archivo**: abrir `AtelierCV_v674.html`
+reposo, en vuelo con viento o en planeo. Es **un solo archivo**: abrir `AtelierCV_v678.html`
 en un navegador reciente (se recomiendan Chrome o Edge), sin instalar nada.
 
 La carpeta **`Modeles/`** contiene una biblioteca de cometas listas para abrir (Eddy, Edo, Flare,
@@ -150,8 +150,8 @@ Elegir las condiciones en el centro, luego **Calcular**:
   una segunda pasada desliza la anilla a lo largo de la brida, con la masa fija. El dibujo solo cambia
   con «Aplicar».
 
-**Perfil de cálculo**: Estimación (rápido, malla gruesa), Estándar, Preciso. En caso de duda
-sobre un resultado, repetir el cálculo en Estándar o Preciso.
+**Perfil de cálculo**: Estimación (rápido, malla gruesa) o Estándar. En caso de duda
+sobre un resultado, repetir el cálculo en Estándar.
 
 El cálculo es un modelo: la tela y el armazón se calculan bien; el aire, de forma simplificada
 (sin entrada en pérdida ni capa límite). Sirve sobre todo para **comparar variantes** y para
@@ -192,6 +192,18 @@ encontrar **en qué sentido corregir** (tensión, embridado, centrado).
 - **Forma en reposo guardada.** El resultado en reposo se guarda en el archivo; mientras la cometa
   no cambie (salvo las bridas), el cálculo siguiente parte de él y termina rápido.
 
+## Líneas de trabajo
+
+- En las cometas celulares (Cody), el centro de presión calculado depende de la finura de la
+  malla: buscar la causa.
+- Una verdadera medida de estabilidad para las cometas que vuelan en movimiento (bebean balinés,
+  colas largas): amortiguamiento, ciclos.
+- Una presión que siga la cola durante una vuelta, en lugar de estar congelada.
+- La comparación con medidas reales.
+
+**Colaborar.** La herramienta se desarrolla en un repositorio privado. Los colaboradores son
+bienvenidos, a petición: escríbanme por GitHub o Facebook.
+
 ## Después del cálculo
 
 - **Tensar los cables**: acorta los cables flojos hasta la tensión deseada.
@@ -209,7 +221,7 @@ aire alrededor de la tela en la tarjeta gráfica (navegador compatible con WebGP
   Kiteman). Sin tarjeta gráfica compatible, la cola se aproxima con cintas.
 - **Cometa sin cola**: «Envoyer à la soufflerie», o «Échanges de pression avec la soufflerie» para rehacer el vuelo
   con la presión medida hasta que las fuerzas se estabilicen. Todavía experimental.
-- Resolución según el perfil de cálculo: 32 celdas en Estimation, 48 en Standard, 64 en Précis.
+- Resolución según el perfil de cálculo: 32 celdas en Estimación, 48 en Estándar.
 
 ## Túnel de viento virtual FluidX3D
 
@@ -269,3 +281,9 @@ Materiales, tubos y varillas, cables, tejidos y perfiles de cálculo. Una **refe
 en un elemento puede modificarse después; **Aplicar la biblioteca al proyecto** actualiza los
 elementos que la siguen. Las fichas personales nunca son sobrescritas por las nuevas fichas de
 fábrica.
+
+## Licencia
+
+AtelierCV © 2026 Pierre Marzin, bajo licencia GNU GPL v3.0 (archivo `LICENSE`): libre de usar,
+estudiar, modificar y compartir; toda versión modificada que se distribuya debe seguir bajo la
+misma licencia, con sus fuentes y el nombre del autor. Las cometas que dibuje le pertenecen.
