@@ -3,12 +3,15 @@
 [Français](README.md) · **English** · [Español](README.es.md)
 
 AtelierCV is for drawing a kite (frame, sail, bridle) and calculating its shape: at rest, flying
-in the wind or gliding. It is **a single file**: open `AtelierCV_v678.html` in a recent
+in the wind or gliding. It is **a single file**: open `AtelierCV_v679.html` in a recent
 browser (Chrome or Edge recommended), nothing to install.
 
 The **`Modeles/`** folder holds a library of kites ready to open (Eddy, Edo, Flare, Sled,
 Eclipse, Mouette…): **Open** button, then the `.json` file. It is the easiest way to discover the
 tool, and a good starting point for a new design.
+
+**Online, nothing to download**: [marzinp.github.io/KiteWorkshop](https://marzinp.github.io/KiteWorkshop) — the
+latest version opens in the browser; the **Models** button opens a kite from the library directly.
 
 > **A tool under development.** AtelierCV is still evolving and its results are **not reliable
 > as they stand**: they give **leads** (trends, comparisons between variants, which way to
