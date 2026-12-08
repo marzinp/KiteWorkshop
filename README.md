@@ -3,15 +3,17 @@
 **Français** · [English](README.en.md) · [Español](README.es.md)
 
 AtelierCV sert à dessiner un cerf-volant (armature, voile, bridage) et à calculer sa forme :
-au repos, en vol au vent ou en vol plané. C'est **un seul fichier** : ouvrir
-`AtelierCV_v679.html` dans un navigateur récent (Chrome ou Edge conseillés), sans rien installer.
+au repos, en vol au vent ou en vol plané.
 
-Le dossier **`Modeles/`** contient une bibliothèque de cerfs-volants prêts à ouvrir (Eddy, Edo,
-Flare, Sled, Eclipse, Mouette…) : bouton **Ouvrir**, puis le fichier `.json`. C'est le plus
-simple pour découvrir l'outil, et une bonne base pour un nouveau dessin.
+**Le plus simple : en ligne, sans rien télécharger** —
+[marzinp.github.io/KiteWorkshop](https://marzinp.github.io/KiteWorkshop). La dernière version s'ouvre
+dans le navigateur (Chrome ou Edge conseillés) ; le bouton **Modèles** ouvre directement un cerf-volant
+de la bibliothèque (Eddy, Edo, Flare, Sled, Eclipse, Mouette…). C'est le plus simple pour découvrir
+l'outil, et une bonne base pour un nouveau dessin.
 
-**En ligne, sans rien télécharger** : [marzinp.github.io/KiteWorkshop](https://marzinp.github.io/KiteWorkshop) — la
-dernière version s'ouvre dans le navigateur ; le bouton **Modèles** ouvre directement un cerf-volant de la bibliothèque.
+**Ou sur votre ordinateur** : c'est **un seul fichier**, `AtelierCV_v679.html`, à ouvrir dans un
+navigateur récent, sans rien installer. Les modèles sont dans le dossier **`Modeles/`** : bouton
+**Ouvrir**, puis le fichier `.json`.
 
 > **Un outil en développement.** AtelierCV évolue encore et ses résultats ne sont **pas fiables
 > tels quels** : ils donnent des **pistes** (tendances, comparaisons entre variantes, sens d'une

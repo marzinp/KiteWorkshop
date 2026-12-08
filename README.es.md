@@ -3,15 +3,17 @@
 [Français](README.md) · [English](README.en.md) · **Español**
 
 AtelierCV sirve para dibujar una cometa (armazón, vela, embridado) y calcular su forma: en
-reposo, en vuelo con viento o en planeo. Es **un solo archivo**: abrir `AtelierCV_v679.html`
-en un navegador reciente (se recomiendan Chrome o Edge), sin instalar nada.
+reposo, en vuelo con viento o en planeo.
 
-La carpeta **`Modeles/`** contiene una biblioteca de cometas listas para abrir (Eddy, Edo, Flare,
-Sled, Eclipse, Mouette…): botón **Abrir**, luego el archivo `.json`. Es lo más sencillo
-para descubrir la herramienta, y una buena base para un diseño nuevo.
+**Lo más sencillo: en línea, sin descargar nada** —
+[marzinp.github.io/KiteWorkshop](https://marzinp.github.io/KiteWorkshop). La última versión se abre
+en el navegador (se recomiendan Chrome o Edge); el botón **Modelos** abre directamente una cometa de
+la biblioteca (Eddy, Edo, Flare, Sled, Eclipse, Mouette…). Es lo más sencillo para descubrir la
+herramienta, y una buena base para un diseño nuevo.
 
-**En línea, sin descargar nada**: [marzinp.github.io/KiteWorkshop](https://marzinp.github.io/KiteWorkshop) — la
-última versión se abre en el navegador; el botón **Modelos** abre directamente una cometa de la biblioteca.
+**O en su ordenador**: es **un solo archivo**, `AtelierCV_v679.html`, que se abre en un navegador
+reciente, sin instalar nada. Los modelos están en la carpeta **`Modeles/`**: botón **Abrir**, luego
+el archivo `.json`.
 
 > **Una herramienta en desarrollo.** AtelierCV sigue evolucionando y sus resultados **no son
 > fiables tal cual**: dan **pistas** (tendencias, comparaciones entre variantes, sentido de una
