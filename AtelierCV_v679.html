@@ -1195,9 +1195,9 @@
       title="Nom du projet : utilisé pour les fichiers enregistrés et exportés (.json, patrons .dxf, nomenclature .pdf).">
     <span class="tb"><button id="bNewM" title="Nouveau projet vide, ou l'exemple losange">Nouveau ▾</button><button
         id="bOpen" title="Ouvrir un projet .json">Ouvrir</button><button id="bOnline" style="display:none"
-        title="Ouvrir un modèle de la bibliothèque en ligne (Modeles/)">Modèles</button><button id="bSave"
-        title="Enregistrer le projet en .json (nom du projet)">Enregistrer</button><span class="sep"></span><button
-        id="bDxf"
+        id="bOpenModeles" title="Ouvrir un modèle de la bibliothèque en ligne (Modeles/)">Modèles</button><button
+        id="bSave" title="Enregistrer le projet en .json (nom du projet)">Enregistrer</button><span
+        class="sep"></span><button id="bDxf"
         title="Importe une esquisse DXF (Fusion, Rhino…), en 3D si le fichier contient le Z. On choisit ensuite si c'est de la voilure ou de l'armature.">Importer
         DXF</button><button id="bExpM"
         title="Patrons à plat (.dxf), nomenclature de l'armature (.pdf), soufflerie FluidX3D (.stl)">Exporter
@@ -5007,7 +5007,7 @@ fn v3(a:ptr<storage,array<f32>,read_write>,i:u32)->vec3f{return vec3f((*a)[3u*i]
       if (j.chg) {
         const sub = el('div'); sub.style.cssText = 'margin:2px 0 6px 12px'; p.append(sub); matPanel(sub, { id: S.id, name: S.name, kind: 'baguette', props: j.chg, pts: S.pts, segs: S.segs }, j.chg, false);
         /* v459-s142 : plus de tenue par tronçon — la tenue suit les bords en fourreau (Infos détaillées) */
-}
+      }
       const comps = preAll('comp').filter(q => q.vals && q.vals.forme !== 'plat');
       for (const [kind, lab, tp] of [['rint', 'Raccord interne', 'Tube ou jonc glissé dans les deux tronçons, centré sur le point. Sa raideur s\'ajoute à celle de la baguette sur sa longueur ; au point, les bouts des deux tronçons sont en butée et lui seul porte la flexion. Un raccord volontairement plus faible que la baguette sert de fusible.'], ['rext', 'Raccord externe', 'Manchon enfilé sur les deux tronçons, centré sur le point (sur les petits tubes carbone enroulés, souvent inutile). Sa raideur s\'ajoute sur sa longueur.']]) {
         mkChk(p, lab, () => !!j[kind], v => edit(q => {
@@ -9049,7 +9049,7 @@ void main_setup() { // AtelierCV; required extensions in defines.hpp: FP16S, EQU
           const wo = sfTailWindOff(S); if (wo && tailMode() === 'soufflerie') ft.append(el('div', 'warn', tr('Vent changé depuis la mesure ({0} → {1} m/s, plus de ± 15 %) : mesure ignorée (rubans en attendant). « Calculer » la refait.').replace('{0}', wo.V0.toFixed(1)).replace('{1}', wo.V1.toFixed(1))));
           else if (M && !valid) ft.append(el('div', 'warn', tailMode() === 'soufflerie' ? 'La traîne a été modifiée depuis l\'essai : mesure ignorée (rubans en attendant). « Calculer » la refait.' : 'La traîne a été modifiée depuis l\'essai : mesure ignorée. Envoyer à la soufflerie pour la refaire.'));
           /* tête tournée depuis la mesure : « Calculer » refait l'aller-retour tout seul (au-delà de 3°), le bandeau du haut le dit — plus d'avertissement ici (il renvoyait à « Envoyer à la soufflerie ») */
-}
+        }
       }
       /* Soufflerie (essai) : envoi à la main et échanges de pression (cerfs-volants sans traîne) — rien pour une traîne réglée sur « soufflerie » (« Calculer » s'en charge) */
       const hasEx = tl === false || (tl == null && !S), hasSend = !(tl !== false && tailMode() === 'soufflerie') && !(hasEx && WD().sf); if (!hasSend && !hasEx) return;/* v628 : échanges cochés → « Calculer » seul lance la soufflerie (plus de second départ) */
