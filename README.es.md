@@ -11,7 +11,7 @@ en el navegador (se recomiendan Chrome o Edge); el botón **Modelos** abre direc
 la biblioteca (Eddy, Edo, Flare, Sled, Eclipse, Mouette…). Es lo más sencillo para descubrir la
 herramienta, y una buena base para un diseño nuevo.
 
-**O en su ordenador**: es **un solo archivo**, `AtelierCV_v680.html`, que se abre en un navegador
+**O en su ordenador**: es **un solo archivo**, `AtelierCV_v681.html`, que se abre en un navegador
 reciente, sin instalar nada. Los modelos están en la carpeta **`Modeles/`**: botón **Abrir**, luego
 el archivo `.json`.
 

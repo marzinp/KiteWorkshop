@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="google" content="notranslate">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>AtelierCV v680</title>
+  <title>AtelierCV v681</title>
   <style>
     :root {
       --bg: #f4f3ef;
@@ -1242,7 +1242,7 @@
   <script id="engine">
 'use strict';
 /* ================= MOTEUR (sans DOM) ================= */
-const VERSION = 'v680';
+const VERSION = 'v681';
 const V = {
   add: (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]],
   sub: (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]],
@@ -5057,7 +5057,7 @@ const SF_HTML = "<!doctype html>\n<html lang=\"fr\">\n<head>\n<meta charset=\"ut
       if (nc === 0) {/* déplacer l'original */const X = repXf(R, c, 1), old = {};
         /* v396 : mode miroir — une forme à cheval sur l'axe qu'on écarterait de l'axe perdrait sa symétrie (et serait déformée) : refusé, proposer une copie */
         if (ax0.size && [...ax0].some(q => Math.abs(X.P(doc.points[q])[SA()]) > SYM_EPS)) {flash('Mode miroir : cette transformation écarterait de l\'axe une forme à cheval sur l\'axe, qui ne serait plus symétrique. Faire plutôt une copie (Copies ≥ 1) : son jumeau miroir est créé avec elle.'); return;} for (const q of P) if (!isSlave(q)) {old[q] = doc.points[q].slice(); doc.points[q] = X.P(doc.points[q]); if (ax0.has(q)) doc.points[q][SA()] = 0;}
-        const snap = shs.map(S => clone(S)); shs.forEach((S, i) => repShapeXf(snap[i], S, X)); for (const S of shs) if (S.patron) {if (R.op === 'sym') S.patron = patReflect(S.patron); if (R.op === 'sc') S.patron = patScale(S.patron, R.sc / 100);} if (R.op === 'sc' && R.secs) for (const S of shs) scaleSec(S, Math.pow(R.sc / 100, 1));
+        const snap = shs.map(S => clone(S)); shs.forEach((S, i) => repShapeXf(snap[i], S, X)); for (const S of shs) if (S.patron) {if (R.op === 'sym') S.patron = patReflect(S.patron); if (R.op === 'sc') S.patron = patScale(S.patron, R.sc / 100);} if (R.op === 'sc' && R.secs) for (const S of shs) scaleSec(S, Math.pow(R.sc / 100, 1)); if (R.op === 'sc' || R.op === 'tr') imgXf(shs, X, R.op === 'sc' ? R.sc / 100 : 1);/* v680-s3 : les images suivent */
         flash(R.all ? 'Modèle entier transformé.' : 'Sélection transformée.'); buildSel(); changed(); return;
       }
       const out = [], nodeT = {}; repName.vc = new Map();
@@ -12425,6 +12425,14 @@ void main() {
     }
     const imgMir = p => [-p[0], p[1], p[2]];
     function imgFor(S, scope) {const L = doc.images || []; return scope === 'voile' && S.voile ? L.find(I => I.voile === S.voile) : L.find(I => I.on === S.id);}
+    /* v680-s3 : outil Transformer (translation, échelle) — une image dont toutes les formes cibles bougent les suit : centre transformé, largeur × f (motif répété : taille des carreaux × f) */
+    function imgXf(shs, X, f) {
+      const ids = new Set(shs.map(S => S.id)); for (const I of doc.images || []) {
+        const L = imgShapes(I); if (!L.length || !L.every(S => ids.has(S.id))) continue; const F = imgFrame(I); if (!F) continue;
+        if (!I.rep && I.c) {const P = V.add(F.o, V.add(V.mul(F.u, I.c[0]), V.mul(F.v, I.c[1]))), l = toLocal(X.P(P), F); I.c = [l[0], l[1]];}
+        if (I.w) I.w *= f;
+      }
+    }
     function imgFrame(I) {const L = imgShapes(I); return L.length ? frameOf(doc, L[0].plane) : null;}
     function imgBox(I) {const F = imgFrame(I); let lo = [1e18, 1e18], hi = [-1e18, -1e18]; for (const S of imgShapes(I)) S.segs.forEach((g, i) => {const C = segCtrl(doc, S, i); for (let k = 0; k <= 12; k++) {const l = toLocal(bez(C, k / 12), F); lo = [Math.min(lo[0], l[0]), Math.min(lo[1], l[1])]; hi = [Math.max(hi[0], l[0]), Math.max(hi[1], l[1])];} }); return {lo, hi};}
     function imgFit(I) {const B = imgBox(I); I.c = [(B.lo[0] + B.hi[0]) / 2, (B.lo[1] + B.hi[1]) / 2]; I.rot = 0; const D = IMGS[I.img], ar = D ? D.h / D.w : 1, bw = B.hi[0] - B.lo[0], bh = B.hi[1] - B.lo[1]; I.w = Math.max(bw, bh / ar);/* l'image couvre toute la cible */}

@@ -11,7 +11,7 @@ in the browser (Chrome or Edge recommended); the **Models** button opens a kite 
 directly (Eddy, Edo, Flare, Sled, Eclipse, Mouette…). It is the easiest way to discover the tool, and
 a good starting point for a new design.
 
-**Or on your computer**: it is **a single file**, `AtelierCV_v680.html`, to open in a recent
+**Or on your computer**: it is **a single file**, `AtelierCV_v681.html`, to open in a recent
 browser, nothing to install. The models are in the **`Modeles/`** folder: **Open** button, then the
 `.json` file.
 

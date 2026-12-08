@@ -11,7 +11,7 @@ dans le navigateur (Chrome ou Edge conseillés) ; le bouton **Modèles** ouvre d
 de la bibliothèque (Eddy, Edo, Flare, Sled, Eclipse, Mouette…). C'est le plus simple pour découvrir
 l'outil, et une bonne base pour un nouveau dessin.
 
-**Ou sur votre ordinateur** : c'est **un seul fichier**, `AtelierCV_v680.html`, à ouvrir dans un
+**Ou sur votre ordinateur** : c'est **un seul fichier**, `AtelierCV_v681.html`, à ouvrir dans un
 navigateur récent, sans rien installer. Les modèles sont dans le dossier **`Modeles/`** : bouton
 **Ouvrir**, puis le fichier `.json`.
 
